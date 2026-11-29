@@ -45166,5 +45166,292 @@
    "finder": "2026-11-26",
    "how": "held deposit from 2026-11-25; its paper has appeared"
   }
+ },
+ {
+  "id": "Geller2026_PsyArXiv",
+  "label": "Geller 2026",
+  "year": 2026,
+  "lab": "Geller",
+  "papers": [
+   {
+    "authors": "Geller J",
+    "year": 2026,
+    "title": "I Remember That Question: Using Eye Tracking to See How Prequestions Shape Reading",
+    "venue": "",
+    "doi": "10.31234/osf.io/sd2hq_v4"
+   }
+  ],
+  "data_url": "https://github.com/jgeller112/prequestions_eyetracking",
+  "host": "GitHub",
+  "formats": [
+   "CSV",
+   "Excel",
+   "ZIP"
+  ],
+  "n_participants": null,
+  "task": "eye movements",
+  "methods": [],
+  "populations": [],
+  "license": null,
+  "license_note": "No license is stated on the deposit.",
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-11-29",
+   "how": "Europe PMC preprint with a broad motor term in title/abstract"
+  }
+ },
+ {
+  "id": "Singleton2026_PsyArXiv",
+  "label": "Singleton et al. 2026",
+  "year": 2026,
+  "lab": "Kaan",
+  "papers": [
+   {
+    "authors": "Singleton JTW, Treadway H, Kuntz C, Valdés Kroff JR, Grüter T, Kaan E",
+    "year": 2026,
+    "title": "Task effects on predictive eye-movements",
+    "venue": "",
+    "doi": "10.31234/osf.io/f2a9x"
+   }
+  ],
+  "data_url": "https://osf.io/63xr2/",
+  "host": "OSF",
+  "formats": [
+   "text",
+   "Excel"
+  ],
+  "n_participants": null,
+  "task": "eye movements",
+  "methods": [],
+  "populations": [],
+  "license": "CC BY 4.0",
+  "license_note": null,
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-11-29",
+   "how": "Europe PMC preprint with a broad motor term in title/abstract"
+  }
+ },
+ {
+  "id": "Sato2026_StereotacticFunctionalNeuros",
+  "label": "Sato et al. 2026",
+  "year": 2026,
+  "lab": "Ishioka (Kobe University)",
+  "papers": [
+   {
+    "authors": "Sato A, Taira T, Ishioka T",
+    "year": 2026,
+    "title": "Postoperative Changes in Line-Drawing Trajectories After Ventral Intermediate Nucleus Thalamotomy for Essential Tremor: An Exploratory Analysis of Functional Correlates",
+    "venue": "Stereotactic and Functional Neurosurgery",
+    "doi": "10.1159/sfn/aeuag015"
+   }
+  ],
+  "data_url": "https://karger.figshare.com/articles/dataset/Supplemental_Material_For_Postoperative_Changes_in_Line-Drawing_Trajectories_After_Vim_Thalamotomy_for_Essential_Tremor_An_Exploratory_Analysis_of_Functional_Correlates/34521873",
+  "host": "Figshare",
+  "formats": [
+   "Excel"
+  ],
+  "n_participants": 43,
+  "task": "handwriting and drawing",
+  "methods": [],
+  "populations": [
+   "essential tremor"
+  ],
+  "license": "CC BY 4.0",
+  "license_note": null,
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-11-29",
+   "how": "Europe PMC paper with a broad motor term in title/abstract; data found through DataCite"
+  }
+ },
+ {
+  "id": "Zhang2026_Biology",
+  "label": "Zhang et al. 2026",
+  "year": 2026,
+  "lab": "Chi (Shaanxi Normal University)",
+  "papers": [
+   {
+    "authors": "Zhang S, Yang C, Xiao T, Li X, Chi A",
+    "year": 2026,
+    "title": "Music Listening Prolongs Time to Exhaustion via Two Dissociable Neural Pathways: Evidence from EEG Network Analysis",
+    "venue": "Biology 15(22):2125",
+    "doi": "10.3390/biology15222125"
+   }
+  ],
+  "data_url": "https://doi.org/10.6084/m9.figshare.34799682",
+  "host": "Figshare",
+  "formats": [
+   "ZIP"
+  ],
+  "n_participants": 34,
+  "task": "other",
+  "methods": [],
+  "populations": [],
+  "license": "CC BY 4.0",
+  "license_note": null,
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-11-29",
+   "how": "OpenAlex: cites Repp & Su 2013, sensorimotor synchronization review"
+  }
+ },
+ {
+  "id": "Roman-Aguayo2026_PeerJ",
+  "label": "Roman-Aguayo et al. 2026",
+  "year": 2026,
+  "lab": "Cerda (Universidad de Chile)",
+  "papers": [
+   {
+    "authors": "Román-Aguayo L, Cruz-Montecinos C, Rinaldi NM, Cerda M",
+    "year": 2026,
+    "title": "Perceived difficulty determines motor learning during postural control tasks with auditory feedback",
+    "venue": "PeerJ 14:e21973",
+    "doi": "10.7717/peerj.21973"
+   }
+  ],
+  "data_url": "https://doi.org/10.34691/uchile/g2rlvp",
+  "host": "other",
+  "formats": [],
+  "n_participants": 32,
+  "task": "balance and posture",
+  "methods": [],
+  "populations": [],
+  "license": null,
+  "license_note": "No license is stated on the deposit.",
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-11-29",
+   "how": "a deposit is titled like the paper (other)"
+  }
+ },
+ {
+  "id": "Rezazadeh2026_PLoSONE",
+  "label": "Rezazadeh et al. 2026",
+  "year": 2026,
+  "lab": "Ardigo (NLA University College)",
+  "papers": [
+   {
+    "authors": "Rezazadeh F, Aali S, Sefidehkhan MN, Badicu G, Cavaggioni L, Ardigò LP",
+    "year": 2026,
+    "title": "Clinical balance deficits and gait alterations associated with Iliopsoas tightness in community-dwelling older adults: A cross-sectional study",
+    "venue": "PLoS One 21(11):e0357513",
+    "doi": "10.1371/journal.pone.0357513"
+   }
+  ],
+  "data_url": "https://zenodo.org/records/20835000",
+  "host": "Zenodo",
+  "formats": [
+   "CSV"
+  ],
+  "n_participants": 60,
+  "task": "walking",
+  "methods": [],
+  "populations": [
+   "older adults"
+  ],
+  "license": "CC BY 4.0",
+  "license_note": null,
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-11-29",
+   "how": "a deposit is titled like the paper (Zenodo)"
+  }
+ },
+ {
+  "id": "Iakovidis2026_JFunctMorpholKinesiol",
+  "label": "Iakovidis et al. 2026",
+  "year": 2026,
+  "lab": "Lytras (International Hellenic University)",
+  "papers": [
+   {
+    "authors": "Iakovidis P, Kasimis K, Kamparoudi GM, Georgoulas V, Algiounidis I, Tarfali G, Sidiropoulos N, Vergidou G, Sakellariou E, Lytras D",
+    "year": 2026,
+    "title": "Weight-Bearing Ankle Dorsiflexion in Older Adults with and Without a History of Falls: A Cross-Sectional Study of Associations with Balance, Functional Mobility, and Concern About Falling",
+    "venue": "J Funct Morphol Kinesiol 11(4):468",
+    "doi": "10.3390/jfmk11040468"
+   }
+  ],
+  "data_url": "https://zenodo.org/records/21882621",
+  "host": "Zenodo",
+  "formats": [
+   "SPSS"
+  ],
+  "n_participants": 90,
+  "task": "balance and posture",
+  "methods": [],
+  "populations": [
+   "older adults"
+  ],
+  "license": "CC BY 4.0",
+  "license_note": null,
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-11-29",
+   "how": "a deposit is titled like the paper (Zenodo)"
+  }
+ },
+ {
+  "id": "Zhang2026_NeuroscienceResearch",
+  "label": "Zhang et al. 2026",
+  "year": 2026,
+  "lab": "Umeda (Kyoto University)",
+  "papers": [
+   {
+    "authors": "Zhang Y, Nakamura T, Hanakawa T, Umeda T",
+    "year": 2026,
+    "title": "Serial dependence in haptic perception during active manual exploration",
+    "venue": "Neuroscience Research",
+    "doi": "10.1016/j.neures.2026.105158"
+   }
+  ],
+  "data_url": "https://zenodo.org/records/13958815",
+  "host": "Zenodo",
+  "formats": [],
+  "n_participants": null,
+  "task": "other",
+  "methods": [],
+  "populations": [],
+  "license": "CC BY 4.0",
+  "license_note": null,
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-11-29",
+   "how": "a deposit is titled like the paper (Zenodo)"
+  }
+ },
+ {
+  "id": "Orefice2026_AutismResearch",
+  "label": "Orefice et al. 2026",
+  "year": 2026,
+  "lab": "Mammarella (University of Padua)",
+  "papers": [
+   {
+    "authors": "Orefice C, Cardillo R, D’Antrassi P, Mammarella IC",
+    "year": 2026,
+    "title": "Kinematic Features of Handwriting Speed: A Comparative Study of Autistic and Non‐Autistic Youth",
+    "venue": "Autism Research",
+    "doi": "10.1002/aur.70389"
+   }
+  ],
+  "data_url": "https://osf.io/k2j9b/",
+  "host": "OSF",
+  "formats": [
+   "Excel",
+   "R"
+  ],
+  "n_participants": 204,
+  "task": "handwriting and drawing",
+  "methods": [],
+  "populations": [
+   "autism"
+  ],
+  "license": null,
+  "license_note": "No license is stated on the OSF project.",
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-11-29",
+   "how": "a deposit is titled like the paper (OSF)"
+  }
  }
 ]

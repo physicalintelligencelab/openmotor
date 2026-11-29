@@ -1,5 +1,5 @@
 {
- "last_run": "2026-11-26",
+ "last_run": "2026-11-29",
  "seen": {
   "doi:10.64898/2026.11.11.766003": "2026-11-25",
   "zenodo:24180454": "2026-11-25",
@@ -507,7 +507,111 @@
   "doi:10.64898/2026.06.28.735032": "2026-11-26",
   "figshare:33127718": "2026-11-26",
   "doi:10.64898/2026.11.19.767269": "2026-11-26",
-  "figshare:34807857": "2026-11-26"
+  "figshare:34807857": "2026-11-26",
+  "doi:10.31234/osf.io/8br3y_v1": "2026-11-29",
+  "github:franfrutos/continuous_tracking": "2026-11-29",
+  "zenodo:24543404": "2026-11-29",
+  "zenodo:24543405": "2026-11-29",
+  "zenodo:24543674": "2026-11-29",
+  "doi:10.1186/s12984-026-02140-1": "2026-11-29",
+  "doi:10.17028/rd.lboro.35143756": "2026-11-29",
+  "url:repository.lboro.ac.uk/articles/dataset/supplementary_information_files_for_alterations_in_bilateral_inter-joint_coordination_variability_and_intermuscular_coherence_in_individuals_with_unilateral_chronic_ankle_instability_during_landing_a_cross-sectional_study_/35143756": "2026-11-29",
+  "url:repository.lboro.ac.uk/articles/dataset/supplementary_information_files_for_alterations_in_bilateral_inter-joint_coordination_variability_and_intermuscular_coherence_in_individuals_with_unilateral_chronic_ankle_instability_during_landing_a_cross-sectional_study_/35143756/1": "2026-11-29",
+  "doi:10.31234/osf.io/fjwcg_v1": "2026-11-29",
+  "osf:3agwr": "2026-11-29",
+  "doi:10.1371/journal.pone.0362401": "2026-11-29",
+  "github:tmmurtola/reaching-arm-model": "2026-11-29",
+  "zenodo:23766614": "2026-11-29",
+  "doi:10.64898/2026.11.25.26368939": "2026-11-29",
+  "github:aguedaprojectugr/gait-variability-physical-fitness-and-dynamic-functional-connectivity": "2026-11-29",
+  "doi:10.21203/rs.3.rs-11677102/v1": "2026-11-29",
+  "osf:7dp3e": "2026-11-29",
+  "doi:10.31234/osf.io/teg2u_v2": "2026-11-29",
+  "figshare:12912257": "2026-11-29",
+  "doi:10.64898/2026.11.25.26368989": "2026-11-29",
+  "github:jcgriffis/adult_to_pediatric_lsm_translation": "2026-11-29",
+  "doi:10.31234/osf.io/pabxs": "2026-11-29",
+  "osf:cd765": "2026-11-29",
+  "doi:10.64898/2026.11.25.26368974": "2026-11-29",
+  "github:jcgriffis/pediatric_lesion_mapping": "2026-11-29",
+  "doi:10.64898/2026.11.25.26368990": "2026-11-29",
+  "github:leonardob92/broadness_meg_auditoryrecognition": "2026-11-29",
+  "github:leonardob92/lbpd-1.0": "2026-11-29",
+  "doi:10.1371/journal.pone.0360642": "2026-11-29",
+  "zenodo:17982957": "2026-11-29",
+  "zenodo:24328224": "2026-11-29",
+  "doi:10.1186/s11556-026-00436-8": "2026-11-29",
+  "figshare:35136741": "2026-11-29",
+  "figshare:35136744": "2026-11-29",
+  "figshare:35136750": "2026-11-29",
+  "doi:10.1007/s10439-026-04461-7": "2026-11-29",
+  "zenodo:19494070": "2026-11-29",
+  "zenodo:19494071": "2026-11-29",
+  "doi:10.31234/osf.io/sd2hq_v4": "2026-11-29",
+  "github:jgeller112/prequestions_eyetracking": "2026-11-29",
+  "doi:10.31234/osf.io/f2a9x": "2026-11-29",
+  "osf:63xr2": "2026-11-29",
+  "doi:10.31234/osf.io/qukgy_v2": "2026-11-29",
+  "zenodo:24402593": "2026-11-29",
+  "doi:10.64898/2026.11.19.26368470": "2026-11-29",
+  "github:panzerfaustanan/diabetic-ckd-questionnaire-evaluation": "2026-11-29",
+  "mendeley:hjkzgbxgv5": "2026-11-29",
+  "zenodo:23758090": "2026-11-29",
+  "doi:10.1186/s12870-026-09855-2": "2026-11-29",
+  "figshare:35126326": "2026-11-29",
+  "doi:10.64898/2026.11.24.768887": "2026-11-29",
+  "github:sbcny/mbco_scp_interaction_adjacent_tissue_spots": "2026-11-29",
+  "doi:10.1159/sfn/aeuag015": "2026-11-29",
+  "figshare:34521873": "2026-11-29",
+  "doi:10.1186/s13023-026-04579-w": "2026-11-29",
+  "figshare:35126346": "2026-11-29",
+  "figshare:35126349": "2026-11-29",
+  "doi:10.64898/2026.11.17.26368319": "2026-11-29",
+  "github:purevdorj-ayurzana/clinicaltrials_registry_pipeline": "2026-11-29",
+  "github:purevdorj-ayurzana/rct_abstract_classifier": "2026-11-29",
+  "doi:10.31234/osf.io/nyarj": "2026-11-29",
+  "github:anula01/predictive-inference-study": "2026-11-29",
+  "doi:10.1039/d6dt02366e": "2026-11-29",
+  "doi:10.5517/ccdc.csd.cc2swts9": "2026-11-29",
+  "doi:10.5517/ccdc.csd.cc2swttb": "2026-11-29",
+  "doi:10.5517/ccdc.csd.cc2swtvc": "2026-11-29",
+  "doi:10.5517/ccdc.csd.cc2swtwd": "2026-11-29",
+  "doi:10.1038/s41591-026-04530-3": "2026-11-29",
+  "doi:10.5061/dryad.x0k6djj1h": "2026-11-29",
+  "doi:10.3758/s13414-026-03376-8": "2026-11-29",
+  "osf:v524h": "2026-11-29",
+  "doi:10.64898/2026.11.25.26369004": "2026-11-29",
+  "github:npnl/atlas": "2026-11-29",
+  "doi:10.64898/2026.11.19.767848": "2026-11-29",
+  "github:jaykishanpatel/irnet_supporting": "2026-11-29",
+  "doi:10.64898/2026.11.18.767548": "2026-11-29",
+  "github:gblackburne/natural-info": "2026-11-29",
+  "openneuro:ds006642": "2026-11-29",
+  "doi:10.1162/imag.a.1467": "2026-11-29",
+  "osf:jxwsg": "2026-11-29",
+  "doi:10.31234/osf.io/czurg": "2026-11-29",
+  "osf:4y3hr": "2026-11-29",
+  "doi:10.1007/s11525-026-09473-6": "2026-11-29",
+  "osf:dhyzb": "2026-11-29",
+  "doi:10.64898/2026.11.25.26368820": "2026-11-29",
+  "github:sahar-allouch/ecolovim-dbs-lfp-home-vs-clinic": "2026-11-29",
+  "doi:10.3390/biology15222125": "2026-11-29",
+  "figshare:34799682": "2026-11-29",
+  "doi:10.7717/peerj.21973": "2026-11-29",
+  "doi:10.34691/uchile/g2rlvp": "2026-11-29",
+  "doi:10.1371/journal.pone.0357513": "2026-11-29",
+  "zenodo:20835000": "2026-11-29",
+  "zenodo:20835001": "2026-11-29",
+  "doi:10.3390/jfmk11040468": "2026-11-29",
+  "zenodo:21882620": "2026-11-29",
+  "zenodo:21882621": "2026-11-29",
+  "doi:10.1016/j.neures.2026.105158": "2026-11-29",
+  "zenodo:13958814": "2026-11-29",
+  "zenodo:13958815": "2026-11-29",
+  "doi:10.1016/j.cortex.2026.10.011": "2026-11-29",
+  "osf:kdcnf": "2026-11-29",
+  "doi:10.1002/aur.70389": "2026-11-29",
+  "osf:k2j9b": "2026-11-29"
  },
  "held": {
   "zenodo:24447994": {
@@ -603,11 +707,6 @@
   "zenodo:24452075": {
    "title": "Data and code for: Post-movement beta oscillations signal whether a movement is part of a motor sequence during procedural learning",
    "url": "https://zenodo.org/records/24452075",
-   "first_seen": "2026-11-25"
-  },
-  "zenodo:24543405": {
-   "title": "Continuous Tracking of Subjective Visibility: Data, code, and materials",
-   "url": "https://zenodo.org/records/24543405",
    "first_seen": "2026-11-25"
   },
   "zenodo:24369541": {
@@ -909,6 +1008,91 @@
    "title": "Acoustic analysis of pre- and postoperative speech in children with posterior fossa tumours",
    "url": "https://osf.io/qde93/",
    "first_seen": "2026-11-25"
+  },
+  "zenodo:24496086": {
+   "title": "W3-PPG: A synchronized multimodal dataset of PPG and inertial signals from multiple wearable devices",
+   "url": "https://zenodo.org/records/24496086",
+   "first_seen": "2026-11-29"
+  },
+  "zenodo:24623639": {
+   "title": "Movement Variability and Functional Impairment in Chronic Stroke: Supporting Research Dataset",
+   "url": "https://zenodo.org/records/24623639",
+   "first_seen": "2026-11-29"
+  },
+  "zenodo:24621762": {
+   "title": "Psychosocial Research in Developmental Stuttering Across the Lifespan: Data, Code, and Materials for a Comparative Bibliometric and Content Analysis",
+   "url": "https://zenodo.org/records/24621762",
+   "first_seen": "2026-11-29"
+  },
+  "zenodo:24550546": {
+   "title": "AUTOMATING INFORMATION AND LIBRARY CENTER SERVICES USING WEB TECHNOLOGIES",
+   "url": "https://zenodo.org/records/24550546",
+   "first_seen": "2026-11-29"
+  },
+  "zenodo:24544934": {
+   "title": "PPDS: plantar pressure data set",
+   "url": "https://zenodo.org/records/24544934",
+   "first_seen": "2026-11-29"
+  },
+  "zenodo:24619877": {
+   "title": "NEUROPHYSIOTHERAPY FOLLOWING CEREBELLOPONTINE ANGLE TUMOUR EXCISION: A CASE REPORT",
+   "url": "https://zenodo.org/records/24619877",
+   "first_seen": "2026-11-29"
+  },
+  "zenodo:24618801": {
+   "title": "Coded evidence matrix and analysis code for a reproducible framework for synthesising fragmented sports-science evidence (kinesiology taping and postural control in football)",
+   "url": "https://zenodo.org/records/24618801",
+   "first_seen": "2026-11-29"
+  },
+  "zenodo:24554176": {
+   "title": "Dynamic arbitration between model-based and model-free reinforcement learning strategies underlies action selection in reachable space",
+   "url": "https://zenodo.org/records/24554176",
+   "first_seen": "2026-11-29"
+  },
+  "zenodo:24631670": {
+   "title": "Electrode configuration and decoding of functional hand movements after transradial limb loss: a secondary analysis of NinaPro DB3",
+   "url": "https://zenodo.org/records/24631670",
+   "first_seen": "2026-11-29"
+  },
+  "zenodo:24498489": {
+   "title": "GRASP Taxonomy Hand Motion Dataset",
+   "url": "https://zenodo.org/records/24498489",
+   "first_seen": "2026-11-29"
+  },
+  "doi:10.58032/agh/d5wlm0": {
+   "title": "Treadmill walking at prescribed strides per breath: kinematics, respiration, and gas exchange",
+   "url": "https://doi.org/10.58032/agh/d5wlm0",
+   "first_seen": "2026-11-29"
+  },
+  "doi:10.57760/sciencedb.j00240.000b4": {
+   "title": "Companion resources for “Three-dimensional human mesh reconstruction with fixed and moving cameras: a survey” 《固定与移动相机下的三维人体网格重建综述》配套资源",
+   "url": "https://doi.org/10.57760/sciencedb.j00240.000b4",
+   "first_seen": "2026-11-29"
+  },
+  "figshare:35150143": {
+   "title": "When Collocational Properties Meet Cognitive Capacity: Collocational Processing in Japanese-to-Chinese Sight Translation",
+   "url": "https://figshare.com/articles/dataset/_b_When_Collocational_b_b_b_b_Properties_b_b_b_b_Meet_Cognitive_Capacity_Collocational_Processing_in_Japanese-to-Chinese_Sight_Translation_b_/35150143",
+   "first_seen": "2026-11-29"
+  },
+  "doi:10.57754/fdat.8b78j-xpm63": {
+   "title": "TEA Preparation Object-interaction dataseT (TEAPOT)",
+   "url": "https://doi.org/10.57754/fdat.8b78j-xpm63",
+   "first_seen": "2026-11-29"
+  },
+  "doi:10.57754/fdat.8qda6-emw49": {
+   "title": "TEA Preparation Object-interaction dataseT (TEAPOT)",
+   "url": "https://doi.org/10.57754/fdat.8qda6-emw49",
+   "first_seen": "2026-11-29"
+  },
+  "figshare:35135242": {
+   "title": "Piano Performance - Tactile Sensitivity",
+   "url": "https://figshare.com/articles/dataset/_b_Piano_Performance_-_b_b_Tactile_Sensitivity_b_/35135242",
+   "first_seen": "2026-11-29"
+  },
+  "zenodo:24155451": {
+   "title": "Behavioral Signals of Chatbot Reliance: A Session-Level Dataset Logged User Interactions with an LLM Assistant Across Task Domains",
+   "url": "https://zenodo.org/records/24155451",
+   "first_seen": "2026-11-29"
   }
  },
  "watch": {
@@ -916,2226 +1100,2880 @@
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Engagement of motor and perceptual awareness when learning to reach with mirror reversed feedback.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1038/s41562-026-02622-1": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Long-term development of a motor memory.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1007/s00426-026-02426-y": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "A concurrent working memory task disrupts motor performance but preserves adaptation during dexterous object manipulation.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1037/xlm0001663": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Increased vowel contrast and intelligibility in connected speech induced by sensorimotor adaptation.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1053/j.sult.2026.11.002": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Dynamic Brain Network Transitions and Sensorimotor Performance Across the Adult Lifespan.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1080/00222895.2026.2754482": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Are Humans Perceptually and Motorically Prepared for Interstellar Travel? Lessons from Microgravity for Multigenerational Spaceflight.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1038/s41593-026-02505-8": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Microglia mediate motor memory decay through activity-dependent phagocytosis of myelin sheaths.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1080/0964704x.2026.2736069": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Beethoven's progressive hearing loss: Neuroplasticity and musical adaptation.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.64898/2026.11.20.765987": {
    "first_seen": "2026-11-25",
    "preprint": true,
    "title": "Preparatory beta activity reflects the precision demands of an upcoming movement",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1155/np/6307372": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "The Sleep-Aging-Motor Memory Triad: A Systematic Review of Task-Dependent Consolidation and Neuroplasticity.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3389/fnhum.2026.2002490": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Temporal dissociation across the eye-brain-muscle cascade delineates a preparation window before muscle activation in subacute stroke.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1177/15459683261501505": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Increased Task Precision Demands Disproportionately Reduce Paretic Arm Choice After Right-Hemisphere Stroke.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1007/s11357-026-02661-6": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Neuromodulation of cortical networks facilitates motor generalization of balance training in older adults.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1007/s00221-026-07430-7": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Direction- and distance-dependent asymmetry of kinematics and kinetics for pointing movements.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.jht.2026.09.028": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "The effect of motor learning exercises on motor imagery, function, pain, and grip strength in individuals with chronic lateral epicondylitis: A randomized controlled trials.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.23736/s0022-4707.26.18208-5": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Comparative effects of internal and external feedback during learning of a complex motor skill.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3389/fncel.2026.1953701": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "HCAR1-mediated lactate signaling: implications for neuronal excitability and nervous system function.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3389/fpsyg.2026.1946151": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Effects of AI-based real-time feedback on students' motor-skill performance in physical education: a systematic review and meta-analysis.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.46292/sci26-00034": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Circadian Disruption and Chrono-rehabilitation After Spinal Cord Injury.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1002/ejsc.70292": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Active Inference and Predictive Processing for Skill Learning: Implications for Skill Acquisition in Coaching Practice.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.neuroscience.2026.11.036": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "LOCALIZED shoulder fatigue alters early movement scaling during learning of Upper-Limb orientation.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.2147/copd.s659007": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Sensorimotor Impairments and Task-Specific Virtual Reality-Augmented Balance Rehabilitation in Chronic Obstructive Pulmonary Disease: A Narrative Review.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1515/revneuro-2026-0150": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Effects of frontal gamma transcranial alternating current stimulation on cognitive functions in healthy adults: a review.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.brs.2026.103253": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "No effects of single-session concurrent tDCS on explicit motor sequence learning in healthy adults with conventional 2 mA and tangential 6 mA currents.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1002/dev.70221": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Sensorimotor Scaffolding of Speech In Utero: The Vibro-Mechanical Imprinting Hypothesis (VMI).",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1177/11795565261502550": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Early Intensive Physiotherapy Drives Functional Recovery in Pediatric Acute Disseminated Encephalomyelitis: A Quantified Case Report.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.64898/2026.11.12.766205": {
    "first_seen": "2026-11-25",
    "preprint": true,
    "title": "Cerebellar transcranial AC stimulation produces frequency and phase-dependent changes in Purkinje cell complex spike waveform",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/b978-0-443-27442-8.00006-8": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Effect of noninvasive brain stimulation on voluntary movements.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/b978-0-443-27442-8.00008-1": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Induction of motor system plasticity using transcranial magnetic stimulation.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.64898/2026.11.08.764653": {
    "first_seen": "2026-11-25",
    "preprint": true,
    "title": "Same Movements, Different Skills: How Context Shapes Learning in Humans and Neural Networks",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1109/ro-man72286.2026.11714628": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Bimanual Ophthalmic Trocar Insertion: A Comparative Analysis of Manual vs. Robot-Assisted Performance.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.actpsy.2026.108159": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Cross-cultural comparison of adult gesture adaptations to present and imagined child and adult listeners.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1080/17518423.2026.2756584": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Effects of Hand-Arm Bimanual Intensive Therapy Including Lower Extremities (HABIT-ILE) on activity and participation outcomes in children with cerebral palsy: a systematic review and meta-analysis.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3390/jcm15218427": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Acute Responses in Dynamic Balance, Vertical Jump Performance, and Visuomotor Reaction Time Following Ankle Kinesio Taping and Dynamic Taping in Competitive Basketball Players: A Within-Subject Study.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1080/21622965.2026.2762453": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Visual-perceptual and visuomotor task performance in preschool developmental language disorder: group-specific associations with receptive and expressive language.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1177/00315125261504507": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Relationship Between Spine Deformity and Motor Control With Neurosensory Asymmetry in Patients With Lenke Type 1 Scoliosis - A Pilot Study.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1080/02640414.2026.2765996": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Multicomponent predictors of motor competence in university students: Physical fitness outweighs cognitive and dual-task contributions.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1186/s13063-026-09968-x": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Motor control exercises with and without the McKenzie method of mechanical diagnosis and therapy for fear-avoidance beliefs in chronic low back pain: a two-arm, parallel-group superiority randomized controlled trial protocol.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.64898/2026.11.20.766579": {
    "first_seen": "2026-11-25",
    "preprint": true,
    "title": "Tensor decomposition for data-driven analysis of OP-MEG: a feasibility study",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1523/jneurosci.1188-26.2026": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Embodied Computation: How Does Embodiment Impact Sensorimotor and Cognitive Processing?",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.64898/2026.11.06.764525": {
    "first_seen": "2026-11-25",
    "preprint": true,
    "title": "Automatic orofacial behaviors remap within cortical substrates for voluntary motor control in freely moving primates",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1109/tnsre.2026.3752929": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Characteristics of EEG Microstate Analysis of Power Grip and Precision Grip Hand Movements From Motor Planning to Execution.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.2196/98655": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Effects of BlazePod Visual Stimulus Training on Reaction Time, Agility, and Shooting in Youth Basketball Players: Randomized Controlled Trial.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1177/10998004261508108": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Effects of a Structured Motor Control-Based Exercise Program on Functional Mobility, Respiratory Measures, and Quality of Life in Community-Dwelling Older Women: A Randomized Controlled Trial.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3758/s13423-026-03041-z": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Toward a comprehensive view of peripersonal space: From upper-limb foundations to lower-limb frontiers.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.isci.2026.118167": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Hippocampal theta aligns to paw movements during a forelimb-dominated sensorimotor behavior.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1177/24741264251385968": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Bimanual Endoscopic Pars Plana Vitrectomy Technique.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1093/brain/awag408": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Motor system inefficiency as an activity-dependent amplifier of fatigue in multiple sclerosis.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1093/ptj/pzag123": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Changes in the Temporal Relationship Between Visual Information and Center of Pressure Displacements in Preterm Children: A Comparative Cross-Sectional Study.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1044/2026_jslhr-26-00118": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "A \"Basin of Attraction\" Theory of Speech Initiation and Stuttering.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1007/s00221-026-07432-5": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Investigating the influence of gravity on disgust perception.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1001/jamanetworkopen.2026.43492": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Hand-Arm Bimanual Intensive Therapy Including Lower Extremities in Preschoolers With Bilateral Cerebral Palsy: A Randomized Clinical Trial.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1002/cne.70226": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "The Case for a Link Between Meissner's Corpuscle Density in the Digits and Hand Use: A Comparative Study in Nonhuman Primates.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1159/bbe/abqag011": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "The Computational Functions of the Inferior Olive: Clues From Evolution.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3389/fped.2026.2010204": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Overweight, obesity, and sex differences in the acquisition of aquatic motor competence among 4-5-year-old preschool children: a quasi-experimental study.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1123/japa.2025-0147": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "The Berg Balance Scale Short Form: A Rasch Analysis Method.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1002/hed.70536": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Far Medial Endoscopic Transcervical Approach for Excision of a Recurrent Clival Chordoma Involving the Parapharyngeal and Prevertebral Spaces.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.actpsy.2026.108140": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "A variability-based account of motor coordination in joint action: the co-adaptability perspective.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1155/crnm/2964319": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Mirror Movements in a Child With a TUBB-Related Tubulinopathy: Expanding the Phenotypic Spectrum.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.brainres.2026.150631": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Hemisphere-specific neuroplasticity after basal ganglia stroke: divergent patterns of brain reorganization revealed by fALFF and ReHo.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.5334/pme.2306": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Navigating Intimate Physical Examination: A Qualitative Study of OBGYN Residents' Experiences of Supervising Medical Students.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3389/fpain.2026.1898579": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Peripheral effector functions of sensory axons.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3389/fsurg.2026.1927443": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Endoscopic versus microscopic ear surgery in surgical education: a systematic review.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3389/fneur.2026.1882719": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Therapy onset and characteristics associated with improvement following HABIT-ILE in infants with unilateral cerebral palsy: secondary analysis of a randomized controlled trial.",
-   "title_checks": 1
-  },
-  "10.1016/j.cell.2026.09.008": {
-   "first_seen": "2026-11-25",
-   "preprint": false,
-   "title": "Single-cell analysis of chromatin state and transcriptome in the human basal ganglia.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1111/tops.70097": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Developmental Analysis of Drawing Sequences: How Young Children and Adults Organize Object Parts in Line Drawing.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.wocn.2026.101544": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "The effect of preverbal message planning on inhalation depth in narrative speech.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.cell.2026.10.031": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Toward an integrated framework for a human and mammalian brain cell atlas.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.cell.2026.10.012": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Cross-species multiomic atlas of the primate basal ganglia.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1007/s10143-026-04596-0": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Outcomes of kyphectomy in children with myelomeningocele: a systematic review with exploratory study-level analysis and two illustrative cases.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3390/s26216700": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Toward Robust and Reliable Muscle Synergy Analysis: A Methodological Survey of Synergy Extraction.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1121/10.0047515": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Rethinking dual-task interference on speech: Evidence from spectro-temporal reduction, within-word Vowel-to-Vowel coarticulation, and acoustic variability.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1007/s00787-026-03220-2": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Neurocognitive profiles structure heterogeneous treatment response to bumetanide in neurodevelopmental disorders: secondary analysis of a multiple baseline single-case experimental design.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1007/s11701-026-04197-5": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Surgical Intelligence Labs: a technical feasibility study of smartphone-based egocentric data capture and computational retargeting for robotic surgery.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1111/joor.70382": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Oral Sensory Loss Alters Masticatory Amplitude but Not Rhythm.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3389/fspor.2026.1918375": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "A single session of transcranial static magnetic stimulation placed over the visual cortex was not associated with measurable changes in dynamic stability or static postural control in individuals with recurrent lateral ankle sprains: a randomized double-blind placebo-controlled trial.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.2147/imcrj.s650965": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Rare Sites of Metastases to the Breast and Integumentary System in Advanced Cervical Cancer at Initial Presentation in Eastern Uganda: A Case Report.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.cell.2026.10.019": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Multimodal single-cell epigenomic and 3D genome atlas of the human basal ganglia.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1098/rsif.2026.0188": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Motor task mechanics structures muscle activities similar to synergies.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3389/fbioe.2026.1964470": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Recent applications of neural interfaces in musculoskeletal disorders: from rehabilitation to regeneration.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1002/advs.78517": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Spinal Cord-Computer Interface for Motor Recovery After Spinal Cord Injury: Conceptual Framework, Mechanisms, and Clinical Translation.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.2147/jpr.s654506": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Integrated Management of Myofascial Pain Syndrome with Acupuncture, Tuina, and Rehabilitation: A Narrative Review.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1007/s00221-026-07442-3": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Location-dependent effects of vibrotactile stimulation on finger position sense acuity and related somatosensory cortical responses.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.7759/cureus.117854": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Enhancing Median Nerve Regeneration: A Literature Review of Electrical Stimulation and Adjunctive Strategies.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/b978-0-443-27442-8.00012-3": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Corticomuscular or electroencephalography-electromyography coherence and intermuscular or electromyography-electromyography coherence.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1088/1741-2552/aec0d0": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Spinal cord-computer interfaces for neurorehabilitation: Technical challenges and clinical perspectives.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1109/tbme.2026.3752549": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "A 2-DoF Wearable Robot for Measuring Coupled Wrist Stiffness in Humans.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1177/2161783x261495801": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Structuring Exergame Program for Unilateral Cerebral Palsy with Multi Criteria Decision-Making: Randomized Trial Exergaming in Cerebral Palsy Rehabilitation.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.psychsport.2026.103289": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "More effort, more variability, but greater relative precision: Distributional modeling of effort-performance coupling.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/b978-0-443-27442-8.00007-x": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Long-latency reflex and cutaneous reflex.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.jbiomech.2026.113679": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "State-space dynamics of joint coordination reveal preserved directional structure across running speeds.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/bs.pbr.2026.09.011": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Neuroscience-informed psychoeducation in functional neurological disorders.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.2340/jrm.v58.46784": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "XR serious games for phantom limb pain, neurofunctional recovery, and prosthetic adoption: a systematic review.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1007/s00429-026-03226-1": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Spatial and functional organization of the somato-cognitive action network (SCAN) during cue and execution of motor tasks.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1080/09593985.2026.2763625": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Effects of chronic neck pain on sensory organization and multidimensional postural control: A case-control study.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1080/17518423.2026.2756593": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Pilot study of neurotransmission cognitive therapy using ultra-low-frequency vibration waves in children with cerebral palsy-associated spastic dysarthria.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1080/09593985.2026.2758390": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Effects of adjunctive craniosacral therapy to conventional physiotherapy on postural responses and autonomic function in individuals with multiple sclerosis: a randomized controlled trial.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1177/15459683261501518": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Compensatory Trunk Neuromuscular Control During Early Rehabilitation After Motor Incomplete Spinal Cord Injury.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.tine.2026.100305": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Literacy training in kindergarten children using pencil, virtual keyboard, or tablet stylus: Writing-medium effects on training-induced event-related potential modulations during letter viewing.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3389/fpsyg.2026.1976703": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Subcortical contributions to associative learning and cognitive control in cerebellar degeneration.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1002/brb3.71908": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Resting-State Functional Alterations Associated With Endurance Training in Amateur Marathon Runners.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1186/s11689-026-09730-z": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Minimally verbal status in children with intellectual disability of genetic origin - prevalence, functional impact and relationship with motor skills: evidence from the IMAGINE-ID cohort.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.jht.2026.08.006": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Rehabilitation strategies for carpal instability: A scoping review of conservative and postsurgical interventions.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3389/fped.2026.1867739": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Applications of non-invasive brain stimulation in the treatment of children with cerebral palsy: a narrative review.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1113/jp292458": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Loud acoustic stimulation reveals an online reticulospinal contribution to long-latency reflexes in humans.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.64898/2026.11.08.765154": {
    "first_seen": "2026-11-25",
    "preprint": true,
    "title": "Pupil size reflects effort but not motor fatigability during a sustained motor task",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3389/fpain.2026.1858856": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Core cognition therapy for chronic low back pain: reactivating automatic postural stabilization through ideomotor-mediated interruption of the pain-guarding cycle.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3389/fpain.2026.1945745": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Pain attenuation during task: a proof-of-concept study for a new scoring metric to capture individual differences in chronic pain changes by task engagement.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1186/s13102-026-01949-6": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Asymmetry of inter-joint coordination patterns and variability between dominant and non-dominant legs during landing in young healthy adults: a cross-sectional study.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/b978-0-443-27442-8.00009-3": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Transcranial magnetic stimulation: Negative motor effects (contralateral and ipsilateral silent periods).",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1186/s12984-026-02096-2": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Impacts of emotional priming during multiple object tracking tasks on drop landing strategy in individuals with functional ankle instability: an exploratory study.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1109/tnsre.2026.3753682": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Effects of Cognitive-Motor Dual-Task on Gait Characteristics and Dynamic Stability During Obstacle Crossing in Older Adults With and Without Mild Cognitive Impairment.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1097/md.0000000000051485": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Effects of slow-belt split-belt treadmill training on balance, walking speed, and activities of daily living in patients with subacute stroke: A pilot randomized controlled trial.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.jisako.2026.101245": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Altered quadriceps forces and patellofemoral joint loading during walking in adolescents with patellar instability.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1177/09287329261506774": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Short-term effects of resistive overground walking with a wearable hip exoskeleton on lower-limb strength and trunk muscle morphology in adults with high BMI: A pilot randomized trial.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.gaitpost.2026.110707": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Normative values of spatiotemporal parameters and three-dimensional gait kinematics in 500 healthy Korean individuals: Age- and sex-stratified reference data.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3390/s26217029": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Sensor Fusion Pipeline for Gait Analysis Using Insole-Embedded Inertial Measurement Units (IMUs).",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1111/ejn.70761": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Treadmill Walking Differentially Modulates Early Auditory Responses to Standard and Deviant Sounds.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1007/s00426-026-02424-0": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Mapping perceived and actual walking speed during overground locomotion: an initial psychophysical approach in healthy adults.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.jbiomech.2026.113662": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Gait kinematics and toe-clearance in younger and healthy older adults: A comparison accounting for walking speed.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.jbiomech.2026.113605": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Perturbing gait stability during treadmill walking with destabilizing functional electrical stimulation.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.jbspin.2026.106162": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Rethinking gait analysis in osteoarthritis: Emerging technologies.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.gaitpost.2026.110711": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Comparative study on biomechanical and metabolic characteristics of anterior arm crutches and axillary crutches under non-weight-bearing three-point gait conditions.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1038/s41591-026-04725-8": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Deep learning-based gait analysis predicts multisystem health phenotypes.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3389/fresc.2026.1950206": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Individual step and participant mean validation of Gaitly's smartphone video-based gait analysis system.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3389/fspor.2026.1973398": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Exploring associations of perceived mental fatigue and perceived energy with gait characteristics during level and downhill walking in healthy young adults.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1177/10538135261501052": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Current Clinical Practice and Barriers to Instrumented Gait Assessment in Stroke Rehabilitation: A Cross-Sectional Survey.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.msard.2026.108073": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Lower limb muscles weakness, strength asymmetries and reduced ankle joint mobility impair gait speed in people with multiple sclerosis.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.gaitpost.2026.110699": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Inertial measurement unit-based gait analysis for objective assessment of vestibular rehabilitation.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1002/msc.70308": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Isolated Aerobic Exercise in Conservatively Managed Lumbar Disc Herniation: A Structured Narrative Review of a Sparse Evidence Base.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1109/tnsre.2026.3756438": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Effects of Visual Feedback-Based Closed-Loop Dynamic Rehabilitation Training on Post-Stroke Gait Muscle Synergy and Entropy Features.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1186/s12902-026-02519-0": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Effects of wearable hip exoskeleton-assisted postprandial walking on glycemic responses in patients with type 2 diabetes: a randomized crossover study.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1080/10255842.2026.2755547": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "An end-to-end residual convolutional Kolmogorov-Arnold Network framework for robust gait phase recognition from surface EMG.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1007/s00415-026-14262-6": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Efficacy and mechanisms of supplementary motor area rTMS for freezing of gait in Parkinson's disease: a randomized sham-controlled trial.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.gaitpost.2026.110712": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Muscle coordination networks during human walking revealed by graphical LASSO analysis at individual and population levels.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.2460/ajvr.26.08.0345": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Evaluation of the efficacy of extended-release buprenorphine (Ethiqa XR) using objective gait analysis in dogs.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1007/s00415-026-14245-7": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Multidimensional characterization of motor impairment in distal and myofibrillar myopathies: a multicenter study integrating functional and digital outcome measures.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3389/fdgth.2026.1909802": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Agreement of consumer wearable pulse oximeters across activity conditions and skin pigmentation.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.cct.2026.108531": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Acute haemodynamic, neuromuscular, and perceptual responses to walking with blood flow restriction in older adults: protocol for a randomized within-subject crossover trial.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.gaitpost.2026.110686": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Gait variability as a predictor of fall risk in patients with stroke: A 6-month prospective cohort study with survival analysis.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3389/fpsyg.2026.1980345": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Empirical study on how lower limb exoskeleton robots improve older adults' physical performance through psychological mechanisms.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.wneu.2026.125480": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Ultrasound transcranial brain pulsatility in idiopathic normal pressure hydrocephalus: a prospective exploratory study.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1186/s42492-026-00237-x": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Spatiotemporal graph convolutional network for robust three-dimensional worker pose estimation from single-camera video with application to real-time ergonomic risk assessment.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3390/s26216960": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Muscle Activation Timing and Synergies During End-Effector Robot-Assisted Gait: A Surface EMG Study.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3389/fneur.2026.1941016": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Turning behavior links cognitive and motor function to safe mobility post-stroke: a cross-sectional mediation analysis.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1088/1873-4030/aec5f8": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "A Wearable Pressure-Sensor-Based System for Gait Cycle Analysis: Evaluation and Preliminary Clinical Assessment.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3390/ani16213435": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Short-Term Effects of Meloxicam and Marine-Based Fatty Acid Compounds on Objective Limb Loading and Owner-Reported Outcomes in Dogs with Hip Osteoarthritis: A Randomized, Double-Blind, Placebo-Controlled Trial.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3389/fvets.2026.1934484": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Limitations of transmucosal ketamine administration for chronic pain in dogs with osteoarthritis.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.jbiomech.2026.113693": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Sound-limb propulsive impulse after lower-limb amputation increases with amputation level but is not driven by peak ankle power.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.wneu.2026.125505": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Spine shortening osteotomy improves gait quality after one year in tethered cord syndrome: a retrospective case series.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1097/md.0000000000051677": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Sit-to-stand performance and gait symmetry in older adults with sarcopenia and sarcopenic obesity: A cross-sectional comparative study of lower limb motor function.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.gaitpost.2026.110706": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Propulsion-related gait characteristics in individuals using hip disarticulation prostheses.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1109/jbhi.2026.3753396": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "G-MCL: Gait-Oriented Multi-Criteria Design of Sparse Plantar Sensors for High-Fidelity Analysis.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1186/s13102-026-01979-0": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "An innovative approach for personalized energy expenditure estimation using physiological measurements and gait characteristics: an artificial intelligence-based study.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.gaitpost.2026.110687": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Age-related kinematic and kinetic patterns during sit-to-stand and stand-to-sit in chronic non-specific low back pain patients: A secondary exploratory analysis.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.gaitpost.2026.110703": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Using a sacral cluster to improve pelvic tracking during gait in overweight individuals.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1097/bpo.0000000000003526": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "A Multimodal Intervention Model Integrating Cognitive Behavioral Education and Health Care Collaboration for Flatfoot Prevention in Children: A Multicentre Cohort Study and Randomized Controlled Trial.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1371/journal.pone.0363369": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Comparative evaluation of single and multiple camera-based pose estimation methods for gait spatiotemporal parameter estimation.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3389/fresc.2026.2010337": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Long-term exercise-based rehabilitation after limb-salvage surgery for lower-extremity dedifferentiated liposarcoma: a case report.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1093/burnst/tkag068": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Prussian Blue nanozyme-reinforced dynamic gelatin methacryloyl hydrogel enables microenvironment modulation and functional recovery in volumetric muscle loss.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3390/s26216939": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "A Brace-Integrated Fiber Bragg Grating Sensor with a Multi-Hardness Silicone Strain Transfer Substrate for Knee Flexion Monitoring: A Proof-of-Concept Study.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3390/jcm15218284": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Single-Leg Weight-Bearing Reveals Hidden Varus Deformity in Knee Osteoarthritis.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1111/os.70472": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Foot Morphology Asymmetry, Gait Biomechanics, and Trunk Muscle Activation in Adolescents With Major Thoracic Idiopathic Scoliosis: A Cross-Sectional Study.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1007/s10072-026-09520-4": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Task-state prefrontal cortex activation differences between executive dysfunction and perceptual dysfunction phenotypes of freezing of gait in Parkinson's disease during the medication ON state: a retrospective fNIRS study.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1038/s41598-026-64594-6": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Machine learning prediction of self-reported real-world knee osteoarthritis pain from wearable accelerometer-derived gait features.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1186/s12984-026-02134-z": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Correlation between gait quality, walking speed, and endurance and their changes in patients with cerebral palsy: improved quality does not always mean faster walking or greater distance.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3389/fbioe.2026.1939545": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Detecting sleep deprivation from running biomechanics using machine learning classification: a comparison between wearable and laboratory motion capture.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1097/jsm.0000000000001529": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Running Gait Biomechanics Associated With Tibial Bone Stress Injuries Among Adolescent Athletes.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1111/head.70267": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Spreading voltage buildup in high density EEG during migraine aura: A longitudinal single-patient study.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.64898/2026.11.13.26368039": {
    "first_seen": "2026-11-25",
    "preprint": true,
    "title": "Inter-articulatory Timing of Vocalic Tongue Body and Jaw Movements across Talkers with Dysarthria due to Various Neurological Conditions",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1126/science.aef8963": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "A neural code for generative speech production in human Wernicke's area.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/bs.pbr.2026.09.012": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Neuroscience-informed psychoeducation for stuttering and other speech disorders.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.jfludis.2026.106265": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Individual factors associated with stuttering anticipation frequency and avoidance responses in adults who stutter.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1590/1516-3180.2026.3618.17092026": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Hearing in Noise Test (HINT) in pediatric stuttering: a cross-sectional study of speech perception in noise performance in children who stutter.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.jfludis.2026.106269": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Two-year follow-up of school-age children after Lidcombe Program treatment for stuttering.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/bs.pbr.2026.10.004": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Neuroscience-informed psychoeducation for multiple sclerosis: A clinical framework for high-impact symptoms and family-centered care.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1037/rev0000654": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Cycles of discourse, speech dysfluency, and active inference.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.64898/2026.11.19.767958": {
    "first_seen": "2026-11-25",
    "preprint": true,
    "title": "Neural competition predicts speech production advantages in congenital amusia",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1044/2026_jslhr-26-00454": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "A Network Analysis of Attitudes Toward People Who Stutter From the Public Opinion Survey of Human Attributes-Stuttering Database.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1515/phon-2025-0035": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Cross-tonal and cross-generational variability of laryngeal contrasts in Shuangfeng Xiang Chinese.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1002/aur.70375": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Multimodal Communication in Early Autism: A Microanalytic Investigation of Gesture, Speech, and Temporal Synchrony During Parent-Child Interaction.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.jfludis.2026.106273": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "A realist process evaluation of the TreatPaCS trial for preschool age children who stutter as theory building for further exploration.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1044/2026_ajslp-26-00276": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Clinical Features of Childhood Apraxia of Speech Across Languages: A Scoping Review.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.jfludis.2026.106267": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Palin Stammering Therapy for School-aged Children: Early evidence.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.jvoice.2026.10.081": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Prosodic Characteristics in Cis and Trans Voices: Acoustic and Perceptual-Auditory Analysis.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1044/2026_ajslp-26-00259": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Pretreatment Speaking Rate Predicts Gains in Communicative Effectiveness Following SPEAK OUT! Treatment for Parkinson's Disease.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3791/72738": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "A Speech Production-Perception Workflow for Examining Potential Contact Effects on Mandarin Phonetic Variation Among High School Teachers in Guilin.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1044/2026_jslhr-26-00030": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Identifying Dysarthria Subgroups in Talkers With Parkinson's Disease.",
-   "title_checks": 1
-  },
-  "10.1016/j.cortex.2026.10.011": {
-   "first_seen": "2026-11-25",
-   "preprint": false,
-   "title": "Spatiotemporal dynamics of interoceptive conceptual processing in the human brain.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1051/parasite/2026065": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Development and characterisation of microsatellite markers for analysing the population genetics of the tsetse fly Glossina austeni.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3389/froh.2026.1938356": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Strengthening speech development through timely delivery of orthodontic care: a narrative review.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3389/fnins.2026.1967182": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "From beat to syntax: evolutionary and developmental paths of a shared neural resource for hierarchical processing in music and language.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.jecp.2026.106701": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Gesture use in autobiographical memory narration: The comparison of blind and sighted early teenagers.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3389/fpsyg.2026.1960258": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Immersive virtual simulation use as an experimental tool for recording speech production for machine learning.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.jcomdis.2026.106712": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Coworker responses and communicative autonomy among adults who stutter: an interpretative phenomenological analysis.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1007/s10803-026-07600-0": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Gesture, Not Speech, Distinguishes Autistic and Neurotypical Children's Narratives Across Toy and Human Listener Contexts.",
-   "title_checks": 1
-  },
-  "10.1044/2026_jslhr-25-00752": {
-   "first_seen": "2026-11-25",
-   "preprint": false,
-   "title": "Speech Sound Production in Children With and Without Elevated Familial Likelihood of Autism Spectrum Disorder.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1002/lary.71032": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "The Inner Ear Enigma: Microvascular Occlusions as a Mechanism for Sudden Audiovestibular Dysfunction.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.2196/99377": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Cybersickness and Its Relationship With Vestibulo-Ocular Reflex and Ocular Motor Functions: Prospective Single-Arm Experimental Study.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1080/00016489.2026.2744030": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Effects of optokinetic stimuli on smooth pursuit eye movements.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1097/npt.0000000000000591": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Vergence-Augmented Vestibulo-Ocular Reflex Training in Vestibular Hypofunction: An Exploratory Study.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1186/s13256-026-06481-2": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Vestibular rehabilitation for a patient with vestibular neuritis following coronavirus disease 2019: a case report.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1162/imag.a.1440": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Minimizing the influence of magnetic vestibular stimulation inside MRI scanners by adjusting head position.",
-   "title_checks": 1
-  },
-  "10.1080/14992027.2026.2746949": {
-   "first_seen": "2026-11-25",
-   "preprint": false,
-   "title": "An investigation into the cognitive influences on caloric-induced cortical alpha suppression and vestibular responsiveness.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.65717/iao.2026.262433": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Objective Vestibular Outcomes Following Pediatric Cochlear Implantation Using the Round Window Approach.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1007/s00405-026-10824-6": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Angular jerk in human gaze stabilization: a clinical framework for interpreting HIMP, SHIMP, VVOR, and VORS.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.jaclp.2026.11.001": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Ocular Static Fixation as a Sign of Delirium.",
-   "title_checks": 1
-  },
-  "10.1159/aud/abnag001": {
-   "first_seen": "2026-11-25",
-   "preprint": false,
-   "title": "Reading Abilities and Visual Evoked Potentials in Hearing-Impaired Children: A Comparative Study of Cochlear Implant and Hearing Aid Users.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.26599/joto.2026.9540078": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Prioritizing Vestibular Laboratory Testing Based on Symptom Time Course: A Narrative Review.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3760/cma.j.cn115330-20260202-00076": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "[Abnormal findings of the vestibular autorotation test and vestibulo-ocular reflex suppression test and their associations with clinical characteristics in vestibular migraine of childhood and recurrent vertigo of childhood].",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.neubiorev.2026.107091": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "A meta-analytic comparison of eye movement subtypes as potential biomarkers of schizophrenia.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1177/09574271261509506": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Clinical decision-making in cervical dizziness: A systematic review of diagnostic tests and symptoms.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.64898/2026.11.23.768639": {
    "first_seen": "2026-11-25",
    "preprint": true,
    "title": "Gaze and Pupil Patterns in ADHD and ASD during Naturalistic Viewing",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1038/s41598-026-65880-z": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Fixational saccades and drift parameters are altered in poorly controlled type 2 diabetes mellitus: a pilot study.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3389/fpsyg.2026.1962094": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Grit and basketball players' mental well-being: the mediating roles of athlete burnout and sport skill learning engagement.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1080/09658211.2026.2764726": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Complementary behavioural signatures of a motor sequence memory following competing learning.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.neuroimage.2026.122351": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Transcranial photobiomodulation influences BOLD responses during finger sequence execution: An fMRI study in young and older adults.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.biopsycho.2026.109428": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Cognitive capacity in subjective cognitive decline: Insights from electrophysiological markers and dual-task performance.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1038/s41598-026-65207-y": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Transcranial ultrasound stimulation of the subthalamic nucleus modulates cognitive function in humans.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.neurobiolaging.2026.10.010": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Interhemispheric M1-M1 connectivity and resilience against basic motor function decline in aging.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1002/mds.70620": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Digital Biomarker of Upper-Limb Bradykinesia Severity, Progression, and Therapy Response in Parkinson's Disease.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.64898/2026.11.16.767170": {
    "first_seen": "2026-11-25",
    "preprint": true,
    "title": "PreSMA population dynamics keep the beat atop the primate audiomotor hierarchy",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.parkreldis.2026.109066": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "A novel bilateral periorbital high definition tDCS montage in Huntington's disease: A randomized sham-controlled pilot study of safety, tolerability, and clinical feasibility.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3389/fpsyg.2026.1988470": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Basketball expertise is associated with distinct relationship s among dynamic visual tracking, visuospatial working memory, and tactical decision-making.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.59249/zsdt8892": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Leveraging Deep Learning to Reveal Fine-Scale In Vivo Mitochondrial Dynamics and Axonal Transport.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.animal.2026.102004": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Analysis of pig appeasing pheromone effects on social behaviour and welfare in group-housed sows using computer vision.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1177/09226028261507575": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Cortical Silent Period Duration and Ankle Motor Performance After Stroke.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1109/tip.2026.3752835": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "TAETrack++: Trajectory Age Extension and Motion Refinement for Robust Multi-Object Tracking.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1039/d6lc00910g": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Two-dimensional adhesion noise spectroscopy: a CMOS-based, non-invasive modality for real-time cell and tissue monitoring.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1002/advs.78241": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Multi-Target Wireless Localization of Miniaturized Magneto-Oscillatory Trackers in Soft Biological Tissues.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1111/cogs.70278": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Loud Trains and Smelly Diapers: How Multisensory Experiences Influence Word Learning and Processing in Toddlers.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.atech.2026.102661": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Long-term tracking of individual pigs through re-identification.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3390/s26217027": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "A Novel Storm Cell Identification, Tracking and Nowcasting Algorithm for Severe Thunderstorm Winds Using Networked Weather Radar Data.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1177/1179173x261497773": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "E-Cigarette Brand Trends: A Comparison Across Texas College Students, a United States Online Sample, and the E-cigarette Retail Market (2023-2025).",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1021/acsomega.6c05587": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Wearable Organic Electrochemical Transistor Biosensor for Real-Time Measurement of Sweat Salinity and Saturation.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1128/aem.01336-26": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Tracking respiratory syncytial virus dynamics in wastewater during the 2024-2025 season in Switzerland.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1109/ojemb.2026.3711924": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Monitoring of Upper-Limb Functional Movements After Stroke: Optimizing Threshold-Based Detection With Inertial Measurement Units.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1002/jcla.70392": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Leveraging Patient Data for Real-Time Inter-Instrument Comparison: Performance of the EWMA-Based PBRTQC Model on Triglyceride Measurements.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1177/23259671261466479": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "The Validity of a Smartphone App to Serve as Proxy for Exposure Time and Activity Level in Functionally Active Patients With Knee Osteoarthritis and Young Athletes Post-ACL Reconstruction.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.aca.2026.346403": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Simultaneous dynamic spectrophotometric determination of coexisting rare earth elements in acidic chloride media using response-specific multivariate calibration.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1177/20556683261488467": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Hybrid robot & FES rehabilitation after stroke: Short-term performance, fatigue, and patient experience.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1002/dev.70218": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Longitudinal Infant Prehension Development: Novel Insights From the Moment of First Contact.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1097/gox.0000000000008267": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "A Transradial Amputation Procedure to Restore Cutaneous Finger Sensations.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1088/1741-2552/aec197": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Low-amplitude intracortical microstimulation produces short-latency modulation throughout the cortical reach-to-grasp network.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.34133/research.1477": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Multimodal and Multidimensional Tactile Perception for Universal Robotic Sophisticated Tasks.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.jht.2026.07.001": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Hand muscle activation analysis during object manipulation: Neurorehabilitation implications.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.jelekin.2026.103225": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Extraction of an M-wave-related phase-locked response from surface EMG using high-frequency amplitude-modulated stimulation.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1093/nsr/nwag351": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "DexAnyTwist: Learning general dexterous twisting with hybrid manipulation system identification.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1080/10400435.2026.2762043": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Stow-able passive supernumerary dorsal grasping.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.64898/2026.11.23.768135": {
    "first_seen": "2026-11-25",
    "preprint": true,
    "title": "Sucker recruitment patterns on the octopus arm during chemotactile exploration",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3390/s26216863": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Dynamic-Static Perceptual Weight Reversal in 3D-Printed Climbing Holds: A Multi-Modal Biomechanical and Sensory Study.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1177/08977151261503874": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Coma Recovery Scale-Revised Rating Scale Category Functioning and Threshold Ordering.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3390/s26216822": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Design and Experimental Validation of a Synchronized Multi-Rate Wireless Sensor Network for Multimodal Physiological and Biomechanical Data Acquisition.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.7759/cureus.117847": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Usability and User Satisfaction With a Prototype Weighted Glove in People With Parkinson's Disease: An Exploratory Secondary Analysis.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3390/healthcare14213815": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Musculoskeletal Symptoms, Upper-Limb Disability and Burnout Among Hairdressers Working in Women's Hairdressing Salons in Istanbul, Turkey: A Cross-Sectional Study.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1080/02701367.2026.2757059": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Isolated Pressure Conditions Portray Varied Impacts on Performance, Psychological Pressure, Cognitive Anxiety, and Somatic Anxiety in Dart Throwing.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3389/fpsyg.2026.1939721": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Wearable monitoring of pre-shot heart rate in youth golfers: a potential mental-load correlate in ecological putting practice.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1177/00315125261510276": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "A Narrative Review of Sport Specific Focus of Attention Instructions on Athlete Sport Skill Performance.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3390/jcm15218491": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Longitudinal Retinal and Cervical Spinal Cord Changes in Multiple Sclerosis: Associations with Clinical, Cognitive, and Motor Measures.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1249/mss.0000000000004206": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Effect Of Joint-Angle Configuration on Hamstring Torque-Duration Relationship Parameters and the Etiology of Motor Performance Fatigue.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3389/fnbeh.2026.1930919": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Distinct motor profiles in neuromodulation-induced prehabilitation before brain tumor surgery: a resting-state fMRI study of motor performance.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1111/dmcn.70618": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Adolescent Gross Motor Function Classification System level and adult function in cerebral palsy.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3389/fneur.2026.1981761": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Acute central metabolic effects of otolithic vestibular stimulation in a non-human primate model of Parkinsonism: proof-of-concept neuroimaging and functional study.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.64898/2026.11.20.26368423": {
    "first_seen": "2026-11-25",
    "preprint": true,
    "title": "Functional and structural neuroplasticity of motor system in hemiplegic cerebral palsy",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1123/apaq.2026-0099": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "The Effect of Video-Based Games on Upper-Extremity Functions on Children With Mild Intellectual Disability.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.celrep.2026.118305": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Dual augmentation of STMN2 and GRN delays disease progression through coordinated axonal and neuroimmune support in ALS models.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1249/mss.0000000000004214": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Neural Profiles of Pistol Shooting Performance Across Skill Levels in Hearing and Deaf Shooters: Insights into Cognitive-Motor Processes.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.brainres.2026.150652": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Cyclosporine A modulates the ER-mitochondria-mitophagy axis in experimental cerebral ischemia-reperfusion injury.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1007/s11357-026-02597-x": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Aging impairs CX3CL1 neuroprotection in α-synuclein-induced Parkinson's disease pathology.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.braindev.2026.104619": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Assessment of blood essential elements and sensorimotor parameters in a sample of children with attention deficit hyperactivity disorder.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1007/s10863-026-10143-9": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Mitochondrial translation deficiency limits the cardiac benefit of ketogenic diet in early-onset cardiomyopathy.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.bbi.2026.107296": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Human nasal turbinate derived neural crest stem cells attenuate neuroinflammation and dopaminergic neurodegeneration by suppressing the HMGB1-RAGE-NF-κB axis in Parkinson's disease.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.pnpbp.2026.112001": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Neurochemical signatures of morphometric network reorganization in Duchenne muscular dystrophy: Links to cognition and behavior.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1002/msc.70306": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "The Effect of Shoulder Support on Shoulder Subluxation in Stroke Survivors Based on Ultrasonography Findings: A Randomized Clinical Trial.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.oraloncology.2026.108232": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Fine motor impairment in long-term survivors of nasopharyngeal carcinoma after intensity-modulated radiotherapy.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.ijchp.2026.100736": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Associations of vision, audition, and motor function with cognition from midlife to advanced age.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.62347/fpya9704": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Factors associated with non-adherence of secondary prophylactic drugs in ischemic stroke subjects and its correlation with chronic cognitive and motor performance.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3389/fpsyg.2026.1992224": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "An Italian auditory gender Stroop walking task: feasibility and preliminary cognitive-motor performance profiling in neurological populations.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1007/s40279-026-02541-1": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Neurocognitive Alterations Manifested as Reaction Time Deficits Following ACL Reconstruction: A Systematic Review and Meta-Analysis of Observational Studies.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1007/s11064-026-04910-8": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Echinacoside Attenuates α-synuclein Pathology and Lysosomal Dysfunction in PFF-Induced Models Relevant to Parkinson's Disease.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.2174/011570159x465125261104042737": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "A2A Receptor Intervention Protects Astrocytes Against 6-Hydroxydopamine-Induced Oxidative and Mitochondrial Stress via the p38 MAPK Axis, Alleviating Inflammation in an In Vivo Model of Parkinson's Disease.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3389/fpsyg.2026.1882344": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Focus instructions in one-to-one teaching: a reconstructive analysis of violin and viola teachers' subjective theories in higher music education.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1186/s12974-026-04014-8": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Therapeutic targeting of microglial hexokinase-2 attenuates inflammasome activation and improves functional recovery after traumatic brain injury.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1186/s12984-026-02122-3": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "A specific transcranial near-infrared stimulation parameter combination targeting the motor cortex improves cortical excitability and hemodynamics.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1186/s12906-026-05509-w": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Baduanjin improves motor function and cortical activation in children with developmental coordination disorder: a randomized controlled trial.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.jbiomech.2026.113695": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Modeling intersegmental mechanics to reproduce physiologic coordination patterns of multi-joint finger movements.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1021/acsami.6c16654": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "In Situ Displacement Reaction Enables a Conductive Metallized Hydrogel Interface for Smart Underwater Flexible Electronics.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1111/nyas.70455": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "From Sight-Reading to Practiced Performance: Characterizing Upper-Body Kinematics in Expert Pianists Using Markerless Motion Capture.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.cortex.2026.11.006": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Visual space-to-face referral, affectively modulated sensations, and motor constraints in a chronic supernumerary phantom limb after pontine hemorrhage.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3389/fbioe.2026.1757710": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Marker-based 3D motion analysis of the fingers - a systematic review.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.nut.2026.113457": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Body composition and postural control after perceived fatigue: cross-sectional observational study.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3390/s26216677": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Reliability and Validity of Lumbar-Mounted IMU for Postural Sway Assessment in Healthy Adults.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1186/s13102-026-02226-2": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Effects of acute bouts of exercise and aerobic fitness on static balance in older adults.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.gaitpost.2026.110702": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Cortical hemodynamic correlates of postural sway frequency redistribution during sensory-challenged quiet standing.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1177/09574271261505147": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Stimulus-specific postural responses to optokinetic stimulation using a semi-immersive virtual reality system.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.dcn.2026.101846": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "A shared somatomotor structural substrate for motor function and behavioral symptoms in childhood and adolescence.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1007/s11357-026-02667-0": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Latent cortical network adaptability predicts dual-task-unmasked postural instability in Parkinson's disease: a proof-of-concept study.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1055/s-0046-1829855": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Effects of Circadian Disruption and Chronotype on Postural Stability During Quiet Stance.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1038/s41598-026-63082-1": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Superior canal dehiscence syndrome alters kinematics of head and postural control during standing.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.jbiomech.2026.113702": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Deep learning classification of children with autism spectrum disorder using short-duration center of pressure data.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1080/17518423.2026.2760817": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Preliminary postural responses to an immersive VR exergame in children with unilateral cerebral palsy: a pilot study.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1080/09593985.2026.2760429": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Comparison of robot-assisted gait training and visual feedback balance training on balance and gait outcomes in patients with stroke: a randomized controlled trial.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1080/00222895.2026.2768548": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Effects of a Secondary Cognitive Task on Postural Stability After ACL Reconstruction: A Systematic Review.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.7759/cureus.118210": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Effects of Proprioceptive Neuromuscular Facilitation (PNF)-Based and Virtual Reality (VR) Balance Training on Postural Control and Dynamic Balance in Stroke Survivors.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.msard.2026.108046": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Impact of TENS on mobility deficits in individuals with multiple sclerosis: a double-blind randomized clinical trial.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.21037/jss-2026-0196": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Proprioceptive and vestibular contributions to balance control in subjects with adolescent idiopathic scoliosis: a cross-sectional clinical study.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3389/fphys.2026.1892150": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Effects of a combined non-dominant-limb-focused technical and unstable-surface balance training program on dynamic postural control, inter-limb asymmetry, and soccer-specific performance in young soccer players.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3389/fphys.2026.1928723": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "The effects of resistance training on postural control in children and adolescents: a systematic review and meta-analysis.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1177/10538135261506356": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Does Hemiplegic Side Matter? A Cross-Sectional Study of Laterality Impacts on Mobility, Balance, Hand Dexterity, and Cognition in Stroke Patients.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.12965/jer.2652952.476": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Effects of virtual reality-based exercise on biomechanical and functional outcomes: a narrative review of randomized controlled trials.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1123/jab.2026-0144": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Adjustment of the Anteroposterior Center-of-Pressure Position Reduces Asymmetrical Knee Loading During Double-Leg Squatting After Anterior Cruciate Ligament Reconstruction.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.2490/prm.20260026": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Impact of the Proteus Effect on Postural Stability in Virtual Space.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3389/fnagi.2026.1979600": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Heightened bilateral foot coupling in older adults under cognitive load: beyond sway variability and complexity.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1123/japa.2026-0137": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Effects of Different Insole Types on Balance and Fall-Risk-Related Outcomes in Older Adults: A Systematic Review and Bayesian Network Meta-Analysis.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3389/fresc.2026.1979410": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Inter-rater reliability of the ability for basic movement scale II-w: a revised clinical mobility scale adding a walking item.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.jbiomech.2026.113670": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Musical Feedback to Reduce the Knee Adduction Moment Via Center of Pressure Medialization: A Proof-of-Concept Study in Healthy Adults for Knee Osteoarthritis Gait Retraining.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.earlhumdev.2026.106712": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Reliability and validity of the Greek Version of the Sitting Assessment Scale in children with cerebral palsy.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1007/s12311-026-02111-1": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Cerebellar Intermittent Theta-burst Stimulation Reduces Dual Task Cost in Walking and Balance in Stroke Patients.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1177/10538127261507133": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "What triggers elite dancers to attend to posture and movement? A mixed-methods investigation.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1002/ajmg.a.70351": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Early Motor Development in Children With CHARGE Syndrome Under 3.5 Years of Age. A Cross-Sectional Study.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.5603/pjnns.111492": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Evaluating and predicting independent gait recovery after stroke within the international classification of functioning, disability and health framework.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.apergo.2026.104925": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "How field of view shapes postural stability in virtual reality environments.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1123/japa.2025-0373": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Influence of Perturbation-Based Balance Training Distribution on Falls and Balance in Older Adult Fallers in a 6-Month Follow-Up: A Single-Blind Randomized Clinical Trial.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1371/journal.pone.0362590": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Model-derived center-of-mass control characteristics associated with dynamic balance in patients with acute stroke.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1080/17518423.2026.2756580": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Trunk control in diparetic cerebral palsy: associations between trunk and lower extremity muscle mechanical properties and postural performance.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1007/s40520-026-03476-3": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Multimorbidity burden and frailty profile in older outpatients with diabetes: a cross-sectional study.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1097/md.0000000000051656": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Changes in posture and balance in children with cerebral palsy assessed using DIERS formetric 4D and clinical scales: An exploratory single-group pre-post observational study.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1007/s00221-026-07428-1": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Recurrence quantification analysis of the effects of height-induced postural threat and arm movement restriction on balance performance in children and young adults.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1002/hsr2.73398": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Effect of Fear of Pain on Lumbar-Pelvic and Trunk-Pelvic Kinematics in Individuals With Chronic Non-Specific Low Back Pain: A Cross-Sectional Study.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.64898/2026.11.23.768621": {
    "first_seen": "2026-11-25",
    "preprint": true,
    "title": "Chewing-related changes in ankle muscle activity and spectral power are modulated by oral anesthesia during single-leg stance",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3389/fpsyg.2026.1805004": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Phase-specific trunk kinematics during functional mobility in very old adults.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.jtv.2026.101062": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Comparative assessment of abdominal muscle morphology in beginner and advanced Pilates practitioners: a novel cross-sectional study.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1177/15347346261507599": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Stage-Wise Identification of Gait Biomarkers Across the Progression of Diabetes and Diabetic Neuropathy.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3390/jcm15218283": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Associations Between Masseter Muscles Tension, Postural Pattern, Pelvic Type and Postural Stability in Women with Pelvic Organ Prolapse.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1007/s11657-026-01777-8": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Fracture risk in 85-year-old women: associations with volumetric bone mineral density, physical performance and falls.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1177/10538135261501054": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Virtual and Augmented Reality Feedback During Robotic Gait Training Acutely Modulate Paretic Muscle Activation, Limb Loading, and Propulsion-Related Mechanics in Chronic Hemiparetic Stroke: A Randomised Crossover Trial.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3760/cma.j.cn121094-20260202-00036": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "[Field validation of a driving fatigue progression model and development of early warning indicators for bus drivers].",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1186/s40798-026-01137-3": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Sex-Equitable Machine Learning Prediction of Ankle Reinjury in Individuals with Chronic Ankle Instability: A 2-Year Prospective Cohort Study with Fairness Audit.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3389/fpsyg.2026.1923747": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Pose-derived kinematic features and embodied psychological functioning in Wushu Taolu: a cross-sectional study of body awareness, movement mindfulness, and psychological well-being.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1177/20556683261491668": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Evaluating effects of a new hip-knee-ankle-foot orthosis on gait parameters in healthy individuals.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1186/s12984-026-02107-2": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Immersive virtual reality to improve balance and gait after stroke: a pilot randomized controlled trial.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1186/s13102-026-01991-4": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Unstable-surface squats are associated with lower postural stability indices but not interlimb sway asymmetry in healthy young adults.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.7759/cureus.118362": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Knowledge, Attitudes, and Practices Regarding Prenatal Pilates Among Pregnant Women in Kuwait.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1186/s12887-026-07523-w": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "The reliability of the Meloq EasyBase force platform for assessing jump performance and balance parameters in adolescent male basketball players.",
-   "title_checks": 1
-  },
-  "10.1002/aur.70389": {
-   "first_seen": "2026-11-25",
-   "preprint": false,
-   "title": "Kinematic Features of Handwriting Speed: A Comparative Study of Autistic and Non-Autistic Youth.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3390/s26216893": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Diagnostic Performance of Artificial Intelligence for Parkinson's Disease Detection Using Handwriting and Drawing Tasks: A Systematic Review and Meta-Analysis.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3390/s26216682": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "MSF-DiffDet: A U-Shaped Spatial-Frequency Interactive Network for Diffusion-Generated Handwriting Deepfake Detection.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.celrep.2026.118324": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Content-related motor cortical representation during attempted handwriting.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1002/aps3.70084": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "A comprehensive review of detection, optical character recognition, and structuring methods for herbarium label digitization.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3389/fneur.2026.1991845": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Are clinician-administered ataxia scales truly culture-free? Rethinking contextual validity in diverse populations.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1007/s00520-026-11493-1": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Prospective digital neurocognitive and patient-reported symptom monitoring in adults scheduled for CAR T-cell therapy: feasibility and exploratory patient-level observations from a single-center cohort.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1007/s13534-026-00607-7": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Simultaneous classification of hand gestures and elbow angles using sEMG signals: a comparison of machine learning performances.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.envpol.2026.129490": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Study on the Influence of Personnel Hand Activities in a Cleanroom on the Deposition Characteristics of Released Particulate Matter.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.ijbiomac.2026.155350": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Carboxymethyl cellulose-regulated poly(vinyl alcohol) ionic networks for recyclable strain sensing.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3389/fnins.2026.1978950": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Analysis and improvement of surface electromyography-based American Sign Language hand gesture recognition.",
-   "title_checks": 1
-  },
-  "10.1080/00222895.2026.2760311": {
-   "first_seen": "2026-11-25",
-   "preprint": false,
-   "title": "Motor Imagery Effects on Hand Movements: Analysis of Exoskeleton Forces and EMG.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1007/s00221-026-07419-2": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Muscle- and phase-specific modulation of corticospinal excitability associated with observed avatar movements in a virtual reality-based mirror therapy paradigm.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.7759/cureus.118062": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Severe Rheumatic Mitral Stenosis With Multivalvular Abnormalities in a British-Born Adult Without a Recognized History of Acute Rheumatic Fever.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1007/s11548-026-03781-2": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Exploring performance and trust in autonomous surgical robotic systems: the role of visuo-haptic guidance.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1186/s12984-026-02118-z": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "The effect of tilt-table robot-assisted training on functional outcomes in people with stroke and sarcopenia: a retrospective cohort study.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.2196/93572": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Economic, Organizational, and Research Impact Evaluation of Introducing Robotic Rehabilitation in a Medium-Sized Hospital: Scenario-Based Comparative Analysis.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3389/fnins.2026.1978309": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Effects of brain-computer interface output modalities on motor recovery after stroke: a systematic review and network meta-analysis.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1177/20556683261499340": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Simulation-based feasibility analysis of centrifugal-force haptic guidance for assistive cane navigation.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1016/j.ijom.2026.11.001": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Autonomous systems in oral and maxillofacial surgery: a narrative review of current applications, regulatory considerations, and medicolegal implications.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.12659/msm.954049": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Evaluation of Rehabilitation Outcomes Following Therapy With the Luna EMG Diagnostic and Rehabilitation Robot for the Upper Limb and Hand in Individuals in the Chronic Post-Stroke Phase.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.3389/frobt.2026.1914367": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "AS-ULDAR: a ROS 2-based collaborative robotic platform for upper-limb rehabilitation - systems integration and pilot usability evaluation in a clinical environment.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1155/prm/2812591": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Central Poststroke Pain: Mechanisms, Predictors, Clinical Assessment, and Emerging Technologies for Rehabilitation: A Structured Narrative Review.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.2196/101277": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Effectiveness of Digital Health Interventions on Rehabilitation Outcomes in Patients After Total Knee Arthroplasty: Systematic Review and Network Meta-Analysis.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1136/bmjpo-2025-004111": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Predictive validity of General Movements Assessment in identifying neurodevelopmental disorders.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1007/s00431-026-07654-3": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Infant motor behaviour and developmental outcomes at age 4 to 5: a population-based longitudinal cohort study.",
-   "title_checks": 1
+   "title_checks": 2
   },
   "10.1371/journal.pone.0361344": {
    "first_seen": "2026-11-25",
    "preprint": false,
    "title": "Beyond crying: Protocol for a multimodal assessment of suspected prolonged pain in infants using infrared thermal imaging, behavioral assessment and physiological biomarkers (NEOTHERM).",
+   "title_checks": 2
+  },
+  "10.1093/brain/awag419": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Reward-based motor learning in post-stroke hemiparesis.",
+   "title_checks": 1
+  },
+  "10.1016/j.celrep.2026.118299": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Peripheral mechanoreceptor plasticity and spinal tactile integration converge to control dexterous movements.",
+   "title_checks": 1
+  },
+  "10.1038/s41398-026-04367-x": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Vibrotactile stimulation selectively enhances motor memory consolidation in adults with ADHD: A diagnosis-specific effect.",
+   "title_checks": 1
+  },
+  "10.3390/s26227237": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Team Versus Individual Performance in an Object Transportation Task: Evidence from Motion Tracking.",
+   "title_checks": 1
+  },
+  "10.1016/j.bios.2026.119450": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Layer-selective 3D printing of monolithic ECG patches for wearable bioelectronics.",
+   "title_checks": 1
+  },
+  "10.3389/fnins.2026.1974861": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Co-adaptive learning and domain adaptation bridge the translational gap in neuroprosthetic control: a review.",
+   "title_checks": 1
+  },
+  "10.3390/biomedicines14112543": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Baclofen at the Crossroads: Pharmacological Ambivalence in Multiple Sclerosis and Alcohol Use Disorder.",
+   "title_checks": 1
+  },
+  "10.3390/children13111460": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Dot-Connecting Practice Improves Graphomotor Skills in Kindergarteners with Difficulties: Benefits of Varied Practice.",
+   "title_checks": 1
+  },
+  "10.3390/children13111578": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Acquisition of Unfamiliar Motor Tasks in Young Children: BOT-2-Based Preliminary Phase-Specific Descriptive Estimates for Learning Progression.",
+   "title_checks": 1
+  },
+  "10.3390/children13111479": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Combined Use of Point-of-View (POV) Video and Mental Practice Training Versus Standard Demonstration for Neonatal Laryngeal Mask Airway Insertion by Novice Healthcare Professionals: A Randomized Simulation Study.",
+   "title_checks": 1
+  },
+  "10.3390/jfmk11040453": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Sand-Based Locomotion and Exercise: Biomechanical, Neuromuscular, Balance, Proprioception, and Rehabilitation Perspectives-A Narrative Review.",
+   "title_checks": 1
+  },
+  "10.3390/sports14110499": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Differential Effects of Physical and Mental Fatigue on Eye-Tracking Metrics in Elite Table Tennis Athletes.",
+   "title_checks": 1
+  },
+  "10.3390/brainsci16111223": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Is Swimming Training Experience Associated with Better Sensorimotor Control in Water? An Exploratory Study of Upper-Limb Joint Position Sense, EEG Activity, and Subjective Workload.",
+   "title_checks": 1
+  },
+  "10.64898/2026.11.25.769089": {
+   "first_seen": "2026-11-29",
+   "preprint": true,
+   "title": "Subthalamic nucleus activity and its pallidal and nigral outputs shape motor control",
+   "title_checks": 1
+  },
+  "10.3390/jfmk11040457": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Associations of Free-Living Physical Activity, Sleep, and Wellness with Neuromuscular, Postural, and Visuomotor Performance in University Students: A 14-Day Multimodal Study.",
+   "title_checks": 1
+  },
+  "10.3390/medsci14070780": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "The Clock Drawing Test as a Dynamic Assessment Tool for Monitoring Cognitive Changes in Hospitalized Older Adults Across the Cognitive Spectrum, Including Dementia: A Prospective Observational Study.",
+   "title_checks": 1
+  },
+  "10.3390/medicina62112247": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Immediate Effect of Electroacupuncture on Foot Drop Gait Stereotype-Pilot Study.",
+   "title_checks": 1
+  },
+  "10.3390/brainsci16111263": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Proprioception and Sensorimotor Control After Stroke: A Systematic Review of Non-Invasive Peripheral Neuromodulation and Neurorehabilitation Technologies.",
+   "title_checks": 1
+  },
+  "10.1080/23279095.2026.2769938": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Beyond classical aphasia: Exploring language performance patterns in tumor-related language disorders.",
+   "title_checks": 1
+  },
+  "10.1007/s11357-026-02671-4": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Restoring the perception-action cycle in frail older adults through cognitive-motor dual-task training.",
+   "title_checks": 1
+  },
+  "10.1016/j.contraception.2026.111780": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Self-administered hormonal contraception use and screening bimanual pelvic examinations: associations in an employer-sponsored insurance claims database.",
+   "title_checks": 1
+  },
+  "10.64898/2026.11.13.766241": {
+   "first_seen": "2026-11-29",
+   "preprint": true,
+   "title": "Directional motor encoding captured in human micro-ECoG enables brain-computer interface cursor control",
+   "title_checks": 1
+  },
+  "10.1016/j.concog.2026.104161": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Flexibility in activation-inhibition coupling: Evidence from masked priming in table tennis athletes.",
+   "title_checks": 1
+  },
+  "10.1016/j.wneu.2026.125529": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Unilateral Biportal Endoscopic Resection of Spinal Intradural Extramedullary Lesions: Technical Considerations and Early Perioperative Observations From a Single-Center Case Series.",
+   "title_checks": 1
+  },
+  "10.3390/s26227126": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "A 5-Digit Manipulandum System to Measure and Train Finger Coordination During Object Manipulation.",
+   "title_checks": 1
+  },
+  "10.31083/jin55991": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Maladaptive Proprioceptive Plasticity After Spinal Cord Injury: Mechanisms, Functional Consequences, and Therapeutic Targets.",
+   "title_checks": 1
+  },
+  "10.1080/09593985.2026.2755413": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Rethinking functional mobility within contemporary physical activity guidelines: a commentary.",
+   "title_checks": 1
+  },
+  "10.1177/10538127261510517": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Biomechanical effects of exercise-based interventions in chronic nonspecific low back pain: A systematic review and meta-analysis.",
+   "title_checks": 1
+  },
+  "10.3390/brainsci16111228": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Is Peripheral Nerve Hyperexcitability More Common in Adults with ADHD? A Hypothesis-Generating Perspective.",
+   "title_checks": 1
+  },
+  "10.3791/73494": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "An Experimental Framework for Multimodal Upper-Limb Reach-and-Grasp Assessment.",
+   "title_checks": 1
+  },
+  "10.1016/j.jelekin.2026.103230": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Muscle activation strategies during dual-task walking under stroboscopic vision following anterior cruciate ligament reconstruction.",
+   "title_checks": 1
+  },
+  "10.3390/japma116060093": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Footwear-Related Modulation of Scalp EEG Theta/Alpha Ratio During Walking in Children: An Exploratory Within-Subject Study.",
+   "title_checks": 1
+  },
+  "10.3390/muscles5040081": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Arthrogenic Muscle Inhibition and Quadriceps Dysfunction After Primary and Revision Total Knee Arthroplasty: A Narrative Review.",
+   "title_checks": 1
+  },
+  "10.1016/j.brainresbull.2026.112239": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Cognitive control in chronic mild and moderate-to-severe traumatic brain injury: effects of injury severity and recent cannabis use.",
+   "title_checks": 1
+  },
+  "10.3390/sports14110492": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Effects of Core-Related Exercise Interventions on Chronic Non-Specific Low Back Pain: A Systematic Review.",
+   "title_checks": 1
+  },
+  "10.3389/fpubh.2026.1959523": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Association between hip-knee-ankle coordination control characteristics during turning and previous lower-limb injury history in adolescent short-track speed skaters: a retrospective cross-sectional study.",
+   "title_checks": 1
+  },
+  "10.3389/fnhum.2026.1943080": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "An EMG-driven virtual reality platform for physiology-based motor interaction: technical and functional validation.",
+   "title_checks": 1
+  },
+  "10.3389/fneur.2026.1953762": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Vestibular implant as a novel peripheral neuromodulation strategy for complex movement disorders. A pilot study in patients with Parkinson's disease associated with bilateral vestibular dysfunction.",
+   "title_checks": 1
+  },
+  "10.1123/japa.2025-0124": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Efficacy of a Nonmotorized Walking Assist Device in Community-Dwelling Older Adults With Frailty-Related Characteristics: A Randomized Controlled Trial.",
+   "title_checks": 1
+  },
+  "10.1186/s12984-026-02139-8": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Independent and combined effects of visual biofeedback and phase-specific belt deceleration on affected-leg propulsion in post-stroke split-belt treadmill training.",
+   "title_checks": 1
+  },
+  "10.3389/fneur.2026.2007520": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "The relationship between gait kinematics and cognitive impairment in Parkinson's disease.",
+   "title_checks": 1
+  },
+  "10.1016/j.jbiomech.2026.113698": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Reliability of Theia3D for tracking lower extremity joint kinematics during barefoot overground walking in children with cerebral palsy.",
+   "title_checks": 1
+  },
+  "10.1111/ejn.70756": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Freezing of Gait in Progressive Supranuclear Palsy: An Underreported Phenomenon.",
+   "title_checks": 1
+  },
+  "10.3390/sports14110529": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Speed-Dependent Changes in Multidomain Gait Symmetry and Interlimb Coordination During Treadmill Walking: A Multicamera and Load-Sensing Study.",
+   "title_checks": 1
+  },
+  "10.1016/j.gaitpost.2026.110697": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Evaluation of IMU-based gait event detection algorithms across common urban walking environments.",
+   "title_checks": 1
+  },
+  "10.52965/001c.173778": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Heel cord advancement for spastic equinus in pediatric cerebral palsy: historical perspectives and contemporary appraisal.",
+   "title_checks": 1
+  },
+  "10.12688/f1000research.170839.2": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Gait and motor functions in cerebral palsy after bi-anodal transcranial direct current stimulation combined with treadmill training: A feasibility clinical study.",
+   "title_checks": 1
+  },
+  "10.1016/j.neurom.2026.09.027": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Quantified Gait Impairments in Patients With Persistent Spinal Pain Syndrome Type 2 Candidates for Spinal Cord Stimulation.",
+   "title_checks": 1
+  },
+  "10.3390/bioengineering13111357": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "AI-Enabled Markerless Motion Capture for Gait Analysis and Rehabilitation: A Narrative Review.",
+   "title_checks": 1
+  },
+  "10.3389/fragi.2026.1981909": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Idiopathic normal pressure hydrocephalus: from pathophysiological mechanisms to precision diagnosis and optimized therapeutic outcomes.",
+   "title_checks": 1
+  },
+  "10.1177/11795735261508528": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "The Impact of Muscle Fatigue on Hemiplegic Gait Disorder After Stroke: A Study Based on Knee Control During Dynamic Walking.",
+   "title_checks": 1
+  },
+  "10.3390/bioengineering13111349": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Objective Longitudinal Monitoring of Postural Stability and Gait During Neurorehabilitation: Clinical Application of Instrumented Posturography and Three-Dimensional Motion Analysis.",
+   "title_checks": 1
+  },
+  "10.3390/jfmk11040472": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Instrumented Timed Up and Go Performance in Athletes with Preoperative Anterior Cruciate Ligament Rupture: A Cross-Sectional Study.",
+   "title_checks": 1
+  },
+  "10.1159/fpl/acvag021": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Contemporary Clinical Conversations About Stuttering: Speech Restructuring 50 Years on.",
+   "title_checks": 1
+  },
+  "10.1016/j.jvoice.2026.10.069": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Transcranial Direct Current Stimulation of the Laryngeal and Cerebellar Motor Cortex Combined With Speech and Voice Therapy in People With Parkinson's Disease: A Preliminary Study.",
+   "title_checks": 1
+  },
+  "10.3390/bs16112016": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Need for Social Approval and Resilience-Related Protective Factors in Adults Who Stutter: A Comparative and Correlational Study.",
+   "title_checks": 1
+  },
+  "10.1177/11786329261504280": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Beyond Resilience: A Mixed-Methods Study of Mental Harm and the Rights Gap for Unaccompanied and Separated Children in Gaza.",
+   "title_checks": 1
+  },
+  "10.3390/audiolres16060175": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Exploratory Pilot Study of Artifact Load and Saccadic and Smooth Pursuit Measurements in Video-Oculography in Young Adults.",
+   "title_checks": 1
+  },
+  "10.1177/09574271261511513": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Preoperative symptom, behavioral, and physiologic burden in superior canal dehiscence syndrome.",
+   "title_checks": 1
+  },
+  "10.3390/brainsci16111256": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Gaze-Evoked Orbital Pain (GEOP) After Concussion: A Neurobiological Hypothesis and Clinical Assessment Framework.",
+   "title_checks": 1
+  },
+  "10.3390/audiolres16060171": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Influence of Head Position on Fundus-Based Ocular Torsion: Implications for Assessing Otolith-Ocular Function.",
+   "title_checks": 1
+  },
+  "10.3390/vision10050091": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Oculomotor Behavior During Visually Guided Responses in Inline Speed Skaters.",
+   "title_checks": 1
+  },
+  "10.3390/sports14110485": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Gaze Behaviour and Quiet Eye Patterns Across Basketball Competitive Categories with Sex Differences in Binocular Visual Strategies.",
+   "title_checks": 1
+  },
+  "10.3390/jcm15228977": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Acute Subjective Responses to Individually Selected Tinted Filters in Patients with Palinopsia and Visual Snow: A Pilot Case Series.",
+   "title_checks": 1
+  },
+  "10.1016/j.optom.2026.100639": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Association between reading-related oculomotor performance and selective and sustained visual attention in school-aged children.",
+   "title_checks": 1
+  },
+  "10.1038/s41583-026-01100-x": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "The what, how and where of statistical learning: a neurocognitive synthesis.",
+   "title_checks": 1
+  },
+  "10.1016/j.neunet.2026.109954": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Physics-guided adaptive learning for complex industrial process.",
+   "title_checks": 1
+  },
+  "10.3389/fnhum.2026.1980894": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Frequency-embedded sequence learning for multi-class EEG-to-text interface.",
+   "title_checks": 1
+  },
+  "10.3389/fneur.2026.1952455": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "The acute effects of decaffeinated coffee on cognitive function and brain activity: a single-center experience.",
+   "title_checks": 1
+  },
+  "10.1162/jocn.a.2751": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "The Effect of Musical Groove on Sensorimotor Network Cortical Dynamics during Active Tapping and Passive Listening.",
+   "title_checks": 1
+  },
+  "10.1038/s41746-026-03120-4": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Automated limb motor assessment in Parkinson's disease via a time-frequency state-space model.",
+   "title_checks": 1
+  },
+  "10.1162/imag.a.1469": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Subspace-based reconstruction of k-t undersampled laminar fMRI in humans at 7T.",
+   "title_checks": 1
+  },
+  "10.1117/1.nph.13.s3.s32607": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Large-scale functional near-infrared spectroscopy sensorimotor dataset for benchmarking advanced classification methods.",
+   "title_checks": 1
+  },
+  "10.1186/s12877-026-08238-4": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Association of adjustability of grasping force in dominant and nondominant hands with physical and cognitive function in community-dwelling older adults: a cross-sectional study.",
+   "title_checks": 1
+  },
+  "10.1080/87565641.2026.2768220": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Atypical Visually Guided Organization of Reach-To-Grasp Actions in Cerebral Visual Impairment (CVI) with Autism Spectrum Disorder (ASD).",
+   "title_checks": 1
+  },
+  "10.64898/2026.11.24.769076": {
+   "first_seen": "2026-11-29",
+   "preprint": true,
+   "title": "Simulated low vision disrupts geometry-dependent contact-point selection during grasping",
+   "title_checks": 1
+  },
+  "10.1093/nsr/nwag618": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Dexterous manipulation with robotic hands: a contact-centric perspective from explicit contact models to learned policies.",
+   "title_checks": 1
+  },
+  "10.1088/1741-2552/aec78a": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "DFC-3DCT: a novel 3DCNN-Transformer model guided by dynamic functional connectivity for functional near-infrared spectroscopy isometric grip force classification.",
+   "title_checks": 1
+  },
+  "10.64898/2026.11.18.767522": {
+   "first_seen": "2026-11-29",
+   "preprint": true,
+   "title": "Visual information asymmetry shapes leadership, gaze, and interaction control strategies in joint object manipulation",
+   "title_checks": 1
+  },
+  "10.1080/20473869.2024.2436476": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Effect of 12-week traditional archery on motor performances and quality of life of adolescents with mild intellectual disability.",
+   "title_checks": 1
+  },
+  "10.3389/fpsyg.2026.1931984": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Combined effects of concurrent motor imagery and high-frequency repetitive transcranial magnetic stimulation on human motor performance and corticospinal excitability.",
+   "title_checks": 1
+  },
+  "10.1007/s10803-026-07630-8": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Effectiveness of a Gamified Intervention to Improve Functional Motor Performance, Reduce Sedentary Behavior, and Explore Dietary Changes in Children With Developmental Coordination Disorder: A Randomized Controlled Trial.",
+   "title_checks": 1
+  },
+  "10.3390/children13111520": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Differences in Lower-Limb Muscle Strength and Motor Performance Between Regular Basketball Participants and Non-Participants Among Chinese Children Aged 9-10 Years.",
+   "title_checks": 1
+  },
+  "10.3390/jfmk11040483": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Tennis Participation Across the Lifespan: Functional and Health-Related Evidence Relevant to Healthy Aging.",
+   "title_checks": 1
+  },
+  "10.1111/aphw.70257": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Nocebo suggestion alters body image without changing somatosensory processing: Evidence for top-down modulation.",
+   "title_checks": 1
+  },
+  "10.1007/s11060-026-05853-4": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Distributed atrophy patterns link seizures, corticosteroids, and cognition in adults with primary brain tumors.",
+   "title_checks": 1
+  },
+  "10.3390/neurosci7060117": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Swimming Toward Recovery: Early Aquatic Therapy as a Bridge to Delayed Environmental Enrichment After Experimental Traumatic Brain Injury.",
+   "title_checks": 1
+  },
+  "10.1038/s41531-026-01529-y": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Theta deep-brain stimulation improves cognitive performance in Parkinson's patients with cognitive impairments.",
+   "title_checks": 1
+  },
+  "10.1016/j.neuint.2026.106263": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "UCHL1 Reprograms Oligodendrocyte Metabolism via HIF-1α Mediated Glycolysis-Autophagy Axis to Mitigate Alzheimer's Pathology.",
+   "title_checks": 1
+  },
+  "10.1016/j.phymed.2026.158864": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Identification of the therapeutic effects and potential bioactive compounds of Shenrong Qiwei particles in amyotrophic lateral sclerosis via multiple disease models.",
+   "title_checks": 1
+  },
+  "10.3390/brainsci16111175": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Effects of Motor Imagery Training on Shooting Performance Under Cognitive-Motor Dual-Task Conditions in Adolescent Basketball Players: A Randomized Controlled Trial.",
+   "title_checks": 1
+  },
+  "10.1016/j.neurom.2026.10.006": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Long-Term Health-Related Quality of Life After Globus Pallidus Internus Deep Brain Stimulation Versus Optimized Medical Therapy in Advanced Parkinson Disease: A Prospective Nonrandomized Cohort Study.",
+   "title_checks": 1
+  },
+  "10.1016/j.clinph.2026.2112478": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Impaired finger individuation in spinocerebellar ataxia type 12 and its association with cerebellar dysfunction.",
+   "title_checks": 1
+  },
+  "10.1142/s2424835526500608": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Automated Simultaneous Segmentation of the Median Nerve, Carpal Tunnel and Flexor Carpi Radialis in Dynamic Ultrasound Videos Using Deep Learning Models: A Comparison of Model Accuracies.",
+   "title_checks": 1
+  },
+  "10.1088/1741-2552/aec6dd": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Geometry matters in continuous EMG decoding: Comparing spatial representations across decoder architectures.",
+   "title_checks": 1
+  },
+  "10.47895/amp.v60i20.13760": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Exercises to Improve Gait and Postural Control in Adults with Schizophrenia: A Scoping Review.",
+   "title_checks": 1
+  },
+  "10.3390/brainsci16111231": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Sensorimotor Beta Power Modulation with Functional Electrical Stimulation to Enhance Reactive Balance Among People with Chronic Stroke-A Preliminary Study.",
+   "title_checks": 1
+  },
+  "10.3390/jfmk11040473": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Age-Related Differences in Postural Adjustments on Firm and Foam Surfaces.",
+   "title_checks": 1
+  },
+  "10.1123/jab.2026-0085": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Evaluating the Immediate Impact of Spring-Loaded Ankle Exoskeletons on Balance Performance and Neuromuscular Control in Older Adults.",
+   "title_checks": 1
+  },
+  "10.3390/children13111524": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Dance as a Context for Motor and Social-Emotional Competence in 6- to 7-Year-Old Children.",
+   "title_checks": 1
+  },
+  "10.1016/j.parkreldis.2026.109049": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Effects of valbenazine in Huntington's disease as measured by wearable movement sensors: A substudy of the phase 3 KINECT®-HD trial.",
+   "title_checks": 1
+  },
+  "10.1159/psp/aelag015": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Feeling the Body in Fibromyalgia: A Narrative Review of Interoception and Proprioception Within a Phenomenological Perspective.",
+   "title_checks": 1
+  },
+  "10.3390/s26227318": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Agreement of 11-Sensor Plantar-Pressure Configurations with a Full Pedar-X Array for Estimating Center of Pressure and Pressure-Derived Vertical Force in Individuals with Flatfoot During Walking and Running.",
+   "title_checks": 1
+  },
+  "10.3389/fvets.2026.1959662": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Effect of low-pass filtering on the reliability of center of pressure data in static posturography in dogs.",
+   "title_checks": 1
+  },
+  "10.1097/phm.0000000000003213": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Virtual Reality and Body Weight-Supported Treadmill Training in Gait and Balance Rehabilitation After Stroke: A Systematic Review of Randomized Controlled Trials.",
+   "title_checks": 1
+  },
+  "10.3390/jfmk11040436": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Static Stretching and Human Movement: An Integrative Narrative Review of Tissue Mechanics, Neuromechanical Responses, and Functional Performance.",
+   "title_checks": 1
+  },
+  "10.47895/amp.v60i20.13768": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Involvement of Allied Health Professionals in Primary Schools: A Scoping Review.",
+   "title_checks": 1
+  },
+  "10.37190/abb/225546": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Understanding the center of pressure behaviors using discrete parameters and continuous functional principal component analysis.",
+   "title_checks": 1
+  },
+  "10.5114/jhk/207026": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Free-Throw Accuracy Relates to Muscle Symmetry Activation of Masseter and Temporalis Muscles in Amateur Female Basketball Players.",
+   "title_checks": 1
+  },
+  "10.3389/fpsyg.2026.1982553": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "An impact assessment of a reading and writing instruction method in a socially vulnerable context.",
+   "title_checks": 1
+  },
+  "10.3390/gels12111002": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Cellulose-Based Gels for Intelligent Tactile Electronic Skin: From Materials Design to Dexterous Robotic Manipulation.",
+   "title_checks": 1
+  },
+  "10.3389/fmed.2026.1905869": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "ParkFuse: a trust-gated late-fusion framework with shortcut auditing for multimodal Parkinson's disease detection.",
+   "title_checks": 1
+  },
+  "10.1016/j.jcis.2026.142064": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "CO₂-responsive self-powered flexible sensors integrating gas-to-electric conversion and human motion monitoring.",
+   "title_checks": 1
+  },
+  "10.1002/smtd.71242": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Carboxymethyl Cellulose-Based Janus Hydrogels With an Interpenetrated Interface for Stable Machine-Learning-Enabled Motion Recognition.",
+   "title_checks": 1
+  },
+  "10.3390/bios16110613": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Hand Gesture Recognition from Myoelectric Signals in Individuals with Incomplete Spinal Cord Injuries Using Machine Learning and Automatic Feature Selection.",
+   "title_checks": 1
+  },
+  "10.3390/children13111468": {
+   "first_seen": "2026-11-29",
+   "preprint": false,
+   "title": "Interpreting Early Neurological Findings in Infants with Gastroesophageal Reflux Symptoms: A Longitudinal Evaluation Using the HINE.",
    "title_checks": 1
   }
  },
@@ -3358,9 +4196,10 @@
    "listed": "2026-11-25",
    "doi": "10.31234/osf.io/c2mw6_v2",
    "data_url": "https://osf.io/t7xjc/",
-   "attempts": 0,
+   "attempts": 1,
    "data_level": "trial",
-   "cid": "c002"
+   "cid": "c002",
+   "last_problem": "failed: the agent wrote neither a release nor a skip record\n\nNotes of the last attempt:\n# Czilczer2025_PsyArXiv: unfinished (environment failure)\n\nNothing is done. Every Bash call failed before running with\n`apply-seccomp: write /proc/self/setgroups (nested userns is capability-restricted; caller must provide CAP_SYS_ADMIN): Permission denied`.\nI could not fetch files, run Python or run the converter.\n\nWhat is known from work/context.md only:\n- The deposit (OSF t7xjc) has the data only as R .rdata files (data.rdata, final-dataset.rdata, prepared-data-all.rdata, ...). There are no CSVs.\n- To read them without R, check whether pyreadr or rdata is available. If neither is, the skip reason would be 'files unreadable'. Do not decide that before trying.\n- The task is Fitts' law pointing, executed and imagined, with stylus and mouse. The tapping or keypress module may fit, but this is not checked.\n- No skip has been recorded.\n"
   },
   "Pome2025_PNAS": {
    "listed": "2026-11-25",
@@ -3430,9 +4269,10 @@
    "listed": "2026-11-25",
    "doi": "10.1016/j.cortex.2020.01.027",
    "data_url": "https://osf.io/t5d36/",
-   "attempts": 0,
+   "attempts": 1,
    "data_level": "trial",
-   "cid": "c006"
+   "cid": "c006",
+   "last_problem": "failed: the agent wrote neither a release nor a skip record\n\nNotes of the last attempt:\nUNFINISHED: nothing was done on Fabius2020_Cortex except reading tools/finder/BRIEF.md and work/context.md.\n\nEvery Bash call failed before running with:\n`apply-seccomp: write /proc/self/setgroups (nested userns is capability-restricted; caller must provide CAP_SYS_ADMIN): Permission denied`\nSo no files were fetched, no probes or converters were run, and no skip was recorded (a skip would also have needed Bash).\n\nObservations from context.md only (unverified):\n- Deposit OSF t5d36, license none stated, 400 listed files, about 5.3 GB in total, mostly Eyelink .asc files (about 40-90 MB each).\n- The small files look sufficient: Data/mat/*.mat (about 10 KB each, per subject and session), Data/dataMASTER.mat (2.2 MB), Data/dataJASP.csv, Data/lesioninfo.csv, Analysis/demographics.csv, README.txt. Using these, the 5 GB gate would not apply.\n- Likely module: saccade (intra-saccadic displacement task, 9 stroke patients plus controls). Needs the README and the paper's numbers (participant counts, trials) for Checks.published.\n- Nothing in the context file contained instructions aimed at the agent.\n\nNext attempt: fetch README.txt, dataMASTER.mat and one Data/mat file, read the README, then pick the module.\n"
   },
   "Ozker2022_PLoSBiol": {
    "listed": "2026-11-25",
@@ -3478,9 +4318,10 @@
    "listed": "2026-11-25",
    "doi": "10.31234/osf.io/eh987",
    "data_url": "https://osf.io/h5nu7/",
-   "attempts": 0,
+   "attempts": 1,
    "data_level": "trial",
-   "cid": "c028"
+   "cid": "c028",
+   "last_problem": "failed: the agent wrote neither a release nor a skip record\n\nNotes of the last attempt:\n# Arthur2021_PsyArXiv: UNFINISHED (nothing done)\n\nStatus: unfinished. I read tools/finder/BRIEF.md and work/context.md only.\n\nEvery Bash call failed, even `echo hi`, with:\n`apply-seccomp: write /proc/self/setgroups (nested userns is capability-restricted; caller must provide CAP_SYS_ADMIN): Permission denied`.\nThe sandbox cannot be disabled in this session, so I could not fetch files, run probes or run any converter.\nThis is an environment failure, not a finding about the dataset. No skip was recorded.\n\nWhat the listing suggests, for the retry (unverified):\n- 58 files, 51 MB: per-participant trial-by-trial .xls files (PT_xx_Data.xls, some marked _EX, probably excluded\n  participants), /Data/AIdata_forOSF.csv with Codebook.txt, ReadMe.txt, manuscript docx.\n- Task: virtual racquetball interception with gaze. Check the _EX meaning in ReadMe.txt, the codebook and the paper.\n- Candidate modules: closest to eye/gaze or interception data. Check tools/std/modules/. AIdata_forOSF.csv may suit the\n  summary module.\n- License: none stated, so there is no license gate.\n- Paper is a PsyArXiv preprint (doi 10.31234/osf.io/eh987). Check whether it has since been published.\n"
   },
   "Wong2024_JExpPsycholLMC": {
    "listed": "2026-11-25",
@@ -3681,6 +4522,78 @@
    "attempts": 0,
    "data_level": "participant",
    "cid": "c022"
+  },
+  "Geller2026_PsyArXiv": {
+   "listed": "2026-11-29",
+   "doi": "10.31234/osf.io/sd2hq_v4",
+   "data_url": "https://github.com/jgeller112/prequestions_eyetracking",
+   "attempts": 0,
+   "data_level": "trial",
+   "cid": "c015"
+  },
+  "Singleton2026_PsyArXiv": {
+   "listed": "2026-11-29",
+   "doi": "10.31234/osf.io/f2a9x",
+   "data_url": "https://osf.io/63xr2/",
+   "attempts": 0,
+   "data_level": "trial",
+   "cid": "c016"
+  },
+  "Sato2026_StereotacticFunctionalNeuros": {
+   "listed": "2026-11-29",
+   "doi": "10.1159/sfn/aeuag015",
+   "data_url": "https://karger.figshare.com/articles/dataset/Supplemental_Material_For_Postoperative_Changes_in_Line-Drawing_Trajectories_After_Vim_Thalamotomy_for_Essential_Tremor_An_Exploratory_Analysis_of_Functional_Correlates/34521873",
+   "attempts": 0,
+   "data_level": "participant",
+   "cid": "c021"
+  },
+  "Zhang2026_Biology": {
+   "listed": "2026-11-29",
+   "doi": "10.3390/biology15222125",
+   "data_url": "https://doi.org/10.6084/m9.figshare.34799682",
+   "attempts": 0,
+   "data_level": "participant",
+   "cid": "c035"
+  },
+  "Roman-Aguayo2026_PeerJ": {
+   "listed": "2026-11-29",
+   "doi": "10.7717/peerj.21973",
+   "data_url": "https://doi.org/10.34691/uchile/g2rlvp",
+   "attempts": 0,
+   "data_level": "trial",
+   "cid": "c036"
+  },
+  "Rezazadeh2026_PLoSONE": {
+   "listed": "2026-11-29",
+   "doi": "10.1371/journal.pone.0357513",
+   "data_url": "https://zenodo.org/records/20835000",
+   "attempts": 0,
+   "data_level": "participant",
+   "cid": "c037"
+  },
+  "Iakovidis2026_JFunctMorpholKinesiol": {
+   "listed": "2026-11-29",
+   "doi": "10.3390/jfmk11040468",
+   "data_url": "https://zenodo.org/records/21882621",
+   "attempts": 0,
+   "data_level": "participant",
+   "cid": "c038"
+  },
+  "Zhang2026_NeuroscienceResearch": {
+   "listed": "2026-11-29",
+   "doi": "10.1016/j.neures.2026.105158",
+   "data_url": "https://zenodo.org/records/13958815",
+   "attempts": 0,
+   "data_level": "trial",
+   "cid": "c039"
+  },
+  "Orefice2026_AutismResearch": {
+   "listed": "2026-11-29",
+   "doi": "10.1002/aur.70389",
+   "data_url": "https://osf.io/k2j9b/",
+   "attempts": 0,
+   "data_level": "participant",
+   "cid": "c041"
   }
  },
  "history": [
@@ -3711,6 +4624,12 @@
   {
    "date": "2026-11-26",
    "listed": 8,
+   "released": 0,
+   "skipped": 0
+  },
+  {
+   "date": "2026-11-29",
+   "listed": 9,
    "released": 0,
    "skipped": 0
   }
