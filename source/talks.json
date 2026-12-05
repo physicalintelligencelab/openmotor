@@ -51,6 +51,59 @@
   "channel": "AMLD Intelligence Summit"
  },
  {
+  "id": "SjUyM0Rbcrs",
+  "url": "https://www.youtube.com/watch?v=SjUyM0Rbcrs",
+  "speaker": "Brian Corneil",
+  "affiliation": "",
+  "title": "Responding when Time is of the Essence",
+  "series": "David Zee Ocular Motor & Vestibular Lecture Series",
+  "year": 2026,
+  "minutes": 60,
+  "topics": [
+   "Eye movements",
+   "Motor control and computation"
+  ],
+  "intro": false,
+  "thumb": "https://i.ytimg.com/vi/SjUyM0Rbcrs/mqdefault.jpg",
+  "channel": "David Zee Ocular Motor & Vestibular Lecture Series",
+  "added": "2026-12-05"
+ },
+ {
+  "id": "5hzYWq_VAHI",
+  "url": "https://www.youtube.com/watch?v=5hzYWq_VAHI",
+  "speaker": "Georges Dumas and Ian Curthoys",
+  "affiliation": "",
+  "title": "Skull Vibration Induced Nystagmus",
+  "series": "David Zee Ocular Motor & Vestibular Lecture Series",
+  "year": 2026,
+  "minutes": 63,
+  "topics": [
+   "Eye movements",
+   "Neural basis"
+  ],
+  "intro": false,
+  "thumb": "https://i.ytimg.com/vi/5hzYWq_VAHI/mqdefault.jpg",
+  "channel": "David Zee Ocular Motor & Vestibular Lecture Series",
+  "added": "2026-12-05"
+ },
+ {
+  "id": "hlXI2DZWk74",
+  "url": "https://www.youtube.com/watch?v=hlXI2DZWk74",
+  "speaker": "J Danti",
+  "affiliation": "",
+  "title": "Cerebellum",
+  "series": "Sree Balaji Medical Lectures",
+  "year": 2026,
+  "minutes": 17,
+  "topics": [
+   "Neural basis"
+  ],
+  "intro": true,
+  "thumb": "https://i.ytimg.com/vi/hlXI2DZWk74/mqdefault.jpg",
+  "channel": "SREE BALAJI MEDICAL LECTURES",
+  "added": "2026-12-05"
+ },
+ {
   "id": "RxUaemcVKJk",
   "url": "https://www.youtube.com/watch?v=RxUaemcVKJk",
   "speaker": "Daniel Ferris",
@@ -119,6 +172,24 @@
   "channel": "David Zee Ocular Motor & Vestibular Lecture Series"
  },
  {
+  "id": "xNH13s7Xsk0",
+  "url": "https://www.youtube.com/watch?v=xNH13s7Xsk0",
+  "speaker": "Meghana Holla",
+  "affiliation": "",
+  "title": "Plasticity underlying sensorimotor transformations",
+  "series": "Shadmehr Lab seminar series",
+  "year": 2026,
+  "minutes": 53,
+  "topics": [
+   "Neural basis",
+   "Motor control and computation"
+  ],
+  "intro": false,
+  "thumb": "https://i.ytimg.com/vi/xNH13s7Xsk0/mqdefault.jpg",
+  "channel": "Shadmehr Lab",
+  "added": "2026-12-05"
+ },
+ {
   "id": "41g-2TElmFI",
   "url": "https://www.youtube.com/watch?v=41g-2TElmFI",
   "speaker": "Hidehiko Inagaki",
@@ -153,6 +224,24 @@
   "channel": "Jefferson Moss Rehabilitation Research Institute"
  },
  {
+  "id": "TK6IW3fzXNg",
+  "url": "https://www.youtube.com/watch?v=TK6IW3fzXNg",
+  "speaker": "Michael West Jr.",
+  "affiliation": "",
+  "title": "Understanding and Improving Human Movement: From Latent Structure to Robotic Coaching",
+  "series": "",
+  "year": 2026,
+  "minutes": 59,
+  "topics": [
+   "Motor learning and adaptation",
+   "Motor control and computation"
+  ],
+  "intro": false,
+  "thumb": "https://i.ytimg.com/vi/TK6IW3fzXNg/mqdefault.jpg",
+  "channel": "Dr. Michael West Jr., PhD",
+  "added": "2026-12-05"
+ },
+ {
   "id": "YyJVOBOSn3A",
   "url": "https://www.youtube.com/watch?v=YyJVOBOSn3A",
   "speaker": "John Krakauer",
@@ -168,6 +257,24 @@
   "intro": false,
   "thumb": "https://i.ytimg.com/vi/YyJVOBOSn3A/mqdefault.jpg",
   "channel": "David Zee Ocular Motor & Vestibular Lecture Series"
+ },
+ {
+  "id": "GPE9OkYMzzo",
+  "url": "https://www.youtube.com/watch?v=GPE9OkYMzzo",
+  "speaker": "Arthur Leblois",
+  "affiliation": "CNRS",
+  "title": "Circuit mechanisms of sensorimotor learning in the cortico-basal ganglia circuit",
+  "series": "Van Vreeswijk Theoretical Neuroscience Seminar",
+  "year": 2026,
+  "minutes": 48,
+  "topics": [
+   "Motor learning and adaptation",
+   "Neural basis"
+  ],
+  "intro": false,
+  "thumb": "https://i.ytimg.com/vi/GPE9OkYMzzo/mqdefault.jpg",
+  "channel": "The Theoretical Neuroscience Channel",
+  "added": "2026-12-05"
  },
  {
   "id": "9KYvgH4EOyk",
@@ -275,6 +382,24 @@
   "channel": "David Zee Ocular Motor & Vestibular Lecture Series"
  },
  {
+  "id": "gv-MshhCE6Q",
+  "url": "https://www.youtube.com/watch?v=gv-MshhCE6Q",
+  "speaker": "Abed Nashef and Changjoo Park",
+  "affiliation": "",
+  "title": "A cerebellar disinhibitory circuit for motor learning",
+  "series": "Shadmehr Lab seminar series",
+  "year": 2026,
+  "minutes": 58,
+  "topics": [
+   "Motor learning and adaptation",
+   "Neural basis"
+  ],
+  "intro": false,
+  "thumb": "https://i.ytimg.com/vi/gv-MshhCE6Q/mqdefault.jpg",
+  "channel": "Shadmehr Lab",
+  "added": "2026-12-05"
+ },
+ {
   "id": "qeKnZHZcuM0",
   "url": "https://www.youtube.com/watch?v=qeKnZHZcuM0",
   "speaker": "Denis Pelisson",
@@ -292,6 +417,41 @@
   "channel": "David Zee Ocular Motor & Vestibular Lecture Series"
  },
  {
+  "id": "1-MvCzKJpOA",
+  "url": "https://www.youtube.com/watch?v=1-MvCzKJpOA",
+  "speaker": "Robert Peterka",
+  "affiliation": "",
+  "title": "Systems Approach to Identifying Causes and Consequences of Balance Control",
+  "series": "David Zee Ocular Motor & Vestibular Lecture Series",
+  "year": 2026,
+  "minutes": 61,
+  "topics": [
+   "Walking and balance",
+   "Motor control and computation"
+  ],
+  "intro": false,
+  "thumb": "https://i.ytimg.com/vi/1-MvCzKJpOA/mqdefault.jpg",
+  "channel": "David Zee Ocular Motor & Vestibular Lecture Series",
+  "added": "2026-12-05"
+ },
+ {
+  "id": "bj9fnnKWs7w",
+  "url": "https://www.youtube.com/watch?v=bj9fnnKWs7w",
+  "speaker": "Evgenia Charikleia Lazari and Ignacio Polti",
+  "affiliation": "",
+  "title": "Whose outcome and how reliable: Dissociating agency and reliability in the perception of action outcomes",
+  "series": "TRF Talks 2026",
+  "year": 2026,
+  "minutes": 52,
+  "topics": [
+   "Motor control and computation"
+  ],
+  "intro": false,
+  "thumb": "https://i.ytimg.com/vi/bj9fnnKWs7w/mqdefault.jpg",
+  "channel": "Timing Research Forum",
+  "added": "2026-12-05"
+ },
+ {
   "id": "rJRQYqeKEX8",
   "url": "https://www.youtube.com/watch?v=rJRQYqeKEX8",
   "speaker": "Julie Quinet",
@@ -307,6 +467,42 @@
   "intro": false,
   "thumb": "https://i.ytimg.com/vi/rJRQYqeKEX8/mqdefault.jpg",
   "channel": "David Zee Ocular Motor & Vestibular Lecture Series"
+ },
+ {
+  "id": "54EiNUtx72I",
+  "url": "https://www.youtube.com/watch?v=54EiNUtx72I",
+  "speaker": "Vincenzo Romano",
+  "affiliation": "",
+  "title": "Cerebro-cerebellar Control of Whisker Movement",
+  "series": "David Zee Ocular Motor & Vestibular Lecture Series",
+  "year": 2026,
+  "minutes": 61,
+  "topics": [
+   "Neural basis",
+   "Motor control and computation"
+  ],
+  "intro": false,
+  "thumb": "https://i.ytimg.com/vi/54EiNUtx72I/mqdefault.jpg",
+  "channel": "David Zee Ocular Motor & Vestibular Lecture Series",
+  "added": "2026-12-05"
+ },
+ {
+  "id": "M3Tf9IvROTc",
+  "url": "https://www.youtube.com/watch?v=M3Tf9IvROTc",
+  "speaker": "Maxine Ruhl",
+  "affiliation": "",
+  "title": "The Role of the Cerebellum in Egomotion Perception",
+  "series": "David Zee Ocular Motor & Vestibular Lecture Series",
+  "year": 2026,
+  "minutes": 41,
+  "topics": [
+   "Neural basis",
+   "Eye movements"
+  ],
+  "intro": false,
+  "thumb": "https://i.ytimg.com/vi/M3Tf9IvROTc/mqdefault.jpg",
+  "channel": "David Zee Ocular Motor & Vestibular Lecture Series",
+  "added": "2026-12-05"
  },
  {
   "id": "uFpHrM9YKW4",
@@ -359,6 +555,42 @@
   "channel": "Shadmehr Lab"
  },
  {
+  "id": "SzNd3pL1ljg",
+  "url": "https://www.youtube.com/watch?v=SzNd3pL1ljg",
+  "speaker": "Liza Shapiro",
+  "affiliation": "University of Texas at Austin",
+  "title": "Kinematic Strategies for Arboreal Quadrupedal Locomotion in Primates: Insights from Lab and Field",
+  "series": "MaLaMoBi Seminar Series 2026",
+  "year": 2026,
+  "minutes": 58,
+  "topics": [
+   "Walking and balance"
+  ],
+  "intro": false,
+  "thumb": "https://i.ytimg.com/vi/SzNd3pL1ljg/mqdefault.jpg",
+  "channel": "Kathleen L Foster",
+  "added": "2026-12-05"
+ },
+ {
+  "id": "PeCO5nAUlhY",
+  "url": "https://www.youtube.com/watch?v=PeCO5nAUlhY",
+  "speaker": "Hyun Geun Shim",
+  "affiliation": "",
+  "title": "Synaptic and intrinsic plasticity in cerebellar learning",
+  "series": "Shadmehr Lab seminar series",
+  "year": 2026,
+  "minutes": 63,
+  "topics": [
+   "Motor learning and adaptation",
+   "Neural basis",
+   "Eye movements"
+  ],
+  "intro": false,
+  "thumb": "https://i.ytimg.com/vi/PeCO5nAUlhY/mqdefault.jpg",
+  "channel": "Shadmehr Lab",
+  "added": "2026-12-05"
+ },
+ {
   "id": "s5RtY9jQlrM",
   "url": "https://www.youtube.com/watch?v=s5RtY9jQlrM",
   "speaker": "Mayu Takahashi",
@@ -390,6 +622,24 @@
   "intro": false,
   "thumb": "https://i.ytimg.com/vi/4HJG9lF_5Q8/mqdefault.jpg",
   "channel": "Shadmehr Lab"
+ },
+ {
+  "id": "c7WgcAjaYZY",
+  "url": "https://www.youtube.com/watch?v=c7WgcAjaYZY",
+  "speaker": "Sophie Thong",
+  "affiliation": "",
+  "title": "Motor sequence learning: cross domain interactions",
+  "series": "Sensorimotor control downunder",
+  "year": 2026,
+  "minutes": 66,
+  "topics": [
+   "Skill, sequences and sport",
+   "Motor learning and adaptation"
+  ],
+  "intro": false,
+  "thumb": "https://i.ytimg.com/vi/c7WgcAjaYZY/mqdefault.jpg",
+  "channel": "sensorimotorcontrol downunder",
+  "added": "2026-12-05"
  },
  {
   "id": "RXSNBFHdPNA",
