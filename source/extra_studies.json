@@ -45453,5 +45453,468 @@
    "finder": "2026-11-29",
    "how": "a deposit is titled like the paper (OSF)"
   }
+ },
+ {
+  "id": "Kording2004_Nature",
+  "label": "Körding & Wolpert 2004",
+  "year": 2004,
+  "lab": "Wolpert (University College London)",
+  "papers": [
+   {
+    "authors": "Körding KP, Wolpert DM",
+    "year": 2004,
+    "title": "Bayesian integration in sensorimotor learning",
+    "venue": "Nature 427(6971):244-247",
+    "doi": "10.1038/nature02169"
+   }
+  ],
+  "data_url": "https://crcns.org/data-sets/movements/dream",
+  "host": "CRCNS",
+  "formats": [
+   "MATLAB"
+  ],
+  "n_participants": null,
+  "task": "reaching",
+  "methods": [],
+  "populations": [],
+  "license": "Custom (CRCNS terms of use)",
+  "license_note": "Shared through DREAM, the Database for Reaching Experiments and Models (Walker & Kording 2013), on CRCNS.org. Free download after agreeing to the CRCNS terms of use: scientific use, cite the contributors and CRCNS, no redistribution.",
+  "extra_tags": [
+   [
+    "collection",
+    "DREAM"
+   ]
+  ],
+  "found_by": {
+   "manual": "2026-12-05",
+   "how": "DREAM collection on CRCNS.org (Walker & Kording 2013, PLoS ONE 8:e78747, Figure 2)"
+  }
+ },
+ {
+  "id": "Thoroughman2005_JNeurosci",
+  "label": "Thoroughman & Taylor 2005",
+  "year": 2005,
+  "lab": "Thoroughman (Washington University in St. Louis)",
+  "papers": [
+   {
+    "authors": "Thoroughman KA, Taylor JA",
+    "year": 2005,
+    "title": "Rapid Reshaping of Human Motor Generalization",
+    "venue": "J Neurosci 25(39):8948-8953",
+    "doi": "10.1523/JNEUROSCI.1771-05.2005"
+   }
+  ],
+  "data_url": "https://crcns.org/data-sets/movements/dream",
+  "host": "CRCNS",
+  "formats": [
+   "MATLAB"
+  ],
+  "n_participants": null,
+  "task": "reaching",
+  "methods": [
+   "force field"
+  ],
+  "populations": [],
+  "license": "Custom (CRCNS terms of use)",
+  "license_note": "Shared through DREAM, the Database for Reaching Experiments and Models (Walker & Kording 2013), on CRCNS.org. Free download after agreeing to the CRCNS terms of use: scientific use, cite the contributors and CRCNS, no redistribution.",
+  "extra_tags": [
+   [
+    "collection",
+    "DREAM"
+   ]
+  ],
+  "found_by": {
+   "manual": "2026-12-05",
+   "how": "DREAM collection on CRCNS.org (Walker & Kording 2013, PLoS ONE 8:e78747, Figure 2)"
+  }
+ },
+ {
+  "id": "Mattar2007_JNeurophysiol",
+  "label": "Mattar & Ostry 2007",
+  "year": 2007,
+  "lab": "Ostry (McGill University)",
+  "papers": [
+   {
+    "authors": "Mattar AAG, Ostry DJ",
+    "year": 2007,
+    "title": "Modifiability of Generalization in Dynamics Learning",
+    "venue": "J Neurophysiol 98(6):3321-3329",
+    "doi": "10.1152/jn.00576.2007"
+   }
+  ],
+  "data_url": "https://crcns.org/data-sets/movements/dream",
+  "host": "CRCNS",
+  "formats": [
+   "MATLAB"
+  ],
+  "n_participants": null,
+  "task": "reaching",
+  "methods": [
+   "force field"
+  ],
+  "populations": [],
+  "license": "Custom (CRCNS terms of use)",
+  "license_note": "Shared through DREAM, the Database for Reaching Experiments and Models (Walker & Kording 2013), on CRCNS.org. Free download after agreeing to the CRCNS terms of use: scientific use, cite the contributors and CRCNS, no redistribution.",
+  "extra_tags": [
+   [
+    "collection",
+    "DREAM"
+   ]
+  ],
+  "found_by": {
+   "manual": "2026-12-05",
+   "how": "DREAM collection on CRCNS.org (Walker & Kording 2013, PLoS ONE 8:e78747, Figure 2)"
+  }
+ },
+ {
+  "id": "Wei2009_JNeurophysiol",
+  "label": "Wei & Körding 2009",
+  "year": 2009,
+  "lab": "Kording (Northwestern University)",
+  "papers": [
+   {
+    "authors": "Wei K, Körding K",
+    "year": 2009,
+    "title": "Relevance of Error: What Drives Motor Adaptation?",
+    "venue": "J Neurophysiol 101(2):655-664",
+    "doi": "10.1152/jn.90545.2008"
+   }
+  ],
+  "data_url": "https://crcns.org/data-sets/movements/dream",
+  "host": "CRCNS",
+  "formats": [
+   "MATLAB"
+  ],
+  "n_participants": null,
+  "task": "reaching",
+  "methods": [],
+  "populations": [],
+  "license": "Custom (CRCNS terms of use)",
+  "license_note": "Shared through DREAM, the Database for Reaching Experiments and Models (Walker & Kording 2013), on CRCNS.org. Free download after agreeing to the CRCNS terms of use: scientific use, cite the contributors and CRCNS, no redistribution.",
+  "extra_tags": [
+   [
+    "collection",
+    "DREAM"
+   ]
+  ],
+  "found_by": {
+   "manual": "2026-12-05",
+   "how": "DREAM collection on CRCNS.org (Walker & Kording 2013, PLoS ONE 8:e78747, Figure 2)"
+  }
+ },
+ {
+  "id": "Young2009_JMotBehav",
+  "label": "Young et al. 2009",
+  "year": 2009,
+  "lab": "Chau (University of Toronto)",
+  "papers": [
+   {
+    "authors": "Young SJ, Pratt J, Chau T",
+    "year": 2009,
+    "title": "Target-Directed Movements at a Comfortable Pace: Movement Duration and Fitts's Law",
+    "venue": "J Mot Behav 41(4):339-346",
+    "doi": "10.3200/JMBR.41.4.339-346"
+   }
+  ],
+  "data_url": "https://crcns.org/data-sets/movements/dream",
+  "host": "CRCNS",
+  "formats": [
+   "MATLAB"
+  ],
+  "n_participants": null,
+  "task": "reaching",
+  "methods": [
+   "Fitts' law pointing"
+  ],
+  "populations": [],
+  "license": "Custom (CRCNS terms of use)",
+  "license_note": "Shared through DREAM, the Database for Reaching Experiments and Models (Walker & Kording 2013), on CRCNS.org. Free download after agreeing to the CRCNS terms of use: scientific use, cite the contributors and CRCNS, no redistribution.",
+  "extra_tags": [
+   [
+    "collection",
+    "DREAM"
+   ]
+  ],
+  "found_by": {
+   "manual": "2026-12-05",
+   "how": "DREAM collection on CRCNS.org (Walker & Kording 2013, PLoS ONE 8:e78747, Figure 2)"
+  }
+ },
+ {
+  "id": "Burns2010_FrontHumNeurosci",
+  "label": "Burns & Blohm 2010",
+  "year": 2010,
+  "lab": "Blohm (Queen's University)",
+  "papers": [
+   {
+    "authors": "Burns JK, Blohm G",
+    "year": 2010,
+    "title": "Multi-Sensory Weights Depend on Contextual Noise in Reference Frame Transformations",
+    "venue": "Front Hum Neurosci 4:221",
+    "doi": "10.3389/fnhum.2010.00221"
+   }
+  ],
+  "data_url": "https://crcns.org/data-sets/movements/dream",
+  "host": "CRCNS",
+  "formats": [
+   "MATLAB"
+  ],
+  "n_participants": null,
+  "task": "reaching",
+  "methods": [],
+  "populations": [],
+  "license": "Custom (CRCNS terms of use)",
+  "license_note": "Shared through DREAM, the Database for Reaching Experiments and Models (Walker & Kording 2013), on CRCNS.org. Free download after agreeing to the CRCNS terms of use: scientific use, cite the contributors and CRCNS, no redistribution.",
+  "extra_tags": [
+   [
+    "collection",
+    "DREAM"
+   ]
+  ],
+  "found_by": {
+   "manual": "2026-12-05",
+   "how": "DREAM collection on CRCNS.org (Walker & Kording 2013, PLoS ONE 8:e78747, Figure 2)"
+  }
+ },
+ {
+  "id": "Mattar2010_JNeurophysiol",
+  "label": "Mattar & Ostry 2010",
+  "year": 2010,
+  "lab": "Ostry (McGill University)",
+  "papers": [
+   {
+    "authors": "Mattar AAG, Ostry DJ",
+    "year": 2010,
+    "title": "Generalization of Dynamics Learning Across Changes in Movement Amplitude",
+    "venue": "J Neurophysiol 104(1):426-438",
+    "doi": "10.1152/jn.00886.2009"
+   }
+  ],
+  "data_url": "https://crcns.org/data-sets/movements/dream",
+  "host": "CRCNS",
+  "formats": [
+   "MATLAB"
+  ],
+  "n_participants": null,
+  "task": "reaching",
+  "methods": [
+   "force field"
+  ],
+  "populations": [],
+  "license": "Custom (CRCNS terms of use)",
+  "license_note": "Shared through DREAM, the Database for Reaching Experiments and Models (Walker & Kording 2013), on CRCNS.org. Free download after agreeing to the CRCNS terms of use: scientific use, cite the contributors and CRCNS, no redistribution.",
+  "extra_tags": [
+   [
+    "collection",
+    "DREAM"
+   ]
+  ],
+  "found_by": {
+   "manual": "2026-12-05",
+   "how": "DREAM collection on CRCNS.org (Walker & Kording 2013, PLoS ONE 8:e78747, Figure 2)"
+  }
+ },
+ {
+  "id": "Ostry2010_JNeurosci",
+  "label": "Ostry et al. 2010",
+  "year": 2010,
+  "lab": "Ostry (McGill University) with Gribble (University of Western Ontario)",
+  "papers": [
+   {
+    "authors": "Ostry DJ, Darainy M, Mattar AAG, Wong J, Gribble PL",
+    "year": 2010,
+    "title": "Somatosensory Plasticity and Motor Learning",
+    "venue": "J Neurosci 30(15):5384-5393",
+    "doi": "10.1523/JNEUROSCI.4571-09.2010"
+   }
+  ],
+  "data_url": "https://crcns.org/data-sets/movements/dream",
+  "host": "CRCNS",
+  "formats": [
+   "MATLAB"
+  ],
+  "n_participants": null,
+  "task": "reaching",
+  "methods": [
+   "force field"
+  ],
+  "populations": [],
+  "license": "Custom (CRCNS terms of use)",
+  "license_note": "Shared through DREAM, the Database for Reaching Experiments and Models (Walker & Kording 2013), on CRCNS.org. Free download after agreeing to the CRCNS terms of use: scientific use, cite the contributors and CRCNS, no redistribution.",
+  "extra_tags": [
+   [
+    "collection",
+    "DREAM"
+   ]
+  ],
+  "found_by": {
+   "manual": "2026-12-05",
+   "how": "DREAM collection on CRCNS.org (Walker & Kording 2013, PLoS ONE 8:e78747, Figure 2)"
+  }
+ },
+ {
+  "id": "Wei2010_JNeurophysiol",
+  "label": "Wei et al. 2010",
+  "year": 2010,
+  "lab": "Kording (Northwestern University)",
+  "papers": [
+   {
+    "authors": "Wei K, Wert D, Körding K",
+    "year": 2010,
+    "title": "The Nervous System Uses Nonspecific Motor Learning in Response to Random Perturbations of Varying Nature",
+    "venue": "J Neurophysiol 104(6):3053-3063",
+    "doi": "10.1152/jn.01025.2009"
+   }
+  ],
+  "data_url": "https://crcns.org/data-sets/movements/dream",
+  "host": "CRCNS",
+  "formats": [
+   "MATLAB"
+  ],
+  "n_participants": null,
+  "task": "reaching",
+  "methods": [
+   "visuomotor rotation",
+   "force field"
+  ],
+  "populations": [],
+  "license": "Custom (CRCNS terms of use)",
+  "license_note": "Shared through DREAM, the Database for Reaching Experiments and Models (Walker & Kording 2013), on CRCNS.org. Free download after agreeing to the CRCNS terms of use: scientific use, cite the contributors and CRCNS, no redistribution.",
+  "extra_tags": [
+   [
+    "collection",
+    "DREAM"
+   ]
+  ],
+  "found_by": {
+   "manual": "2026-12-05",
+   "how": "DREAM collection on CRCNS.org (Walker & Kording 2013, PLoS ONE 8:e78747, Figure 2)"
+  }
+ },
+ {
+  "id": "Vahdat2011_JNeurosci",
+  "label": "Vahdat et al. 2011",
+  "year": 2011,
+  "lab": "Ostry (McGill University)",
+  "papers": [
+   {
+    "authors": "Vahdat S, Darainy M, Milner TE, Ostry DJ",
+    "year": 2011,
+    "title": "Functionally Specific Changes in Resting-State Sensorimotor Networks after Motor Learning",
+    "venue": "J Neurosci 31(47):16907-16915",
+    "doi": "10.1523/JNEUROSCI.2737-11.2011"
+   }
+  ],
+  "data_url": "https://crcns.org/data-sets/movements/dream",
+  "host": "CRCNS",
+  "formats": [
+   "MATLAB"
+  ],
+  "n_participants": null,
+  "task": "reaching",
+  "methods": [
+   "force field"
+  ],
+  "populations": [],
+  "license": "Custom (CRCNS terms of use)",
+  "license_note": "Shared through DREAM, the Database for Reaching Experiments and Models (Walker & Kording 2013), on CRCNS.org. Free download after agreeing to the CRCNS terms of use: scientific use, cite the contributors and CRCNS, no redistribution.",
+  "extra_tags": [
+   [
+    "measure",
+    "fMRI"
+   ],
+   [
+    "collection",
+    "DREAM"
+   ]
+  ],
+  "found_by": {
+   "manual": "2026-12-05",
+   "how": "DREAM collection on CRCNS.org (Walker & Kording 2013, PLoS ONE 8:e78747, Figure 2)"
+  }
+ },
+ {
+  "id": "Fernandes2012_PLoSONE",
+  "label": "Fernandes et al. 2012",
+  "year": 2012,
+  "lab": "Kording (Northwestern University)",
+  "papers": [
+   {
+    "authors": "Fernandes HL, Stevenson IH, Kording KP",
+    "year": 2012,
+    "title": "Generalization of Stochastic Visuomotor Rotations",
+    "venue": "PLoS ONE 7(8):e43016",
+    "doi": "10.1371/journal.pone.0043016"
+   }
+  ],
+  "data_url": "https://crcns.org/data-sets/movements/dream",
+  "host": "CRCNS",
+  "formats": [
+   "MATLAB"
+  ],
+  "n_participants": null,
+  "task": "reaching",
+  "methods": [
+   "visuomotor rotation"
+  ],
+  "populations": [],
+  "license": "Custom (CRCNS terms of use)",
+  "license_note": "Shared through DREAM, the Database for Reaching Experiments and Models (Walker & Kording 2013), on CRCNS.org. Free download after agreeing to the CRCNS terms of use: scientific use, cite the contributors and CRCNS, no redistribution.",
+  "extra_tags": [
+   [
+    "collection",
+    "DREAM"
+   ]
+  ],
+  "found_by": {
+   "manual": "2026-12-05",
+   "how": "DREAM collection on CRCNS.org (Walker & Kording 2013, PLoS ONE 8:e78747, Figure 2)"
+  }
+ },
+ {
+  "id": "Corbett2012_EMBC",
+  "label": "Corbett et al. 2012",
+  "year": 2012,
+  "lab": "Perreault (Northwestern University) with Kording",
+  "papers": [
+   {
+    "authors": "Corbett EA, Kording KP, Perreault EJ",
+    "year": 2012,
+    "title": "Real-time fusion of gaze and EMG for a reaching neuroprosthesis",
+    "venue": "Conf Proc IEEE Eng Med Biol Soc 2012:739-742",
+    "doi": "10.1109/EMBC.2012.6346037"
+   }
+  ],
+  "data_url": "https://crcns.org/data-sets/movements/dream",
+  "host": "CRCNS",
+  "formats": [
+   "MATLAB"
+  ],
+  "n_participants": null,
+  "task": "reaching",
+  "methods": [
+   "exoskeleton or prosthesis"
+  ],
+  "populations": [],
+  "license": "Custom (CRCNS terms of use)",
+  "license_note": "Shared through DREAM, the Database for Reaching Experiments and Models (Walker & Kording 2013), on CRCNS.org. Free download after agreeing to the CRCNS terms of use: scientific use, cite the contributors and CRCNS, no redistribution.",
+  "extra_tags": [
+   [
+    "measure",
+    "EMG"
+   ],
+   [
+    "measure",
+    "eye tracking"
+   ],
+   [
+    "collection",
+    "DREAM"
+   ]
+  ],
+  "found_by": {
+   "manual": "2026-12-05",
+   "how": "DREAM collection on CRCNS.org (Walker & Kording 2013, PLoS ONE 8:e78747, Figure 2)"
+  }
  }
 ]

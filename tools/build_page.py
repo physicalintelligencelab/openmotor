@@ -91,7 +91,8 @@ for s in catalog["studies"]:
 import re
 FACTS = json.load(open(HERE / "source/study_facts.json"))
 FACETS = [["task", "Task"], ["manipulation", "Manipulation"], ["population", "Population"], ["setting", "Setting"],
-          ["device", "Device"], ["measure", "Measures"], ["design", "Design"], ["topic", "Topics"]]
+          ["device", "Device"], ["measure", "Measures"], ["design", "Design"], ["topic", "Topics"],
+          ["collection", "Collection"]]
 MANIP_ORDER = ["Abrupt rotation", "Gradual rotation", "Error clamp", "Mirror or gain", "Target jump", "Other mapping",
                "Contextual cues", "Reward or score", "No perturbation"]
 POP = {"parkinsons": "Parkinson's disease", "cerebellar_degeneration": "cerebellar degeneration",
@@ -397,6 +398,10 @@ tpl = (tpl.replace("<!--PARTS-HTML-->", "\n".join(_ph)).replace("/*PARTS-CSS*/",
           .replace("<!--PARTS-JS-->", "\n".join("<script>\n" + j.replace("</script", "<\\/script") + "\n</script>" for j in _pj)))
 if "explore" in _order and (HERE / "source/explore/site").is_dir():
     shutil.copytree(HERE / "source/explore/site", OUT / "explore")
+# recorded talks for the Talks tab (site/parts/talks.*), kept in source/talks.json
+_talks = HERE / "source/talks.json"
+if "talks" in _order and _talks.exists():
+    payload["talks"] = json.load(open(_talks, encoding="utf-8"))
 # public settings for the parts (the API base for counts and uploads, data files for Explore)
 payload["meta"]["api"] = cfg.get("api_base") or None
 payload["meta"]["counterStart"] = cfg.get("counter_start") or None  # home page: visitors and downloads (JT, 2026-11-11)
