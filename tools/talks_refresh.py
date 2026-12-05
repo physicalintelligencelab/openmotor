@@ -48,7 +48,8 @@ cord, proprioception), reaching and the arm, hand and grasping, eye movements, s
 balance, skill, sequences and timing, motor development and aging, motor rehabilitation, prostheses and exoskeletons \
 studied with human movement, and brain-computer interfaces for movement or communication;
 3. the speaker presents research or teaches the science. Not clinical how-to or continuing-education courses for \
-therapists, how to run or read a diagnostic test, talks about a device, algorithm or measurement method rather than \
+therapists, lectures for medical, nursing or physiotherapy exams or general anatomy and physiology courses, how to run or \
+read a diagnostic test, talks about a device, algorithm or measurement method rather than \
 about movement, coaching or fitness advice, exam preparation, or general-audience health tips;
 4. the talk is in English.
 include = "no" when one of these clearly fails. include = "unclear" when the page does not let you decide.

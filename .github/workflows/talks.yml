@@ -59,7 +59,7 @@ jobs:
           git config user.name "OpenMotor bot"
           git config user.email "physical.intelligence.lab@gmail.com"
           git add source/talks.json source/talks_state.json
-          git commit -q -m "Weekly talks $(date -u +%F): $(head -1 work/talks/summary.md | sed 's/^Talks refresh [0-9-]*: //' | cut -c1-120)"
+          git commit -q -m "Weekly talks $(date -u +%F): $(head -1 work/talks/summary.md | grep -oE '[0-9]+ added, [0-9]+ removed')"
           for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 10; done
           echo "changed=yes" >> "$GITHUB_OUTPUT"
   site:
