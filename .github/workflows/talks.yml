@@ -1,0 +1,72 @@
+# Weekly refresh of the Talks tab: finds new recorded talks (followed channels + YouTube search), screens them with
+# Claude (no tools), adds the ones that pass the checks in tools/talks_refresh.py, removes talks that are gone from
+# YouTube, commits source/talks.json and source/talks_state.json, and rebuilds the site.
+# Secret: CLAUDE_CODE_OAUTH_TOKEN (screen step only). Logs are public: they show counts and the titles of added talks.
+name: Weekly talks
+on:
+  schedule:
+    - cron: "0 7 * * 0"   # Sunday 07:00 UTC, after the weekly finder
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run: find and screen, change nothing"
+        type: boolean
+        required: false
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: talks
+  cancel-in-progress: false
+env:
+  CLAUDE_CODE_VERSION: "2.1.311"
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install Claude Code
+        run: |
+          npm install -g --silent @anthropic-ai/claude-code@${CLAUDE_CODE_VERSION}
+          sudo apt-get install -y -q bubblewrap socat >/dev/null 2>&1 || true
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 >/dev/null 2>&1 || true
+      - name: Refresh
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          CLAUDE_CODE_SUBPROCESS_ENV_SCRUB: "1"
+          DISABLE_UPDATES: "1"
+          DRY: ${{ github.event.inputs.dry_run || 'false' }}
+        run: |
+          ARGS=""
+          if [ "${DRY}" = "true" ]; then ARGS="--dry-run"; fi
+          python -I tools/talks_refresh.py ${ARGS}
+          cat work/talks/summary.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Commit
+        id: commit
+        run: |
+          if git diff --quiet -- source/talks.json source/talks_state.json; then echo "changed=no" >> "$GITHUB_OUTPUT"; echo "no changes"; exit 0; fi
+          git config user.name "OpenMotor bot"
+          git config user.email "physical.intelligence.lab@gmail.com"
+          git add source/talks.json source/talks_state.json
+          git commit -q -m "Weekly talks $(date -u +%F): $(head -1 work/talks/summary.md | sed 's/^Talks refresh [0-9-]*: //' | cut -c1-120)"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 10; done
+          echo "changed=yes" >> "$GITHUB_OUTPUT"
+  site:
+    needs: refresh
+    if: needs.refresh.outputs.changed == 'yes'
+    uses: ./.github/workflows/pages.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

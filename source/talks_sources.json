@@ -1,0 +1,31 @@
+{
+ "channels": [
+  {"name": "Shadmehr Lab", "channel_id": "UCSifaCZt1HmnZJ3440AOf8g"},
+  {"name": "David Zee Ocular Motor & Vestibular Lecture Series", "channel_id": "UC7IIfojeEdz5Jf9SjyJk1Ww"},
+  {"name": "NCM Society", "channel_id": "UCwzHpYoJj36SJNInURh2hSg"},
+  {"name": "Sensorimotor Control Downunder", "channel_id": "UC52qdVK_S2h2h42KZyo941g"},
+  {"name": "SNS YouTube Channel", "channel_id": "UCpCSpJJqficrms2jU61V0ww"},
+  {"name": "BCI Society", "channel_id": "UCA1dm0dQPYdtE3o63M_TF6w"},
+  {"name": "Integrative Movement Sciences Institute", "channel_id": "UCmBWtTKTi74SXqdxJJTPISg"},
+  {"name": "Andrew Pruszynski", "channel_id": "UCiVfd7qapiajWsVFgi_4lWg"},
+  {"name": "MaLaMoBi Seminar Series", "channel_id": "UChF-zYnI2QKBgB53mCu68Ww"},
+  {"name": "UCalgary Human Performance Lab", "channel_id": "UCxAOMJHF-5xQMFkLAutV7Dg"},
+  {"name": "Neuromech TV", "channel_id": "UCmzHyBAO84fH2HbwhZoY-WA"},
+  {"name": "Oxford Dysfluency Conference", "channel_id": "UCzi0tmxcd4bjHR1ItDp92Hg"},
+  {"name": "C-STAR Lecture Series", "channel_id": "UC8p0CuG4He9nqCR4nnzhZ7w"},
+  {"name": "TAUVOD", "channel_id": "UCy0iTe4GdNbyq2S7_Chligg"},
+  {"name": "The KITE Research Institute", "channel_id": "UCMOs32lv0UHB2zXkblB2xyQ"},
+  {"name": "Case Western Reserve University", "channel_id": "UCQ7jir4mIfQx3_DJsmVbwqA"},
+  {"name": "Neuromatch Conference", "channel_id": "UCcBKrxkfNv04R9PXLovjf5w"},
+  {"name": "Cosyne Talks", "channel_id": "UCzOTbZTHTubFNjANAR33AAg"},
+  {"name": "Neuroprosthetics", "channel_id": "UC_iLc4v3oXaiv_RT-Gxdo2g"},
+  {"name": "BCI: Science&Practice", "channel_id": "UCFC93wf7t9vxSf0nvBSZo9A"}
+ ],
+ "queries": [
+  "\"motor learning\" seminar", "\"motor learning\" lecture", "\"motor control\" seminar", "\"motor control\" lecture",
+  "sensorimotor seminar neuroscience", "\"motor adaptation\" talk", "\"neural control of movement\"", "\"motor cortex\" seminar",
+  "cerebellum movement seminar", "locomotion neuroscience seminar", "\"balance control\" lecture", "\"speech motor\" talk",
+  "\"eye movements\" seminar", "saccade lecture", "\"brain-computer interface\" seminar", "\"motor recovery\" stroke lecture",
+  "\"motor skill\" learning talk", "biomechanics walking seminar", "grasping dexterity neuroscience talk", "\"motor development\" infants lecture"
+ ]
+}
