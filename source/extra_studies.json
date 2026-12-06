@@ -45916,5 +45916,512 @@
    "manual": "2026-12-05",
    "how": "DREAM collection on CRCNS.org (Walker & Kording 2013, PLoS ONE 8:e78747, Figure 2)"
   }
+ },
+ {
+  "id": "Kurayama2026_EurJNeuroscience",
+  "label": "Kurayama & Matsuzawa 2026",
+  "year": 2026,
+  "lab": "Matsuzawa (Uekusa Gakuen University)",
+  "papers": [
+   {
+    "authors": "Kurayama T, Matsuzawa D",
+    "year": 2026,
+    "title": "Treadmill Walking Differentially Modulates Early Auditory Responses to Standard and Deviant Sounds",
+    "venue": "Eur J of Neuroscience 64(10):e70761",
+    "doi": "10.1111/ejn.70761"
+   }
+  ],
+  "data_url": "https://doi.org/10.82901/nemar.on008198",
+  "host": "other",
+  "formats": [],
+  "n_participants": 22,
+  "task": "walking",
+  "methods": [],
+  "populations": [],
+  "license": "CC0",
+  "license_note": null,
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-12-06",
+   "how": "DataCite dataset (NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)) matching 'treadmill walking'; Europe PMC paper on walking ('treadmill walking' in title/abstract); data found through Da"
+  }
+ },
+ {
+  "id": "deBoer2026_JournalVision",
+  "label": "de Boer et al. 2026",
+  "year": 2026,
+  "lab": "Cornelissen (University Medical Center Groningen)",
+  "papers": [
+   {
+    "authors": "de Boer MJ, Vrijling ACL, Marsman JBC, Renken RJ, Heutink JHC, Jansonius NM, Cornelissen FW",
+    "year": 2026,
+    "title": "Comparing performance on a continuous visual stimulus tracking task between real and simulated visual field defects: Evidence for long-term adaptation",
+    "venue": "Journal of Vision 26(11):3",
+    "doi": "10.1167/jov.26.11.3"
+   }
+  ],
+  "data_url": "https://doi.org/10.34894/il5rfe",
+  "host": "Dataverse",
+  "formats": [],
+  "n_participants": 40,
+  "task": "eye movements",
+  "methods": [
+   "smooth pursuit"
+  ],
+  "populations": [],
+  "license": "CC BY-NC-SA 4.0",
+  "license_note": null,
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-12-06",
+   "how": "DataCite dataset (DataverseNL) matching 'tracking task'"
+  }
+ },
+ {
+  "id": "Kavalc2026_FrontPsychol",
+  "label": "Kavalc et al. 2026",
+  "year": 2026,
+  "lab": "Vural (Recep Tayyip Erdogan University)",
+  "papers": [
+   {
+    "authors": "Kavalcı İ, Yılmaz ÖC, Vural S",
+    "year": 2026,
+    "title": "Correlates of throwing accuracy in youth bocce players: sport experience, psychomotor skills and selective attention",
+    "venue": "Front Psychol 17:2035979",
+    "doi": "10.3389/fpsyg.2026.2035979"
+   }
+  ],
+  "data_url": "https://frontiersin.figshare.com/articles/dataset/Data_Sheet_1_Correlates_of_throwing_accuracy_in_youth_bocce_players_sport_experience_psychomotor_skills_and_selective_attention_zip/35166925",
+  "host": "Figshare",
+  "formats": [
+   "ZIP"
+  ],
+  "n_participants": 188,
+  "task": "sports and games",
+  "methods": [],
+  "populations": [
+   "children"
+  ],
+  "license": "CC BY 4.0",
+  "license_note": null,
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-12-06",
+   "how": "Figshare dataset matching 'throwing accuracy'"
+  }
+ },
+ {
+  "id": "Jeon2026_PLoSONE",
+  "label": "Jeon et al. 2026",
+  "year": 2026,
+  "lab": "Hermanns (The University of Texas at Tyler)",
+  "papers": [
+   {
+    "authors": "Jeon W, Dalby A, Hermanns M",
+    "year": 2026,
+    "title": "Neuromechanical deficits during single‑limb support under perturbed descent conditions in inclusion body myositis, older adults, and young adults",
+    "venue": "PLoS One 21(12):e0364117",
+    "doi": "10.1371/journal.pone.0364117"
+   }
+  ],
+  "data_url": "https://plos.figshare.com/articles/dataset/_p_Inter-joint_coordination_and_postural_sway_and_measures_across_groups_and_conditions_p_/35224581",
+  "host": "Figshare",
+  "formats": [
+   "Excel"
+  ],
+  "n_participants": null,
+  "task": "balance and posture",
+  "methods": [],
+  "populations": [
+   "older adults"
+  ],
+  "license": "CC BY 4.0",
+  "license_note": null,
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-12-06",
+   "how": "Figshare dataset matching 'postural sway'"
+  }
+ },
+ {
+  "id": "Shin2026_JNER",
+  "label": "Shin et al. 2026",
+  "year": 2026,
+  "lab": "Malcolm (University of Nebraska at Omaha)",
+  "papers": [
+   {
+    "authors": "Shin S, Van den Berghe P, Mukherjee M, Malcolm P",
+    "year": 2026,
+    "title": "Resistive exosuit exercise in healthy adults yields stroke-relevant gait aftereffects that transfer between treadmill and overground walking",
+    "venue": "J NeuroEngineering Rehabil 23(1):340",
+    "doi": "10.1186/s12984-026-02090-8"
+   }
+  ],
+  "data_url": "https://doi.org/10.5281/zenodo.18614869",
+  "host": "Zenodo",
+  "formats": [],
+  "n_participants": 16,
+  "task": "walking",
+  "methods": [
+   "exoskeleton or prosthesis"
+  ],
+  "populations": [],
+  "license": null,
+  "license_note": "No license is stated on the deposit.",
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-12-06",
+   "how": "Europe PMC paper on reaching ('motor adaptation' in title/abstract); data found through DataCite; OpenAlex: new work by Philippe Malcolm, last author of a listed study"
+  }
+ },
+ {
+  "id": "Caronni2026_PLOSDigitHealth",
+  "label": "Caronni et al. 2026",
+  "year": 2026,
+  "lab": "Bolognini (IRCCS Istituto Auxologico Italiano)",
+  "papers": [
+   {
+    "authors": "Caronni A, Amadei M, Crespi F, Scarano S, Perucca L, Rota V, Bolognini N",
+    "year": 2026,
+    "title": "The walk ratio as an index of neuromotor control of gait in Parkinson’s disease: A validation study using sample entropy",
+    "venue": "PLOS Digit Health 5(12):e0001844",
+    "doi": "10.1371/journal.pdig.0001844"
+   }
+  ],
+  "data_url": "https://zenodo.org/records/24115788",
+  "host": "Zenodo",
+  "formats": [
+   "Excel"
+  ],
+  "n_participants": 41,
+  "task": "walking",
+  "methods": [],
+  "populations": [
+   "Parkinson's disease"
+  ],
+  "license": "CC BY 4.0",
+  "license_note": null,
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-12-06",
+   "how": "Europe PMC paper on reaching ('motor skill learning' in title/abstract); data found through DataCite; OpenAlex: new work by Nadia Bolognini, last author of a listed study"
+  }
+ },
+ {
+  "id": "Tumpa2026_SciData",
+  "label": "Tumpa et al. 2026",
+  "year": 2026,
+  "lab": "Washington (University of California, San Francisco)",
+  "papers": [
+   {
+    "authors": "Tumpa ZN, Shahriar Zawad MR, Sollis L, Parab S, Azizian P, Honarmand M, Kargarandehkordi A, Tarrit K, Abbasi-Asl R, Bove R, Wall DP, Washington P",
+    "year": 2026,
+    "title": "RobustPDx: A Structured Web-Based Parkinson’s Assessment Dataset and Benchmark for AI Robustness to Device Type and Handedness",
+    "venue": "Sci Data 13(1):1761",
+    "doi": "10.1038/s41597-026-08118-x"
+   }
+  ],
+  "data_url": "https://doi.org/10.6084/m9.figshare.32099416",
+  "host": "Figshare",
+  "formats": [
+   "Excel",
+   "CSV"
+  ],
+  "n_participants": 261,
+  "task": "finger tapping and timing",
+  "methods": [],
+  "populations": [
+   "Parkinson's disease"
+  ],
+  "license": null,
+  "license_note": "No license is stated on the deposit.",
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-12-06",
+   "how": "Europe PMC paper on reaching ('motor skill learning' in title/abstract)"
+  }
+ },
+ {
+  "id": "Rezazadeh2026_PLoSONEb",
+  "label": "Rezazadeh et al. 2026",
+  "year": 2026,
+  "lab": "Ardigo (NLA University College)",
+  "papers": [
+   {
+    "authors": "Rezazadeh F, Aali S, Badicu G, Sefidehkhan MN, Elden Å, Ardigò LP",
+    "year": 2026,
+    "title": "Effectiveness of an eight week myofascial release intervention on walking ground reaction force in older adults with Iliopsoas tightness: A randomized controlled trial",
+    "venue": "PLoS One 21(12):e0362606",
+    "doi": "10.1371/journal.pone.0362606"
+   }
+  ],
+  "data_url": "https://doi.org/10.5281/zenodo.23284848",
+  "host": "Zenodo",
+  "formats": [
+   "Excel",
+   "SPSS"
+  ],
+  "n_participants": 30,
+  "task": "walking",
+  "methods": [],
+  "populations": [
+   "older adults"
+  ],
+  "license": "CC BY 4.0",
+  "license_note": null,
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-12-06",
+   "how": "Europe PMC paper on walking ('split-belt' in title/abstract); OpenAlex: new work by Luca Paolo Ardigò, last author of a listed study"
+  }
+ },
+ {
+  "id": "Kazazi2026_EurJNeuroscience",
+  "label": "Kazazi & Howell 2026",
+  "year": 2026,
+  "lab": "Howell (University College London)",
+  "papers": [
+   {
+    "authors": "Kazazi F, Howell P",
+    "year": 2026,
+    "title": "Virtual Reality Attention Tasks in Attention Deficit Hyperactivity Disorder: II. Eye Movement Patterns and Multimodal Behavioural Integration",
+    "venue": "Eur J of Neuroscience 64(11):e70767",
+    "doi": "10.1111/ejn.70767"
+   }
+  ],
+  "data_url": "https://osf.io/jwzan/",
+  "host": "OSF",
+  "formats": [],
+  "n_participants": 64,
+  "task": "eye movements",
+  "methods": [],
+  "populations": [],
+  "license": null,
+  "license_note": "No license is stated on the OSF project.",
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-12-06",
+   "how": "Europe PMC paper on eye movements ('saccade adaptation' in title/abstract)"
+  }
+ },
+ {
+  "id": "Khalili2026_PsyArXiv",
+  "label": "Khalili et al. 2026",
+  "year": 2026,
+  "lab": "Lauwereyns",
+  "papers": [
+   {
+    "authors": "Khalili N, Ma C, XU J, Lauwereyns J",
+    "year": 2026,
+    "title": "Gaze bias in moral decision-making: separating evaluation from response planning",
+    "venue": "",
+    "doi": "10.31234/osf.io/u7psv_v1"
+   }
+  ],
+  "data_url": "https://osf.io/t286j/",
+  "host": "OSF",
+  "formats": [],
+  "n_participants": 124,
+  "task": "eye movements",
+  "methods": [],
+  "populations": [],
+  "license": null,
+  "license_note": "No license is stated on the OSF project.",
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-12-06",
+   "how": "Europe PMC preprint with a broad motor term in title/abstract"
+  }
+ },
+ {
+  "id": "Prein2026_PsyArXiv",
+  "label": "Prein et al. 2026",
+  "year": 2026,
+  "lab": "Wallot",
+  "papers": [
+   {
+    "authors": "Prein JC, Bohn M, Tschense M, Wallot S",
+    "year": 2026,
+    "title": "Prediction uncertainty in gaze following: an eye-tracking study",
+    "venue": "",
+    "doi": "10.31234/osf.io/y4gwp_v1"
+   }
+  ],
+  "data_url": "https://github.com/manuelbohn/tango-et",
+  "host": "GitHub",
+  "formats": [
+   "CSV",
+   "R"
+  ],
+  "n_participants": 55,
+  "task": "eye movements",
+  "methods": [],
+  "populations": [],
+  "license": null,
+  "license_note": "No license is stated on the deposit.",
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-12-06",
+   "how": "Europe PMC preprint with a broad motor term in title/abstract"
+  }
+ },
+ {
+  "id": "Mulla2026_bioRxiv",
+  "label": "Mulla et al. 2026",
+  "year": 2026,
+  "lab": "Michaels (York University)",
+  "papers": [
+   {
+    "authors": "Mulla DM, Buxbaum LJ, Wong AL, Michaels JA",
+    "year": 2026,
+    "title": "Automated kinematic scoring of tool-use pantomime gestures in limb apraxia",
+    "venue": "",
+    "doi": "10.64898/2026.12.01.26369437"
+   }
+  ],
+  "data_url": "https://github.com/neural-control-and-computation-lab/tool-pantomime-paper",
+  "host": "GitHub",
+  "formats": [
+   "JSON",
+   "text",
+   "Python"
+  ],
+  "n_participants": 53,
+  "task": "hand gestures and grasps",
+  "methods": [],
+  "populations": [
+   "stroke"
+  ],
+  "license": "MIT",
+  "license_note": null,
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-12-06",
+   "how": "Europe PMC preprint with a broad motor term in title/abstract; OpenAlex: new work by Laurel J. Buxbaum, last author of a listed study"
+  }
+ },
+ {
+  "id": "Fakoori2026_PsyArXiv",
+  "label": "Fakoori et al. 2026",
+  "year": 2026,
+  "lab": "Altmann",
+  "papers": [
+   {
+    "authors": "Fakoori M, Wessler J, Rasche P, Altmann U",
+    "year": 2026,
+    "title": "Experimental Validation of Movement Synchronization Measures",
+    "venue": "",
+    "doi": "10.31234/osf.io/3dgfh"
+   }
+  ],
+  "data_url": "https://osf.io/9y2kc/",
+  "host": "OSF",
+  "formats": [],
+  "n_participants": 266,
+  "task": "other",
+  "methods": [],
+  "populations": [],
+  "license": null,
+  "license_note": "No license is stated on the OSF project.",
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-12-06",
+   "how": "Europe PMC preprint with a broad motor term in title/abstract"
+  }
+ },
+ {
+  "id": "Worschech2026_npjSciLearn",
+  "label": "Worschech et al. 2026",
+  "year": 2026,
+  "lab": "Lee (TUM Klinikum Rechts der Isar)",
+  "papers": [
+   {
+    "authors": "Worschech F, Losch H, Raab M, Lee A",
+    "year": 2026,
+    "title": "From sight-reading to automatization: How ability-performance relations change over the course of musical learning",
+    "venue": "npj Sci Learn 11(1):65",
+    "doi": "10.1038/s41539-026-00463-1"
+   }
+  ],
+  "data_url": "https://osf.io/dm8u2/",
+  "host": "OSF",
+  "formats": [],
+  "n_participants": 41,
+  "task": "sequence learning",
+  "methods": [
+   "sequence learning"
+  ],
+  "populations": [],
+  "license": null,
+  "license_note": "No license is stated on the OSF project.",
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-12-06",
+   "how": "OpenAlex: new work by Markus Raab, last author of a listed study"
+  }
+ },
+ {
+  "id": "Fischer2026_SportsMedOpen",
+  "label": "Fischer et al. 2026",
+  "year": 2026,
+  "lab": "Arampatzis (Humboldt-Universitat zu Berlin)",
+  "papers": [
+   {
+    "authors": "Fischer L, Schroll A, Bohm S, Schönnagel L, Schmidt H, Arampatzis A",
+    "year": 2026,
+    "title": "Reduced Maximum Trunk Extensor Strength is Not Associated with Morphological Changes in Trunk Extensor Muscles in Participants with Low-Back Pain",
+    "venue": "Sports Med - Open 12(1):193",
+    "doi": "10.1186/s40798-026-01170-2"
+   }
+  ],
+  "data_url": "https://doi.org/10.5281/zenodo.17950007",
+  "host": "Zenodo",
+  "formats": [
+   "R"
+  ],
+  "n_participants": 451,
+  "task": "other",
+  "methods": [],
+  "populations": [],
+  "license": "CC BY 4.0",
+  "license_note": null,
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-12-06",
+   "how": "OpenAlex: new work by Sebastian Böhm, last author of a listed study"
+  }
+ },
+ {
+  "id": "Berndt2026_ResearchSquare",
+  "label": "Berndt et al. 2026",
+  "year": 2026,
+  "lab": "Chan (University of Twente)",
+  "papers": [
+   {
+    "authors": "Berndt L, Immink MA, Verwey WB, Chan RW",
+    "year": 2026,
+    "title": "Slower but Steeper: Open Monitoring Meditation Alters the Trajectory of Motor Sequence Acquisition.",
+    "venue": "",
+    "doi": "10.21203/rs.3.rs-11762285/v1"
+   }
+  ],
+  "data_url": "https://zenodo.org/records/24142831",
+  "host": "Zenodo",
+  "formats": [
+   "Excel"
+  ],
+  "n_participants": 48,
+  "task": "sequence learning",
+  "methods": [
+   "sequence learning"
+  ],
+  "populations": [],
+  "license": "CC BY 4.0",
+  "license_note": null,
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-12-06",
+   "how": "a deposit is titled like the paper (Zenodo)"
+  }
  }
 ]
