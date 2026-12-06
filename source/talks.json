@@ -17,6 +17,23 @@
   "channel": " AgriFoRwArdS CDT YouTube Channel"
  },
  {
+  "id": "VbRZlVn4kn4",
+  "url": "https://www.youtube.com/watch?v=VbRZlVn4kn4",
+  "speaker": "Mitul Kumar Ahirwal",
+  "affiliation": "",
+  "title": "Brain-Computer Interface",
+  "series": "",
+  "year": 2026,
+  "minutes": 44,
+  "topics": [
+   "Brain-computer interfaces"
+  ],
+  "intro": true,
+  "thumb": "https://i.ytimg.com/vi/VbRZlVn4kn4/mqdefault.jpg",
+  "channel": "Mitul Kumar Ahirwal",
+  "added": "2026-12-06"
+ },
+ {
   "id": "yshsZ96TsZ8",
   "url": "https://www.youtube.com/watch?v=yshsZ96TsZ8",
   "speaker": "Silvia Arber",
@@ -32,6 +49,23 @@
   "intro": false,
   "thumb": "https://i.ytimg.com/vi/yshsZ96TsZ8/mqdefault.jpg",
   "channel": "Shadmehr Lab"
+ },
+ {
+  "id": "GPrA4gXD_ow",
+  "url": "https://www.youtube.com/watch?v=GPrA4gXD_ow",
+  "speaker": "Jason Barton",
+  "affiliation": "",
+  "title": "Prosopagnosia: What Eye Movements Can Tell Us About a Perceptual Disorder",
+  "series": "David Zee Ocular Motor & Vestibular Lecture Series",
+  "year": 2026,
+  "minutes": 64,
+  "topics": [
+   "Eye movements"
+  ],
+  "intro": false,
+  "thumb": "https://i.ytimg.com/vi/GPrA4gXD_ow/mqdefault.jpg",
+  "channel": "David Zee Ocular Motor & Vestibular Lecture Series",
+  "added": "2026-12-06"
  },
  {
   "id": "fKJgRjn5__g",
@@ -87,6 +121,24 @@
   "added": "2026-12-05"
  },
  {
+  "id": "s_tikM2833E",
+  "url": "https://www.youtube.com/watch?v=s_tikM2833E",
+  "speaker": "Monica Daley",
+  "affiliation": "UC Irvine",
+  "title": "Dean's Distinguished Lecture talk",
+  "series": "UC Irvine Dean's Distinguished Lecture",
+  "year": 2026,
+  "minutes": 58,
+  "topics": [
+   "Walking and balance",
+   "Motor control and computation"
+  ],
+  "intro": false,
+  "thumb": "https://i.ytimg.com/vi/s_tikM2833E/mqdefault.jpg",
+  "channel": "UCI Charlie Dunlop School of Biological Sciences",
+  "added": "2026-12-06"
+ },
+ {
   "id": "RxUaemcVKJk",
   "url": "https://www.youtube.com/watch?v=RxUaemcVKJk",
   "speaker": "Daniel Ferris",
@@ -102,6 +154,24 @@
   "intro": false,
   "thumb": "https://i.ytimg.com/vi/RxUaemcVKJk/mqdefault.jpg",
   "channel": "TheIHMC"
+ },
+ {
+  "id": "b4-pApqvI8I",
+  "url": "https://www.youtube.com/watch?v=b4-pApqvI8I",
+  "speaker": "Pierre Gianferrara",
+  "affiliation": "",
+  "title": "Characterization of Decision Making During Trans-saccadic Perception",
+  "series": "David Zee Ocular Motor & Vestibular Lecture Series",
+  "year": 2026,
+  "minutes": 55,
+  "topics": [
+   "Eye movements",
+   "Motor control and computation"
+  ],
+  "intro": false,
+  "thumb": "https://i.ytimg.com/vi/b4-pApqvI8I/mqdefault.jpg",
+  "channel": "David Zee Ocular Motor & Vestibular Lecture Series",
+  "added": "2026-12-06"
  },
  {
   "id": "uevRWE52qZs",
@@ -207,6 +277,24 @@
   "channel": "Jefferson Moss Rehabilitation Research Institute"
  },
  {
+  "id": "ElbWoxELmZU",
+  "url": "https://www.youtube.com/watch?v=ElbWoxELmZU",
+  "speaker": "Stephen Jackson",
+  "affiliation": "University of Nottingham",
+  "title": "Median nerve stimulation for Tourette's",
+  "series": "NREG 2021",
+  "year": 2026,
+  "minutes": 58,
+  "topics": [
+   "Clinical and rehabilitation",
+   "Neural basis"
+  ],
+  "intro": false,
+  "thumb": "https://i.ytimg.com/vi/ElbWoxELmZU/mqdefault.jpg",
+  "channel": "KCL Neuropsychiatry Research & Education Group",
+  "added": "2026-12-06"
+ },
+ {
   "id": "TK6IW3fzXNg",
   "url": "https://www.youtube.com/watch?v=TK6IW3fzXNg",
   "speaker": "Michael West Jr.",
@@ -223,6 +311,42 @@
   "thumb": "https://i.ytimg.com/vi/TK6IW3fzXNg/mqdefault.jpg",
   "channel": "Dr. Michael West Jr., PhD",
   "added": "2026-12-05"
+ },
+ {
+  "id": "0PCaLrEa6DY",
+  "url": "https://www.youtube.com/watch?v=0PCaLrEa6DY",
+  "speaker": "Zoi Kapoula",
+  "affiliation": "",
+  "title": "Neuro Functional Exploration of Binocular Eye Movements in Dyslexia and Vertigo",
+  "series": "David Zee Ocular Motor & Vestibular Lecture Series",
+  "year": 2026,
+  "minutes": 55,
+  "topics": [
+   "Eye movements",
+   "Clinical and rehabilitation"
+  ],
+  "intro": false,
+  "thumb": "https://i.ytimg.com/vi/0PCaLrEa6DY/mqdefault.jpg",
+  "channel": "David Zee Ocular Motor & Vestibular Lecture Series",
+  "added": "2026-12-06"
+ },
+ {
+  "id": "fVJxsGs3KNY",
+  "url": "https://www.youtube.com/watch?v=fVJxsGs3KNY",
+  "speaker": "Goknur Kocak",
+  "affiliation": "",
+  "title": "Analysis of Myasthenic Patients' Eye Movements via Optokinetic Nystagmus Test",
+  "series": "David Zee Ocular Motor & Vestibular Lecture Series",
+  "year": 2026,
+  "minutes": 37,
+  "topics": [
+   "Eye movements",
+   "Clinical and rehabilitation"
+  ],
+  "intro": false,
+  "thumb": "https://i.ytimg.com/vi/fVJxsGs3KNY/mqdefault.jpg",
+  "channel": "David Zee Ocular Motor & Vestibular Lecture Series",
+  "added": "2026-12-06"
  },
  {
   "id": "YyJVOBOSn3A",
@@ -572,6 +696,24 @@
   "thumb": "https://i.ytimg.com/vi/PeCO5nAUlhY/mqdefault.jpg",
   "channel": "Shadmehr Lab",
   "added": "2026-12-05"
+ },
+ {
+  "id": "8wDuTqjE_a8",
+  "url": "https://www.youtube.com/watch?v=8wDuTqjE_a8",
+  "speaker": "Miriam Sperling",
+  "affiliation": "",
+  "title": "Pursuit and Saccades as Readout of Temporal Cognitive Processes",
+  "series": "David Zee Ocular Motor & Vestibular Lecture Series",
+  "year": 2026,
+  "minutes": 56,
+  "topics": [
+   "Eye movements",
+   "Motor control and computation"
+  ],
+  "intro": false,
+  "thumb": "https://i.ytimg.com/vi/8wDuTqjE_a8/mqdefault.jpg",
+  "channel": "David Zee Ocular Motor & Vestibular Lecture Series",
+  "added": "2026-12-06"
  },
  {
   "id": "s5RtY9jQlrM",
