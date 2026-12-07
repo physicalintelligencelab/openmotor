@@ -1,5 +1,5 @@
 /* Talks (site/parts/talks.*): recorded talks and lectures, from source/talks.json (meta in the catalog payload as "talks").
-   #talks lists them all, #talks/<topic slug> one topic, #talks/first the talks marked as a good first watch. */
+   #talks lists them all, #talks/<topic slug> one topic. */
 (function () {
   "use strict";
   var PARTS = window.OM_PARTS = window.OM_PARTS || {};
@@ -17,7 +17,6 @@
   var TOPICS = ["Motor learning and adaptation", "Motor control and computation", "Neural basis", "Reaching and arm movements",
                 "Hand and fingers", "Eye movements", "Speech", "Walking and balance", "Skill, sequences and sport",
                 "Clinical and rehabilitation", "Development and aging", "Brain-computer interfaces"];
-  var FIRST = "first";
   function $(s) { return document.querySelector(s); }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   function slug(s) { return s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""); }
@@ -26,14 +25,13 @@
   var BY_SLUG = {};
   TOPICS.forEach(function (t) { BY_SLUG[slug(t)] = t; });
   TALKS.forEach(function (t) { t._q = fold([t.speaker, t.affiliation, t.title, t.series, (t.topics || []).join(" ")].join(" ")); });
-  function count(topic) { return TALKS.filter(function (t) { return topic === FIRST ? t.intro : (t.topics || []).indexOf(topic) >= 0; }).length; }
+  function count(topic) { return TALKS.filter(function (t) { return (t.topics || []).indexOf(topic) >= 0; }).length; }
   var ST = { topic: "", q: "", sort: "new" };
 
   var used = TOPICS.filter(function (t) { return count(t) > 0; });
-  $("#tk-topic").insertAdjacentHTML("beforeend", '<option value="' + FIRST + '">Good first watches</option>' +
+  $("#tk-topic").insertAdjacentHTML("beforeend",
     used.map(function (t) { return '<option value="' + esc(slug(t)) + '">' + esc(t) + "</option>"; }).join(""));
   $("#tk-nav").innerHTML = '<p class="task-nav-h">Topic</p>' +
-    '<a href="#talks/' + FIRST + '" data-topic="' + FIRST + '">Good first watches <span>' + count(FIRST) + "</span></a>" +
     used.map(function (t) { return '<a href="#talks/' + esc(slug(t)) + '" data-topic="' + esc(slug(t)) + '">' + esc(t) + " <span>" + count(t) + "</span></a>"; }).join("");
 
   function item(t) {
@@ -41,7 +39,6 @@
                         : '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4z"/></svg>';
     var who = esc(t.speaker) + (t.affiliation ? ", " + esc(t.affiliation) : "");
     var meta = [t.series, t.year].filter(Boolean).map(esc);
-    if (t.intro) meta.push('<span class="tk-first">Good first watch</span>');
     return '<li class="tk-item"><a class="tk-thumb" href="' + esc(t.url) + '" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">' + thumb +
       (t.minutes ? '<span class="tk-len">' + length(t.minutes) + "</span>" : "") + "</a>" +
       '<div class="tk-body"><h3><a href="' + esc(t.url) + '" target="_blank" rel="noopener">' + esc(t.title) + "</a></h3>" +
@@ -51,8 +48,7 @@
   function render() {
     var words = fold(ST.q).split(/\s+/).filter(Boolean);
     var list = TALKS.filter(function (t) {
-      if (ST.topic === FIRST && !t.intro) return false;
-      if (ST.topic && ST.topic !== FIRST && (t.topics || []).indexOf(BY_SLUG[ST.topic]) < 0) return false;
+      if (ST.topic && (t.topics || []).indexOf(BY_SLUG[ST.topic]) < 0) return false;
       return words.every(function (w) { return t._q.indexOf(w) >= 0; });
     });
     list.sort(ST.sort === "speaker" ? function (a, b) { return fold(a.speaker.split(" ").pop()).localeCompare(fold(b.speaker.split(" ").pop())) || (b.year || 0) - (a.year || 0); }
@@ -76,9 +72,8 @@
   PARTS.talks = {
     title: "Talks",
     onShow: function (arg) {
-      ST.topic = arg === FIRST || BY_SLUG[arg] ? arg : "";
+      ST.topic = BY_SLUG[arg] ? arg : "";
       render();
-      if (ST.topic === FIRST) return "Good first watches | Talks";
       if (ST.topic) return BY_SLUG[ST.topic] + " | Talks";
     }
   };

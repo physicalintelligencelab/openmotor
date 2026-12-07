@@ -10,7 +10,6 @@
 .tk-body h3 a:hover { color: var(--link); text-decoration: underline; }
 .tk-who { margin: 4px 0 0; font-size: 16px; color: var(--ink); max-width: none; }
 .tk-meta { margin: 2px 0 0; font-size: 15px; color: var(--ink-2); max-width: none; }
-.tk-first { color: var(--accent-dark); font-weight: 600; }
 .tk-topics { display: flex; flex-wrap: wrap; gap: 2px 14px; margin: 6px 0 0; font-size: 14.5px; max-width: none; }
 .tk-topics a { color: var(--muted); text-decoration: none; }
 .tk-topics a:hover { color: var(--accent-dark); text-decoration: underline; }
