@@ -16,6 +16,9 @@ You run in a GitHub Actions job in a checkout of the OpenMotor repository (your 
   dataset's task (search them with grep: for example Chen2026_JNeurophysiol.py for reaching, Zeng2025_JExpPsycholGen.py
   for speech, Gonzalez-Rubio2019_FrontHumNeurosci.py for walking, Wagner2023_JNeurophysiol.py for saccades,
   AngladaTort2022_BehavResMethods.py for tapping, Farkas2023_BehavResMethods.py for key presses).
+- work/paper/ (when present): the contributor's paper, read only (PDF, and paper.txt when its text could be extracted).
+  Use it for methods, units, exclusions and numbers to reproduce. It is not a data file: never copy it or any part of it
+  into raw_extra, the converter, extra_files or any output (a final check stops publishing if it is there).
 
 The uploaded files are in raw_extra/<dataset id>/ (named in work/context.md). If the contributor gave only a link,
 download the files you need from the repository with `python3 -I tools/std/fetch.py <dataset id> <url> <file name>`
@@ -41,7 +44,8 @@ total under 5 GB.
    only with python3 -I tools/std/module_add.py.
 4. Ask the contributor when, and only when, a decision changes values and you cannot settle it from the files, a codebook,
    their code (read as text) or their paper: units, sign conventions, which column holds the perturbation or condition,
-   what condition codes mean, which participants or trials they excluded, which license ("Other or not sure"). Ask at most
+   what condition codes mean, which participants or trials they excluded. Never ask about the license, lab or citation:
+   the contributor fills in anything still missing when approving. Ask at most
    6 short questions per round, multiple choice when you can, each answerable in under a minute, written for a busy
    researcher (no jargon about our pipeline). Do not ask about anything you can state as an assumption that the preview
    will make visible. Before asking, write the converter as far as you can, so the next round is quick. After 3 rounds of
@@ -76,7 +80,8 @@ total under 5 GB.
      finger movements, typing, balance and posture, handwriting and drawing, hand gestures and grasps, robot-assisted
      training, infant movements, running, other), "methods": [...], "populations": [...], "venue": "...", "label":
      "<Last> et al. <year>" or "<Last> & <Last> <year>", "doi": "<only when the form's DOI is wrong and the contributor
-     gave, or the files state, the right one>"}. The title, authors and year always come from the form or from Crossref
+     gave, or the files state, the right one; or, when work/context.md lists no doi, the paper's own DOI as printed on
+     its first page or in its header (never one from its reference list)>"}. The title, authors and year always come from the form or from Crossref
      for that DOI, never from you; a DOI Crossref does not know is ignored.
    - work/plots.json (optional, for preview): up to 3 plots of what matters most in this dataset, as
      [{"title": ..., "x": "<column or null>", "y": "<column>", "group": "<column or null>", "xlabel": ..., "ylabel": ...}];

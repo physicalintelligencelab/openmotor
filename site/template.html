@@ -680,19 +680,23 @@ button.ct-btn-primary { border: 0; cursor: pointer; }
     </div>
     <div class="ct-card ct-mine" id="ct-mine" hidden></div>
     <form class="ct-card ct-form" id="ct-form" novalidate>
-      <h2 class="ct-h">Dataset details</h2>
       <input type="text" id="om-website" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position: absolute; left: -9999px; width: 1px; height: 1px;">
       <div class="ct-form-grid">
         <div class="ct-fields">
-          <div class="frow two-f"><div class="ff"><label for="om-name">Dataset name <span class="req" aria-hidden="true">*</span></label><input id="om-name" name="om-name" type="text" placeholder="e.g., FirstAuthor2025_Journal" required></div><div class="ff"><label for="om-title">Study or paper title <span class="req" aria-hidden="true">*</span></label><input id="om-title" name="om-title" type="text" placeholder="e.g., Implicit adaptation in older adults" required></div></div>
-          <div class="frow two-f"><div class="ff"><label for="om-author">Lead author <span class="req" aria-hidden="true">*</span></label><input id="om-author" name="om-author" type="text" placeholder="Last name and initials" required></div><div class="ff"><label for="om-lab">Lab or institution <span class="req" aria-hidden="true">*</span></label><input id="om-lab" name="om-lab" type="text" placeholder="e.g., Tsay lab, Carnegie Mellon University" required></div></div>
-          <div class="frow three-f"><div class="ff"><label for="om-year">Publication year</label><input id="om-year" name="om-year" type="number" placeholder="e.g., 2025" min="1950" max="2100"></div><div class="ff"><label for="om-email">Contact email <span class="req" aria-hidden="true">*</span></label><input id="om-email" name="om-email" type="email" placeholder="name@university.edu" required></div><div class="ff"><label for="om-license">License <span class="req" aria-hidden="true">*</span></label><select id="om-license" name="om-license" required><option value="">Select a license</option><option>CC BY 4.0</option><option>CC0</option><option>CC BY-NC 4.0</option><option>CC BY-SA 4.0</option><option>MIT</option><option>GPL-3.0</option><option>Other or not sure</option></select></div></div>
-          <div class="frow two-f"><div class="ff"><label for="om-task">Task</label><input id="om-task" name="om-task" type="text" placeholder="e.g., visuomotor rotation, sequence learning"></div><div class="ff"><label for="om-repo">Repository link (OSF, GitHub, Zenodo or other)</label><div class="in-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg><input id="om-repo" name="om-repo" type="url" placeholder="https://"></div></div></div>
-          <div class="frow two-f"><div class="ff"><label for="om-doi">Paper DOI</label><input id="om-doi" name="om-doi" type="text" placeholder="e.g., 10.1152/jn.00123.2025" autocomplete="off"></div><div class="ff"><label for="om-authors">All authors</label><input id="om-authors" name="om-authors" type="text" placeholder="As in the paper, e.g., Tsay JS, Ivry RB"></div></div>
-          <div class="ff"><label for="om-notes">Notes</label><textarea id="om-notes" name="om-notes" rows="3" placeholder="Any additional details about the dataset, experimental setup, or known caveats (optional)."></textarea></div>
+          <h2 class="ct-h">Your paper</h2>
+          <div class="ct-upload">
+            <label for="om-paper-file">Paper PDF</label>
+            <div class="drop" id="om-paper-drop" tabindex="0" role="button" aria-describedby="om-paper-note"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 13v8"/><path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242"/><path d="m8 17 4-4 4 4"/></svg><b>Drop the paper PDF here</b><span>or click to browse</span></div>
+            <input id="om-paper-file" type="file" accept=".pdf,application/pdf" hidden>
+            <ul class="file-list" id="om-paper-list"></ul>
+          </div>
+          <div class="ff"><label for="om-paper">or paste its DOI or a link to it</label><input id="om-paper" name="om-paper" type="text" placeholder="e.g., 10.1152/jn.00123.2025 or https://" autocomplete="off"></div>
+          <p class="drop-note" id="om-paper-note">One PDF, up to 50 MB. The title, authors, year, lab and license are read from your paper and the repository, and shown to you to check before anything is published.</p>
         </div>
         <div class="ct-upload">
-          <label for="om-files">Files</label>
+          <h2 class="ct-h">Your data</h2>
+          <div class="ff"><label for="om-repo">Repository link (OSF, GitHub, Zenodo or other)</label><div class="in-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg><input id="om-repo" name="om-repo" type="url" placeholder="https://"></div></div>
+          <label for="om-files">or drop the data files</label>
           <div class="drop" id="om-drop" tabindex="0" role="button" aria-describedby="om-drop-note"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 13v8"/><path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242"/><path d="m8 17 4-4 4 4"/></svg><b>Drop a ZIP, CSV, or supporting files here</b><span>or click to browse</span></div>
           <input id="om-files" type="file" multiple hidden>
           <ul class="file-list" id="om-file-list"></ul>
@@ -703,7 +707,9 @@ button.ct-btn-primary { border: 0; cursor: pointer; }
             <button type="submit" class="btn btn-primary" id="om-submit">Submit dataset</button>
           </div>
           <p class="ct-status" id="om-status" role="status"></p>
+          <p class="drop-note">After you submit, you get a private link. Keep it: the work can take a while and may ask you questions, and the link is how you come back. No email is sent.</p>
         </div>
+      </div>
       </div>
       <p class="ct-public">As part of the automatic standardization, your files are read and converted by an AI model (Claude, made by Anthropic). Nothing is public until you approve the preview. You can withdraw a submission at any time, which deletes its files.</p>
     </form>
@@ -712,7 +718,7 @@ button.ct-btn-primary { border: 0; cursor: pointer; }
     <div class="ct-card ct-review" id="ct-review">
       <div><h2 class="ct-h">What happens next</h2><p>The process is automatic. Most datasets take 2 to 15 minutes once processing starts.</p></div>
       <div class="rv"><svg class="icon rv-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg><div><b>Your files are read and standardized</b><span>They are converted to the OpenMotor format. Files already in the format are checked as they are.</span></div></div>
-      <div class="rv"><svg class="icon rv-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 7h6v6"/><path d="m22 7-8.5 8.5-5-5L2 17"/></svg><div><b>Checked against your paper</b><span>When there is a paper, numbers such as the participant count are compared with it. If something is unclear, you are asked on this page.</span></div></div>
+      <div class="rv"><svg class="icon rv-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 7h6v6"/><path d="m22 7-8.5 8.5-5-5L2 17"/></svg><div><b>Checked against your paper</b><span>Numbers such as the participant count are compared with your paper. If something is unclear, you are asked on this page.</span></div></div>
       <div class="rv"><svg class="icon rv-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg><div><b>You review, then it is published</b><span>You see the dataset as it will appear, with its files and checks. It is published only after you approve it.</span></div></div>
     </div>
   </div>

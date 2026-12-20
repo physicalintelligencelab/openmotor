@@ -172,3 +172,4 @@ fieldset.q-f legend, .q-f > label { font-weight: 700; font-size: 15.5px; padding
   .mine-date { margin-left: 0; }
   .page .ct-wrap .ct-sub .ct-h { font-size: 21px; overflow-wrap: anywhere; }
 }
+.drop[aria-invalid="true"] { border-color: #d93a3a; }

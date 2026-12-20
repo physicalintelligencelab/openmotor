@@ -14,9 +14,11 @@
   var CONTACT = "physical.intelligence.lab@gmail.com";
   var MAX_FILES = 60, MAX_BYTES = 500e6, SAMPLE = 2000;
   var STORE = "om-submissions", DRAFT = "openmotor-draft";
-  var FIELDS = { "om-name": "name", "om-title": "title", "om-author": "author", "om-lab": "lab", "om-year": "year", "om-email": "email",
-                 "om-license": "license", "om-task": "task", "om-repo": "repo", "om-doi": "doi", "om-authors": "authors", "om-notes": "notes" };
-  var REQUIRED = ["om-name", "om-title", "om-author", "om-lab", "om-email", "om-license"];
+  /* Contributors give only their paper (a PDF, or a DOI or link) and their data (a link, or files). Everything else
+     (name, title, authors, year, lab, task, DOI, license) is read by the pipeline and confirmed in the preview. */
+  var FIELDS = { "om-paper": "paper", "om-repo": "repo" };
+  var MAX_PAPER = 50e6;
+  var LICENSES = ["CC BY 4.0", "CC0", "CC BY-NC 4.0", "CC BY-SA 4.0", "MIT", "GPL-3.0", "Other or not sure"];
   var ICON_X = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>';
 
   function $(s, r) { return (r || document).querySelector(s); }
@@ -404,35 +406,76 @@
     renderFiles(); say(f ? "Removed " + f.name + "." : ""); drop.focus();
   });
 
+  /* ---------- the paper: one PDF, or a DOI or link typed in #om-paper ---------- */
+  var PAPER = null, pDrop = $("#om-paper-drop"), pPicker = $("#om-paper-file");
+  function renderPaper() {
+    $("#om-paper-list").innerHTML = PAPER ? '<li><span class="fl-name">' + esc(PAPER.name) + '</span><span class="fl-size">' + mb(PAPER.size) + "</span>" +
+      '<button type="button" class="fl-x" data-rm-paper="1" aria-label="Remove ' + esc(PAPER.name) + '" title="Remove">' + ICON_X + "</button></li>" : "";
+  }
+  function setPaper(list) {
+    var all = Array.prototype.slice.call(list || []), pdfs = all.filter(function (f) { return extOf(f.name) === "pdf"; }), msgs = [];
+    if (!pdfs.length) { if (all.length) say("The paper needs to be a PDF. Data files go in the box under Your data."); return; }
+    var file = pdfs[0];
+    if (all.length > 1) msgs.push("Only one paper PDF can be added; " + file.name + " was used.");
+    if (!file.size) { say(file.name + " is empty and was not added."); return; }
+    if (file.size > MAX_PAPER) { say(file.name + " is " + mb(file.size) + "; the paper PDF can be up to 50 MB. Paste its DOI or a link to it instead."); return; }
+    PAPER = { name: file.name, size: file.size, file: file, role: "paper" };
+    pDrop.removeAttribute("aria-invalid");
+    renderPaper(); say(msgs.join(" "));
+  }
+  pDrop.addEventListener("click", function () { pPicker.click(); });
+  pDrop.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pPicker.click(); } });
+  pPicker.addEventListener("change", function () { setPaper(pPicker.files); pPicker.value = ""; });
+  ["dragenter", "dragover"].forEach(function (t) { pDrop.addEventListener(t, function (e) { e.preventDefault(); pDrop.classList.add("over"); }); });
+  ["dragleave", "drop"].forEach(function (t) { pDrop.addEventListener(t, function (e) { e.preventDefault(); pDrop.classList.remove("over"); }); });
+  pDrop.addEventListener("drop", function (e) { if (e.dataTransfer && e.dataTransfer.files) setPaper(e.dataTransfer.files); });
+  $("#om-paper-list").addEventListener("click", function (e) {
+    if (!e.target.closest("[data-rm-paper]")) return;
+    var n = PAPER && PAPER.name; PAPER = null; renderPaper(); say(n ? "Removed " + n + "." : ""); pDrop.focus();
+  });
+  /* "10.1152/jn.1", "doi:10.1152/jn.1" and "https://doi.org/10.1152/jn.1" give {doi}; another https:// address gives {paper_url} */
+  function paperRef(t) {
+    t = String(t || "").trim(); if (!t) return null;
+    var d = t.replace(/^doi:\s*/i, "").replace(/^https?:\/\/(dx\.)?doi\.org\//i, "");
+    try { d = decodeURIComponent(d); } catch (e) {}
+    if (/^10\.\d{4,9}\/\S+$/.test(d)) return { doi: d.replace(/[.,;]+$/, "") };
+    if (/^https:\/\/[^\s/]+\.[^\s]+$/i.test(t)) return { paper_url: t };
+    return { bad: true };
+  }
+  function paperLabel(meta, name) { meta = meta || {}; return meta.name || meta.title || name || (meta.doi ? "Paper " + meta.doi : "") || meta.paper_url || ""; }
+
   function val(id) { return $("#" + id).value.trim(); }
-  function fillForm(meta) { Object.keys(FIELDS).forEach(function (id) { var v = meta[FIELDS[id]]; $("#" + id).value = v == null ? "" : v; $("#" + id).removeAttribute("aria-invalid"); }); }
+  function fillForm(meta) {
+    $("#om-paper").value = meta.doi || meta.paper_url || ""; $("#om-repo").value = meta.repo || "";
+    Object.keys(FIELDS).forEach(function (id) { $("#" + id).removeAttribute("aria-invalid"); });
+  }
   try { var saved = JSON.parse(localStorage.getItem(DRAFT) || "null"); if (saved) Object.keys(FIELDS).forEach(function (id) { if (saved[id] != null) $("#" + id).value = saved[id]; }); } catch (err) {}
   $("#om-save").addEventListener("click", function () {
     var v = {}; Object.keys(FIELDS).forEach(function (id) { v[id] = $("#" + id).value; });
-    try { localStorage.setItem(DRAFT, JSON.stringify(v)); say("Draft saved in this browser. Files are not saved; add them again when you come back."); }
+    try { localStorage.setItem(DRAFT, JSON.stringify(v)); say("Draft saved in this browser. Files, including the paper PDF, are not saved; add them again when you come back."); }
     catch (err) { say("This browser would not save the draft; keep this page open instead."); }
   });
   function validate() {
-    var bad = null, msg = "";
-    REQUIRED.forEach(function (id) {
-      var el = $("#" + id), ok = !!el.value.trim() && (id !== "om-email" || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(el.value.trim()));
-      el.setAttribute("aria-invalid", ok ? "false" : "true"); if (!ok && !bad) { bad = el; msg = "Fill in the fields marked with a star; the email needs to be a full address."; }
-    });
+    var bad = null, msgs = [];
+    function flag(el, ok, msg) { el.setAttribute("aria-invalid", ok ? "false" : "true"); if (!ok) { msgs.push(msg); if (!bad) bad = el; } }
+    var pin = $("#om-paper"), ref = paperRef(pin.value);
+    if (ref && ref.bad) flag(pin, false, "The paper needs a DOI (for example 10.1152/jn.00123.2025) or a full link starting with https://.");
+    else if (!ref && !PAPER) { flag(pDrop, false, "Add your paper: drop the PDF, or paste its DOI or a link to it."); pin.setAttribute("aria-invalid", "true"); }
+    else { pin.setAttribute("aria-invalid", "false"); pDrop.removeAttribute("aria-invalid"); }
     var repo = $("#om-repo"), rv = repo.value.trim(), rok = !rv || /^https:\/\/[^\s/]+\.[^\s]+$/i.test(rv);
-    repo.setAttribute("aria-invalid", rok ? "false" : "true");
-    if (!rok && !bad) { bad = repo; msg = "The repository link needs to be a full address starting with https://."; }
-    var yr = $("#om-year"), yv = yr.value.trim(), yok = !yv || (/^\d{4}$/.test(yv) && +yv >= 1950 && +yv <= 2100);
-    yr.setAttribute("aria-invalid", yok ? "false" : "true");
-    if (!yok && !bad) { bad = yr; msg = "The publication year needs four digits, for example 2025."; }
-    if (!bad && !FILES.length && !rv) { bad = drop; msg = "Add your files, or give the repository link where they are."; }
-    var total = FILES.reduce(function (t, f) { return t + f.size; }, 0);
-    if (!bad && FILES.length > MAX_FILES) { bad = drop; msg = "That is " + FILES.length + " files; the limit is " + MAX_FILES + ". Put them in a ZIP, or give a repository link and remove the files here."; }
-    if (!bad && total > MAX_BYTES) { bad = drop; msg = "The files add up to " + mb(total) + "; the limit is 500 MB. Put them in a repository (OSF, Zenodo, Figshare), give the link, and remove the files here."; }
-    return bad ? { el: bad, msg: msg } : null;
+    if (!rok) flag(repo, false, "The data link needs to be a full address starting with https://.");
+    else if (!FILES.length && !rv) { flag(drop, false, "Add your data: give the link where the data are shared, or drop the data files."); repo.setAttribute("aria-invalid", "true"); }
+    else { repo.setAttribute("aria-invalid", "false"); drop.removeAttribute("aria-invalid"); }
+    var n = FILES.length + (PAPER ? 1 : 0), total = FILES.reduce(function (t, f) { return t + f.size; }, PAPER ? PAPER.size : 0);
+    if (n > MAX_FILES) flag(drop, false, "That is " + n + " files; the limit is " + MAX_FILES + ". Put them in a ZIP, or give a data link and remove the files here.");
+    else if (total > MAX_BYTES) flag(drop, false, "The files add up to " + mb(total) + "; the limit is 500 MB. Put the data in a repository (OSF, Zenodo, Figshare), give the link, and remove the files here.");
+    if (PAPER && FILES.some(function (f) { return f.name === PAPER.name; })) flag(drop, false, "The paper and a data file are both called " + PAPER.name + ". Rename one of them.");
+    return bad ? { el: bad, msg: msgs.join(" ") } : null;
   }
   function metaFromForm() {
-    var m = {};
-    Object.keys(FIELDS).forEach(function (id) { var v = val(id); if (v) m[FIELDS[id]] = id === "om-year" ? +v : v; });
+    var m = {}, ref = paperRef(val("om-paper")), rv = val("om-repo");
+    if (ref && ref.doi) m.doi = ref.doi; else if (ref && ref.paper_url) m.paper_url = ref.paper_url;
+    if (rv) m.repo = rv;
     return m;
   }
   form.addEventListener("submit", function (e) {
@@ -450,19 +493,21 @@
       if (pending.length) { submitBtn.textContent = "Checking files..."; say("Reading your files before the upload."); await Promise.race([Promise.all(pending.map(function (f) { return f.promise; })), sleep(60000)]); }
       submitBtn.textContent = "Sending...";
       say("Creating the submission.");
-      var meta = metaFromForm(), kind = computeKind(), files = FILES.slice();
-      var body = { meta: meta, files: files.map(function (f) { return { name: f.name, size: f.size }; }), link: files.length ? "" : (meta.repo || ""), kind: kind, website: $("#om-website").value };
-      if (files.some(function (f) { return f.check && f.check.tables && f.check.tables.length; })) body.client_check = clientReport(kind);
+      /* the client checks (kind, client_check) look at the data files only; the paper PDF is sent alongside with role "paper" */
+      var meta = metaFromForm(), kind = computeKind(), data = FILES.slice(), files = data.concat(PAPER ? [PAPER] : []);
+      var body = { website: $("#om-website").value, kind: kind, meta: meta, link: meta.repo || "",
+                   files: files.map(function (f) { var o = { name: f.name, size: f.size }; if (f.role) o.role = f.role; return o; }) };
+      if (data.some(function (f) { return f.check && f.check.tables && f.check.tables.length; })) body.client_check = clientReport(kind);
       var r = await api("/api/submissions", { body: body });
       var urls = {}; (r.uploads || []).forEach(function (u) { urls[u.name] = u.url; });
-      remember(r.id, r.key, { name: meta.name, status: r.status || "uploading", created: new Date().toISOString() });
+      remember(r.id, r.key, { name: paperLabel(meta, PAPER && PAPER.name), status: r.status || "uploading", created: new Date().toISOString() });
       try { localStorage.removeItem(DRAFT); } catch (err) {}
       SUB = { id: r.id, key: r.key, view: null, meta: meta, kind: kind, fresh: true,
               local: { active: true, files: files.map(function (f, i) {
                 var u = urls[f.name] || (r.uploads && r.uploads.length === files.length && r.uploads[i].url);
-                return { name: f.name, size: f.size, file: f.file, url: u, loaded: 0, state: "waiting", tries: 0 };
+                return { name: f.name, size: f.size, file: f.file, role: f.role, url: u, loaded: 0, state: "waiting", tries: 0 };
               }) } };
-      form.reset(); FILES = []; renderFiles(); say("");
+      form.reset(); FILES = []; PAPER = null; renderFiles(); renderPaper(); say("");
       location.hash = "#contribute/" + encodeURIComponent(r.id);
       startUploads(SUB);
     } catch (err) {
@@ -552,7 +597,8 @@
   window.addEventListener("beforeunload", function (e) { if (SUB && SUB.local && SUB.local.active) { e.preventDefault(); e.returnValue = ""; } });
 
   function renderAll(focus) {
-    var m = mode(), name = (SUB.meta && SUB.meta.name) || (SUB.view && SUB.view.meta && SUB.view.meta.name) || "Your submission";
+    var pf = ((SUB.local && SUB.local.files) || SUB.files || []).filter(function (f) { return f.role === "paper"; })[0];
+    var m = mode(), name = paperLabel(SUB.view && SUB.view.meta) || paperLabel(SUB.meta, pf && pf.name) || "Your submission";
     var created = SUB.view && SUB.view.created;
     /* the status line is a live region that stays in the page; only the parts around it are redrawn */
     if (!$("#sub-now", subEl)) subEl.innerHTML = '<h2 class="ct-h" id="sub-h" tabindex="-1"></h2><p class="sub-meta" id="sub-meta"></p><div id="sub-steps"></div>' +
@@ -616,7 +662,7 @@
   }
   function linkHtml(m) {
     if (!SUB.key || !OPEN[m] && m !== "publishing" && m !== "published" && m !== "failed") return "";
-    return '<div class="sub-link"><h3 class="ct-h3">Your private link</h3><p>Use it to come back to this submission from any device; this page also remembers it in this browser. Anyone with the link can see and withdraw the submission, so keep it to yourself.</p>' +
+    return '<div class="sub-link"><h3 class="ct-h3">Your private link</h3><p>Keep this link. The work can take a while and may ask you questions, and no email is sent: this link is how you come back to answer them and to check the preview, from any device. This page also remembers it in this browser. Anyone with the link can see and withdraw the submission, so keep it to yourself.</p>' +
       '<div class="sub-linkrow"><input type="text" readonly id="sub-url" aria-label="Private link" value="' + esc(privateLink(SUB.id, SUB.key)) + '"><button type="button" class="btn btn-outline" data-act="copy">Copy link</button></div></div>';
   }
   function endHtml(m) {
@@ -733,7 +779,7 @@
       s.missing = null; s.picked = null;
       s.local = { active: true, files: files.map(function (f) {
         var done = keepDone && f.state === "done";
-        return { name: f.name, size: f.size, file: f.file, url: u[f.name], loaded: done ? f.size : 0, state: done ? "done" : "waiting", tries: 0 };
+        return { name: f.name, size: f.size, file: f.file, role: f.role, url: u[f.name], loaded: done ? f.size : 0, state: done ? "done" : "waiting", tries: 0 };
       }) };
       return startUploads(s);
     });
@@ -844,11 +890,31 @@
   function doiLink(d) { if (!d) return ""; var x = String(d).replace(/^https?:\/\/(dx\.)?doi\.org\//i, ""); return /^10\.\d+\//.test(x) ? '<a href="https://doi.org/' + esc(x) + '" rel="noopener" target="_blank">' + esc(x) + "</a>" : esc(d); }
   function list(items) { return '<ul class="pv-list">' + items.map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ul>"; }
   function arr(a) { return Array.isArray(a) && a.length ? a : null; }
+  /* preview.found: [{field, label, value, source}]; preview.missing: field names still empty. Older previews have neither. */
+  var FIELD_LABEL = { name: "Dataset name", title: "Title", author: "Lead author", authors: "All authors", year: "Year", lab: "Lab", license: "License", doi: "DOI", task: "Task", venue: "Journal" };
+  var FILL = [["title", "Title", "Title of the paper"], ["authors", "All authors", "As in the paper, e.g., Tsay JS, Ivry RB"], ["year", "Year", "e.g., 2025"],
+              ["lab", "Lab or institution", "e.g., Tsay lab, Carnegie Mellon University"], ["task", "Task", "e.g., visuomotor rotation"]];
+  function foundHtml(p) {
+    var found = Array.isArray(p.found) ? p.found.filter(function (f) { return f && f.field; }) : [], miss = Array.isArray(p.missing) ? p.missing : [];
+    if (!found.length && !miss.length) return "";
+    var have = {};
+    var rows = found.map(function (f) {
+      have[f.field] = true;
+      var val = f.field === "doi" ? doiLink(f.value) : esc(num(f.value));
+      return "<tr><td>" + esc(f.label || FIELD_LABEL[f.field] || f.field) + "</td><td>" + (val || "Not found") + "</td><td>" + esc(f.source || "") + "</td></tr>";
+    }).concat(miss.filter(function (k) { return !have[k]; }).map(function (k) {
+      return '<tr class="pv-row-bad"><td>' + esc(FIELD_LABEL[k] || k) + "</td><td><b>Not found</b></td><td></td></tr>";
+    }));
+    return '<h3 class="ct-h3">Read from your paper and repository</h3><p class="pv-sub">Check each value. The license and any detail marked Not found can be filled in at the end of this page.</p>' +
+      '<div class="table-card"><div class="table-wrap"><table class="data compact pv-found"><thead><tr><th scope="col">Field</th><th scope="col">Value</th><th scope="col">Source</th></tr></thead><tbody>' +
+      rows.join("") + "</tbody></table></div></div>";
+  }
   function previewHtml(v) {
     var p = v.preview || {}, L = p.listing || {}, S = p.summary || {}, h = '<div class="pv">';
     h += "<p>This is what will be published. Check it against your study. Nothing is public until you approve it at the end of this page.</p>";
     var rows = [["Name", esc(L.label)], ["Title", esc(L.title)], ["Authors", esc(L.authors)], ["Year", esc(L.year)], ["Journal", esc(L.venue)], ["DOI", doiLink(L.doi)],
                 ["Task", esc(L.task)], ["License", esc(L.license)], ["Format", esc(p.format_label || p.format)], ["Dataset ID", p.dataset_id ? "<code>" + esc(p.dataset_id) + "</code>" : ""]];
+    h += foundHtml(p);
     h += '<h3 class="ct-h3">The listing</h3><dl class="pv-dl">' + rows.filter(function (r) { return r[1]; }).map(function (r) { return "<dt>" + r[0] + "</dt><dd>" + r[1] + "</dd>"; }).join("") + "</dl>";
     var sum = [["Rows", S.rows], ["Participants", S.participants], ["Subjects", S.subjects], ["Experiments", S.experiments], ["Columns", S.columns]].filter(function (r) { return r[1] != null; });
     if (sum.length) h += '<dl class="pv-sum">' + sum.map(function (r) { return "<div><dt>" + r[0] + "</dt><dd>" + esc(typeof r[1] === "number" ? fmt(r[1]) : r[1]) + "</dd></div>"; }).join("") + "</dl>";
@@ -884,9 +950,18 @@
     if (arr(p.files)) h += '<h3 class="ct-h3">Files</h3><ul class="pv-files">' + p.files.map(function (f) {
       return '<li><a href="' + esc(API + sp(SUB.id) + "/file?key=" + encodeURIComponent(SUB.key) + "&name=" + encodeURIComponent(f.name)) + '">' + esc(f.name) + "</a>" + (f.bytes != null ? ' <span class="pv-size">' + mb(f.bytes) + "</span>" : "") + "</li>";
     }).join("") + "</ul>";
-    var lic = L.license || (SUB.meta && SUB.meta.license) || "the license you chose";
-    h += '<form class="pv-confirm" id="pv-form" novalidate><h3 class="ct-h3">Approve</h3><p>Publishing makes the dataset public on OpenMotor. Tick all three to continue.</p>' +
-      '<div class="pv-check"><input type="checkbox" id="pv-rights"><label for="pv-rights">I have the right to share these data under ' + esc(lic) + "</label></div>" +
+    var vm = v.meta || {}, known = vm.license || L.license || "", miss = Array.isArray(p.missing) ? p.missing : [];
+    var lopts = (known && LICENSES.indexOf(known) < 0 ? [known] : []).concat(LICENSES);
+    var licOk = !!known && miss.indexOf("license") < 0;
+    h += '<form class="pv-confirm" id="pv-form" novalidate><h3 class="ct-h3">Approve</h3>' +
+      '<div class="ff"><label for="pv-license">License for the data' + (licOk ? "" : ' <span class="req" aria-hidden="true">*</span>') + "</label>" +
+      '<select id="pv-license"' + (licOk ? "" : " required") + '><option value="">Select a license</option>' + lopts.map(function (o) { return "<option" + (o === known ? " selected" : "") + ">" + esc(o) + "</option>"; }).join("") + "</select></div>" +
+      FILL.filter(function (f) { return miss.indexOf(f[0]) >= 0; }).map(function (f) {
+        return '<div class="ff"><label for="pv-m-' + f[0] + '">' + f[1] + ' (not found)</label><input id="pv-m-' + f[0] + '" type="' + (f[0] === "year" ? "number" : "text") + '" placeholder="' + esc(f[2]) + '"' + (f[0] === "year" ? ' min="1950" max="2100"' : "") + "></div>";
+      }).join("") +
+      '<p class="pv-sub">To correct anything else, use "Something is wrong?" below.</p>' +
+      "<p>Publishing makes the dataset public on OpenMotor. Tick all three to continue.</p>" +
+      '<div class="pv-check"><input type="checkbox" id="pv-rights"><label for="pv-rights">I have the right to share these data under the license above</label></div>' +
       '<div class="pv-check"><input type="checkbox" id="pv-consent"><label for="pv-consent">Participants agreed to their data being shared, and the files contain no names, contact details, dates of birth or other identifying information</label></div>' +
       '<div class="pv-check"><input type="checkbox" id="pv-checked"><label for="pv-checked">I checked the preview and it matches my study</label></div>' +
       '<div class="ff pv-note"><label for="pv-note">Note (optional)</label><textarea id="pv-note" rows="2" placeholder="Anything you want recorded with your approval"></textarea></div>' +
@@ -907,9 +982,15 @@
     var s = SUB, st = $("#pv-status"), btn = fm.querySelector('button[type="submit"]'), boxes = ["pv-rights", "pv-consent", "pv-checked"].map(function (id) { return $("#" + id); });
     var off = boxes.filter(function (b) { return !b.checked; });
     boxes.forEach(function (b) { b.setAttribute("aria-invalid", b.checked ? "false" : "true"); });
+    var lic = $("#pv-license"), corr = {}, yr = $("#pv-m-year");
+    lic.setAttribute("aria-invalid", lic.value ? "false" : "true");
+    if (!lic.value) { st.textContent = "Pick a license for the data before publishing."; lic.focus(); return; }
+    if (yr) { var yv = yr.value.trim(), yok = !yv || (/^\d{4}$/.test(yv) && +yv >= 1950 && +yv <= 2100); yr.setAttribute("aria-invalid", yok ? "false" : "true"); if (!yok) { st.textContent = "The year needs four digits, for example 2025."; yr.focus(); return; } }
     if (off.length) { st.textContent = "Tick all three statements to publish."; off[0].focus(); return; }
+    corr.license = lic.value;
+    FILL.forEach(function (f) { var el = $("#pv-m-" + f[0]), x = el && el.value.trim(); if (x) corr[f[0]] = f[0] === "year" ? +x : x; });
     btn.disabled = true; st.textContent = "Sending your approval.";
-    var note = $("#pv-note").value.trim(), body = { confirm: { rights: true, consent: true, checked: true } };
+    var note = $("#pv-note").value.trim(), body = { confirm: { rights: true, consent: true, checked: true }, meta: corr };
     if (note) body.note = note;
     api(sp(s.id) + "/approve", { key: s.key, body: body }).then(function (r) { POLL.since = Date.now(); if (SUB !== s) return; if (r && r.status) setView(r); else load(); },
       function (err) { btn.disabled = false; st.textContent = err.message; });
@@ -1088,7 +1169,7 @@
     else if (act === "pick") $("#sub-pick").click();
     else if (act === "begin") { b.disabled = true; begin(s).then(function () { b.disabled = false; }); }
     else if (act === "reload") { s.state = null; renderAll(); load(); }
-    else if (act === "again") again(s, "");
+    else if (act === "again") again(s);
     else if (act === "revise") {
       var ta = $("#rv-note"), note = ta.value.trim(), rs = $("#rv-status");
       ta.removeAttribute("aria-invalid");
@@ -1113,16 +1194,16 @@
       return true;
     }, function (err) { if (st) st.textContent = err.message; return false; });
   }
-  function again(s, what) {
-    var m = Object.assign({}, s.meta || (s.view && s.view.meta) || {});
-    if (what) m.notes = (m.notes ? m.notes + "\n\n" : "") + "Correction after the preview of submission " + s.id + ": " + what;
-    fillForm(m);
-    var kept = s.files || (s.local && s.local.files) || [];
-    FILES = kept.filter(function (f) { return f.file; }).map(function (f) { var g = { name: f.name, size: f.size, file: f.file, check: null }; startCheck(g); return g; });
-    renderFiles();
-    say(FILES.length ? "Your details and files are filled in again. Check them and submit." : "Your details are filled in again. Add your files and submit.");
+  function again(s) {
+    fillForm(Object.assign({}, s.meta || (s.view && s.view.meta) || {}));
+    var kept = (s.files || (s.local && s.local.files) || []).filter(function (f) { return f.file; });
+    var pf = kept.filter(function (f) { return f.role === "paper"; })[0];
+    PAPER = pf ? { name: pf.name, size: pf.size, file: pf.file, role: "paper" } : null;
+    FILES = kept.filter(function (f) { return f.role !== "paper"; }).map(function (f) { var g = { name: f.name, size: f.size, file: f.file, check: null }; startCheck(g); return g; });
+    renderFiles(); renderPaper();
+    say(FILES.length || PAPER ? "Your paper and data are filled in again. Check them and submit." : "Your links are filled in again. Add your files and submit.");
     location.hash = "#contribute";
-    setTimeout(function () { $("#om-name").focus({ preventScroll: true }); }, 50);
+    setTimeout(function () { $("#om-paper").focus({ preventScroll: true }); }, 50);
   }
 
   /* ---------- route: #contribute, #contribute/<id>, #contribute/<id>/<key> ---------- */
