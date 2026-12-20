@@ -191,6 +191,24 @@
   "channel": "David Zee Ocular Motor & Vestibular Lecture Series"
  },
  {
+  "id": "1dimMWi5Ru8",
+  "url": "https://www.youtube.com/watch?v=1dimMWi5Ru8",
+  "speaker": "Zaeem Hadi",
+  "affiliation": "",
+  "title": "Cortical Electrophysiological Changes Evoked by Natural Vestibular Stimulation",
+  "series": "David Zee Ocular Motor & Vestibular Lecture Series",
+  "year": 2026,
+  "minutes": 58,
+  "topics": [
+   "Neural basis",
+   "Walking and balance"
+  ],
+  "intro": false,
+  "thumb": "https://i.ytimg.com/vi/1dimMWi5Ru8/mqdefault.jpg",
+  "channel": "David Zee Ocular Motor & Vestibular Lecture Series",
+  "added": "2026-12-20"
+ },
+ {
   "id": "PL188ftTNdw",
   "url": "https://www.youtube.com/watch?v=PL188ftTNdw",
   "speaker": "Ziad Hafed",
@@ -293,6 +311,24 @@
   "thumb": "https://i.ytimg.com/vi/ElbWoxELmZU/mqdefault.jpg",
   "channel": "KCL Neuropsychiatry Research & Education Group",
   "added": "2026-12-06"
+ },
+ {
+  "id": "orje_mvDSMg",
+  "url": "https://www.youtube.com/watch?v=orje_mvDSMg",
+  "speaker": "Yongjin Jeon",
+  "affiliation": "",
+  "title": "Stabilizing brain-computer interfaces through alignment of latent dynamics",
+  "series": "IBS Biomedical Mathematics Group",
+  "year": 2026,
+  "minutes": 47,
+  "topics": [
+   "Brain-computer interfaces",
+   "Motor control and computation"
+  ],
+  "intro": false,
+  "thumb": "https://i.ytimg.com/vi/orje_mvDSMg/mqdefault.jpg",
+  "channel": "IBS Biomedical Mathematics Group",
+  "added": "2026-12-20"
  },
  {
   "id": "TK6IW3fzXNg",
@@ -454,6 +490,42 @@
   "channel": "NSF-Simons NITMB"
  },
  {
+  "id": "M7foJvU2nNE",
+  "url": "https://www.youtube.com/watch?v=M7foJvU2nNE",
+  "speaker": "Srikantan Nagarajan",
+  "affiliation": "UCSF",
+  "title": "Computational Modeling of Speech Motor Control",
+  "series": "Computational Precision Health",
+  "year": 2026,
+  "minutes": 52,
+  "topics": [
+   "Speech",
+   "Motor control and computation"
+  ],
+  "intro": false,
+  "thumb": "https://i.ytimg.com/vi/M7foJvU2nNE/mqdefault.jpg",
+  "channel": "Computational Precision Health",
+  "added": "2026-12-20"
+ },
+ {
+  "id": "eVyX694JRwQ",
+  "url": "https://www.youtube.com/watch?v=eVyX694JRwQ",
+  "speaker": "Devika Narain",
+  "affiliation": "",
+  "title": "Prior Beliefs For Timing Movements",
+  "series": "CAIM-MedUniWien",
+  "year": 2026,
+  "minutes": 63,
+  "topics": [
+   "Motor control and computation",
+   "Skill, sequences and sport"
+  ],
+  "intro": false,
+  "thumb": "https://i.ytimg.com/vi/eVyX694JRwQ/mqdefault.jpg",
+  "channel": "CAIM-MedUniWien",
+  "added": "2026-12-20"
+ },
+ {
   "id": "6YOE1yb9qZg",
   "url": "https://www.youtube.com/watch?v=6YOE1yb9qZg",
   "speaker": "Lance Optican",
@@ -487,6 +559,24 @@
   "intro": false,
   "thumb": "https://i.ytimg.com/vi/kPSFfbwFW_k/mqdefault.jpg",
   "channel": "David Zee Ocular Motor & Vestibular Lecture Series"
+ },
+ {
+  "id": "NG2gNBI37vo",
+  "url": "https://www.youtube.com/watch?v=NG2gNBI37vo",
+  "speaker": "Sotirios Papadopoulos",
+  "affiliation": "",
+  "title": "Refining our grasp of beta activity's nature and role in motor control to design more reliable neural interfaces",
+  "series": "BRAIN and MIND Sciences Seminar Series II",
+  "year": 2026,
+  "minutes": 46,
+  "topics": [
+   "Neural basis",
+   "Brain-computer interfaces"
+  ],
+  "intro": false,
+  "thumb": "https://i.ytimg.com/vi/NG2gNBI37vo/mqdefault.jpg",
+  "channel": "Postgraduate Program in Brain and Mind Sciences",
+  "added": "2026-12-20"
  },
  {
   "id": "gv-MshhCE6Q",
@@ -559,6 +649,24 @@
   "added": "2026-12-05"
  },
  {
+  "id": "Z9ztg1paOSM",
+  "url": "https://www.youtube.com/watch?v=Z9ztg1paOSM",
+  "speaker": "Traian Popa",
+  "affiliation": "",
+  "title": "Dystonia: When Motor Control and Movement Awareness Diverge",
+  "series": "OHBM 2026",
+  "year": 2026,
+  "minutes": 18,
+  "topics": [
+   "Motor control and computation",
+   "Neural basis"
+  ],
+  "intro": false,
+  "thumb": "https://i.ytimg.com/vi/Z9ztg1paOSM/mqdefault.jpg",
+  "channel": "Organization for Human Brain Mapping",
+  "added": "2026-12-20"
+ },
+ {
   "id": "rJRQYqeKEX8",
   "url": "https://www.youtube.com/watch?v=rJRQYqeKEX8",
   "speaker": "Julie Quinet",
@@ -627,6 +735,24 @@
   "intro": false,
   "thumb": "https://i.ytimg.com/vi/uFpHrM9YKW4/mqdefault.jpg",
   "channel": "IMSI - Integrative Movement Sciences Institute"
+ },
+ {
+  "id": "QbrxQ73wkLc",
+  "url": "https://www.youtube.com/watch?v=QbrxQ73wkLc",
+  "speaker": "A. Sburlea",
+  "affiliation": "",
+  "title": "Multimodal perception-action integration for reliable BCI control",
+  "series": "Essex BCI-NE webinar",
+  "year": 2026,
+  "minutes": 61,
+  "topics": [
+   "Brain-computer interfaces",
+   "Motor control and computation"
+  ],
+  "intro": false,
+  "thumb": "https://i.ytimg.com/vi/QbrxQ73wkLc/mqdefault.jpg",
+  "channel": "Essex BCI-NE Lab",
+  "added": "2026-12-20"
  },
  {
   "id": "CkUAa7A_IY4",
@@ -833,6 +959,42 @@
   "channel": "Shadmehr Lab"
  },
  {
+  "id": "ZrWsLKNtE50",
+  "url": "https://www.youtube.com/watch?v=ZrWsLKNtE50",
+  "speaker": "Luca Tóth",
+  "affiliation": "",
+  "title": "The effect of robotic gait training on neuroplasticity in post-stroke patients",
+  "series": "",
+  "year": 2026,
+  "minutes": 41,
+  "topics": [
+   "Clinical and rehabilitation",
+   "Walking and balance"
+  ],
+  "intro": false,
+  "thumb": "https://i.ytimg.com/vi/ZrWsLKNtE50/mqdefault.jpg",
+  "channel": "EFRR",
+  "added": "2026-12-20"
+ },
+ {
+  "id": "L4tUM3n1cVM",
+  "url": "https://www.youtube.com/watch?v=L4tUM3n1cVM",
+  "speaker": "Mark Wagner",
+  "affiliation": "National Institutes of Health (NINDS)",
+  "title": "Generalization and separation in cortico-cerebellar networks",
+  "series": "Shadmehr Lab seminar series",
+  "year": 2026,
+  "minutes": 50,
+  "topics": [
+   "Neural basis",
+   "Motor control and computation"
+  ],
+  "intro": false,
+  "thumb": "https://i.ytimg.com/vi/L4tUM3n1cVM/mqdefault.jpg",
+  "channel": "Shadmehr Lab",
+  "added": "2026-12-20"
+ },
+ {
   "id": "Y3iFZCmWx8Q",
   "url": "https://www.youtube.com/watch?v=Y3iFZCmWx8Q",
   "speaker": "Aaron Wong",
@@ -867,6 +1029,24 @@
   "intro": false,
   "thumb": "https://i.ytimg.com/vi/2jhl_hbRmoE/mqdefault.jpg",
   "channel": "David Zee Ocular Motor & Vestibular Lecture Series"
+ },
+ {
+  "id": "AXwpxy9DVpA",
+  "url": "https://www.youtube.com/watch?v=AXwpxy9DVpA",
+  "speaker": "Maarten Zwart",
+  "affiliation": "",
+  "title": "Error encoding in the inferior olive neurons",
+  "series": "Shadmehr Lab seminar series",
+  "year": 2026,
+  "minutes": 52,
+  "topics": [
+   "Motor learning and adaptation",
+   "Neural basis"
+  ],
+  "intro": false,
+  "thumb": "https://i.ytimg.com/vi/AXwpxy9DVpA/mqdefault.jpg",
+  "channel": "Shadmehr Lab",
+  "added": "2026-12-20"
  },
  {
   "id": "qbNGd7Y1LZQ",
