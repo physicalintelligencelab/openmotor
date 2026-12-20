@@ -246,15 +246,8 @@ ol.refs .held-tag { color: var(--muted); font-size: 14px; }
 .btn-light:hover { background: #fff5f6; color: var(--accent-dark); }
 
 /* footer */
-.site-footer { margin-top: 0; background: #ffffff; color: var(--ink-2); border-top: 1px solid var(--border); }
-.site-footer .wrap { padding-block: 36px 42px; display: grid; grid-template-columns: minmax(0, 0.9fr) 1px minmax(0, 1.4fr); gap: 10px 44px; align-items: start; font-size: 15px; }
 .foot-sep { align-self: stretch; background: var(--border); }
-.site-footer p { margin: 0 0 6px; max-width: none; }
 .foot-links { display: flex; flex-wrap: wrap; gap: 4px 20px; margin-top: 10px !important; }
-.site-footer a { color: var(--ink); }
-.site-footer .foot-brand { margin-bottom: 12px; }
-.site-footer .foot-brand img { display: block; height: 30px; width: auto; }
-.site-footer .foot-orgs { display: flex; align-items: center; gap: 24px; margin: 0 0 16px; }
 .foot-orgs a { display: block; line-height: 0; }
 .foot-orgs img { display: block; height: 56px; width: auto; }
 .foot-orgs-sep { width: 1px; align-self: stretch; background: var(--border-2); }
@@ -402,7 +395,6 @@ button.ct-btn-primary { border: 0; cursor: pointer; }
   .hero2 { padding-top: 44px; }
 }
 @media (max-width: 900px) {
-  .site-footer .wrap { grid-template-columns: minmax(0, 1fr); }
   .foot-sep { display: none; }
 }
 /* five numbers between phone and wide screens: three on the first row, two centred under them */
@@ -548,8 +540,7 @@ button.ct-btn-primary { border: 0; cursor: pointer; }
       </div>
       <div class="map-box" id="map-box"></div>
       <p class="map-note" id="map-note" aria-live="polite"></p>
-      <p class="map-credit">Map after <a href="https://github.com/xuyiqing/research-map" target="_blank" rel="noopener">research-map</a> by Yiqing Xu.</p>
-    </div>
+          </div>
   </div>
 </section>
 
@@ -675,8 +666,8 @@ button.ct-btn-primary { border: 0; cursor: pointer; }
       <li>the data are publicly available.</li>
     </ol>
     <h2>People</h2>
-    <p>OpenMotor is curated by the <a href="https://www.tsaylab.com/" target="_blank" rel="noopener">Physical Intelligence Lab</a> at Carnegie Mellon University: Jonathan Tsay (principal investigator), Sritej Padmanabhan, and Indranil Nyamsuren.</p>
-    <p>To add a dataset, use <a href="#contribute">Add your data</a>. For questions or issues, email <a href="mailto:physical.intelligence.lab@gmail.com">physical.intelligence.lab@gmail.com</a>.</p>
+    <p>OpenMotor is curated by Jonathan Tsay (Principal Investigator) and Sritej Padmanabhan of the <a href="https://www.tsaylab.com/" target="_blank" rel="noopener">Physical Intelligence Lab</a> at Carnegie Mellon University. If you have any questions or encounter any issues, please contact us at <a href="mailto:physical.intelligence.lab@gmail.com">physical.intelligence.lab@gmail.com</a>.</p>
+    <p>We thank our co-authors on the OpenMotor manuscript for their contributions, with special thanks to Yiqing Xu for creating the <a href="https://github.com/xuyiqing/research-map" target="_blank" rel="noopener">research map</a> featured on the home page.</p>
   </div>
 </section>
 
@@ -761,25 +752,6 @@ button.ct-btn-primary { border: 0; cursor: pointer; }
 <!--PARTS-HTML-->
 </main>
 
-<footer class="site-footer">
-  <div class="wrap">
-    <div>
-      <p class="foot-brand"><img src="img/openmotor-logo.png" width="155" height="30" alt="OpenMotor"></p>
-      <p>Open data for motor control and motor learning.</p>
-      <p class="foot-links"><a href="#studies">Studies</a><a href="#contribute">Add your data</a></p>
-    </div>
-    <span class="foot-sep" aria-hidden="true"></span>
-    <div>
-      <p class="foot-orgs">
-        <a href="https://www.tsaylab.com/" target="_blank" rel="noopener"><img src="img/pil-logo.png" width="111" height="56" alt="Physical Intelligence Lab"></a>
-        <span class="foot-orgs-sep" aria-hidden="true"></span>
-        <a href="https://www.cmu.edu/" target="_blank" rel="noopener"><img src="img/cmu-wordmark.png" width="88" height="56" alt="Carnegie Mellon University"></a>
-      </p>
-      <p>OpenMotor is curated by the <b><a href="https://www.tsaylab.com/" target="_blank" rel="noopener">Physical Intelligence Lab</a></b> at Carnegie Mellon University. Email <a href="mailto:physical.intelligence.lab@gmail.com">physical.intelligence.lab@gmail.com</a> if you have any questions or issues.</p>
-      <!-- Icons: Lucide (https://lucide.dev, ISC license). -->
-    </div>
-  </div>
-</footer>
 
 <div class="toast" id="toast" role="status" hidden></div>
 
