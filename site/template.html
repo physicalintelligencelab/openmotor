@@ -547,6 +547,18 @@ button.ct-btn-primary { border: 0; cursor: pointer; }
       <div class="stats2" id="stats"></div>
       <nav class="chips" id="chips" aria-label="Browse by topic"></nav>
     </div>
+    <div class="wrap map-sec" id="map-sec" hidden>
+      <div class="map-head">
+        <h2>Map of the studies</h2>
+        <div class="map-tools">
+          <input id="map-q" type="search" placeholder="Find an author or a topic" aria-label="Find studies on the map" autocomplete="off">
+          <div class="map-views" role="group" aria-label="View"><button type="button" data-v="map" aria-pressed="true">Map</button><span aria-hidden="true">|</span><button type="button" data-v="time" aria-pressed="false">Timeline</button></div>
+        </div>
+      </div>
+      <div class="map-box" id="map-box"></div>
+      <p class="map-note" id="map-note" aria-live="polite"></p>
+      <p class="map-credit">Studies are linked by the words in their titles and abstracts. After <a href="https://github.com/xuyiqing/research-map" target="_blank" rel="noopener">research-map</a> by Yiqing Xu.</p>
+    </div>
   </div>
   <div class="wrap">
     <div class="feed-head"><h2>Recently published</h2><a href="#studies" id="feed-all"></a></div>

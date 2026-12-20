@@ -15,6 +15,7 @@ Outputs
 import csv
 import json
 import shutil
+import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent.parent
@@ -402,6 +403,18 @@ if "explore" in _order and (HERE / "source/explore/site").is_dir():
 _talks = HERE / "source/talks.json"
 if "talks" in _order and _talks.exists():
     payload["talks"] = json.load(open(_talks, encoding="utf-8"))
+# the map of studies on the home page (site/parts/map.*, tools/build_map.py); the page is built without it if that fails
+if "map" in _order:
+    try:
+        sys.path.insert(0, str(HERE / "tools"))
+        import build_map
+        _wide, _c = build_map.layout(payload["studies"], "wide")
+        _tall, _c = build_map.layout(payload["studies"], "tall", _c)
+        payload["map"] = {"wide": {q: _wide[q] for q in ("W", "H", "tasks", "xy")}, "tall": {q: _tall[q] for q in ("W", "H", "tasks", "xy")}, "task": _wide["task"],
+                          "links": _wide["links"], "bands": [b for b in _wide["bands"] if b[2] >= 20 and "other" not in (_wide["tasks"][b[0]]["v"], _wide["tasks"][b[1]]["v"])]}
+        print("map:", len(_wide["xy"]), "studies,", len(_wide["tasks"]), "tasks,", len(_wide["links"]), "links")
+    except Exception as e:
+        print("::warning::map of studies not built:", repr(e))
 # public settings for the parts (the API base for counts and uploads, data files for Explore)
 payload["meta"]["api"] = cfg.get("api_base") or None
 payload["meta"]["counterStart"] = cfg.get("counter_start") or None  # home page: visitors and downloads (JT, 2026-11-11)

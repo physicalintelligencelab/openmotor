@@ -1,0 +1,150 @@
+{
+ "wide": {
+  "speech": [
+   0.09,
+   0.24
+  ],
+  "handwriting and drawing": [
+   0.05,
+   0.55
+  ],
+  "eye movements": [
+   0.1,
+   0.8
+  ],
+  "reaching": [
+   0.31,
+   0.34
+  ],
+  "tracking": [
+   0.24,
+   0.8
+  ],
+  "sequence learning": [
+   0.365,
+   0.83
+  ],
+  "typing": [
+   0.45,
+   0.95
+  ],
+  "finger tapping and timing": [
+   0.48,
+   0.75
+  ],
+  "robot-assisted training": [
+   0.455,
+   0.5
+  ],
+  "grasping and lifting": [
+   0.485,
+   0.22
+  ],
+  "finger movements": [
+   0.58,
+   0.1
+  ],
+  "hand gestures and grasps": [
+   0.4,
+   0.07
+  ],
+  "other": [
+   0.625,
+   0.62
+  ],
+  "sports and games": [
+   0.67,
+   0.2
+  ],
+  "walking": [
+   0.84,
+   0.36
+  ],
+  "running": [
+   0.96,
+   0.75
+  ],
+  "balance and posture": [
+   0.8,
+   0.82
+  ],
+  "infant movements": [
+   0.9,
+   0.88
+  ]
+ },
+ "tall": {
+  "speech": [
+   0.18,
+   0.1
+  ],
+  "handwriting and drawing": [
+   0.45,
+   0.06
+  ],
+  "hand gestures and grasps": [
+   0.62,
+   0.05
+  ],
+  "eye movements": [
+   0.17,
+   0.28
+  ],
+  "reaching": [
+   0.62,
+   0.24
+  ],
+  "tracking": [
+   0.14,
+   0.42
+  ],
+  "grasping and lifting": [
+   0.35,
+   0.43
+  ],
+  "finger movements": [
+   0.9,
+   0.4
+  ],
+  "robot-assisted training": [
+   0.6,
+   0.42
+  ],
+  "sequence learning": [
+   0.14,
+   0.58
+  ],
+  "typing": [
+   0.1,
+   0.7
+  ],
+  "finger tapping and timing": [
+   0.2,
+   0.78
+  ],
+  "other": [
+   0.5,
+   0.6
+  ],
+  "walking": [
+   0.74,
+   0.82
+  ],
+  "balance and posture": [
+   0.87,
+   0.6
+  ],
+  "sports and games": [
+   0.36,
+   0.8
+  ],
+  "running": [
+   0.4,
+   0.95
+  ],
+  "infant movements": [
+   0.15,
+   0.95
+  ]
+ }
+}

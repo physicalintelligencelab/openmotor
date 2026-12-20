@@ -1,0 +1,50 @@
+/* ---------- home: map of the studies (site/parts/map.js, tools/build_map.py) ---------- */
+.map-sec { padding-bottom: 44px; }
+.map-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 24px; margin-bottom: 8px; }
+.map-head h2 { font-size: 25px; font-weight: 700; }
+.map-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 22px; }
+.map-tools input { width: 250px; height: 40px; padding: 0 12px; border: 1px solid var(--border-2); border-radius: 6px; background: #fff; color: var(--ink); font: inherit; font-size: 16px; }
+.map-tools input:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.map-views button { padding: 6px 2px; border: 0; background: none; color: var(--link); font: inherit; font-size: 16px; cursor: pointer; }
+.map-views button[aria-pressed=true] { color: var(--ink); font-weight: 700; cursor: default; }
+.map-views span { color: var(--muted); padding: 0 3px; }
+.map-box { position: relative; }
+.map-box svg { display: block; width: 100%; height: auto; overflow: visible; font-family: var(--font); touch-action: pan-y; }
+.map-box .md { cursor: pointer; transition: opacity .18s; }
+.map-box .mh { cursor: pointer; opacity: .12; transition: opacity .18s; }
+.map-box .mb { fill: none; stroke: #ccd2d6; stroke-linecap: round; transition: opacity .18s; }
+.map-box .mn { font-weight: 700; cursor: pointer; transition: opacity .18s; text-anchor: middle; }
+.map-box .my { fill: var(--muted); font-size: 15px; text-anchor: middle; }
+.map-box.dim .md { opacity: .16; }
+.map-box.dim .md.on { opacity: 1; }
+.map-box.dim .mb { opacity: .25; }
+.map-box.dim .mn:not(.on) { opacity: .35; }
+.map-box.dim .mh:not(.on) { opacity: .06; }
+.map-box.time .mb, .map-box.time .mh, .map-box.time .mn { opacity: 0; pointer-events: none; }
+.map-box:not(.time) .my { opacity: 0; }
+.map-box.time .mw, .map-box:not(.time) .mk, .map-box.time .mn { display: none; }
+.map-box .mg { cursor: pointer; transition: opacity .18s; }
+.map-box.dim .mg:not(.on) { opacity: .4; }
+.map-box .ml { stroke: #4a4b4f; stroke-width: 1.4; pointer-events: none; }
+.map-box .mt { pointer-events: none; }
+.map-tip { position: absolute; z-index: 3; max-width: 330px; padding: 7px 11px; border: 1px solid var(--border-2); border-radius: 5px; background: #fff; color: var(--ink-2); font-size: 15px; line-height: 1.35; pointer-events: none; }
+.map-tip b { display: block; color: var(--ink); }
+.map-card { position: absolute; z-index: 4; width: 380px; max-width: 100%; padding: 16px 18px 14px; border: 1px solid var(--border-2); border-radius: 6px; background: #fff; box-shadow: 0 6px 22px rgba(0, 0, 0, .13); font-size: 15.5px; line-height: 1.42; color: var(--ink-2); }
+.map-card h3 { margin: 0 26px 4px 0; font-size: 18px; line-height: 1.28; }
+.map-card h3 a { color: var(--ink); text-decoration: none; }
+.map-card h3 a:hover { color: var(--link); text-decoration: underline; }
+.map-card p { margin: 0 0 7px; max-width: none; }
+.map-card .mc-links a { margin-right: 12px; text-decoration: none; }
+.map-card .mc-links a:hover { text-decoration: underline; }
+.map-card .mc-near { margin: 9px 0 0; padding: 9px 0 0; border-top: 1px solid var(--border); list-style: none; }
+.map-card .mc-near li { margin: 0 0 4px; }
+.map-card .mc-near button { padding: 0; border: 0; background: none; color: var(--link); font: inherit; text-align: left; cursor: pointer; }
+.map-card .mc-near button:hover { text-decoration: underline; }
+.map-card .mc-x { position: absolute; top: 8px; right: 8px; width: 32px; height: 32px; border: 0; background: none; color: var(--muted); font-size: 22px; line-height: 1; cursor: pointer; }
+.map-note { margin: 12px 0 0; font-size: 15.5px; color: var(--ink-2); max-width: none; min-height: 1.5em; }
+.map-credit { margin: 2px 0 0; font-size: 14.5px; color: var(--muted); max-width: none; }
+@media (max-width: 760px) {
+  .map-tools, .map-tools input { width: 100%; }
+  .map-card { position: fixed; left: 12px; right: 12px; bottom: 12px; width: auto; z-index: 40; max-height: 60vh; overflow: auto; }
+}
+@media (prefers-reduced-motion: reduce) { .map-box * { transition: none !important; } }
