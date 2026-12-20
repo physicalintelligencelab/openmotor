@@ -54,6 +54,8 @@ for t in T:
         o.append(f'<text x="{t["x"]}" y="{t["y"] - t["r"] - 16 - 49 * (len(ln) - 1 - q):.1f}" text-anchor="middle" font-size="43" font-weight="700" fill="{dark(t["color"], 1)}">{esc(s)}</text>')
 for s, (x, y), k in zip(ST, m["xy"], m["task"]):
     who = re.split(r" et al\.| & | \d{4}", s["label"])[0]
+    if re.search(r"[(\uff08]", s["label"]):                               # a dataset name or a note in the label: take the first author's surname
+        who = re.sub(r"\s*\uff08.*?\uff09|\s+[A-Z]{1,3}$", "", re.sub(r"\s+[A-Z]{1,3}$", "", s["papers"][0]["authors"].split(",")[0]))
     fs = min(9.4, 35 / sum(.29 if q in "ijltfrI-' " else .8 if q in "mwMW" else .6 if q.isupper() else .5 for q in who))
     o.append(f'<circle cx="{x}" cy="{y}" r="19.4" fill="{dark(T[k]["color"])}"/><text x="{x}" y="{y + .5:.1f}" text-anchor="middle" font-size="{fs:.2f}" font-weight="600" fill="#fff">{esc(who)}</text><text x="{x}" y="{y + 9:.1f}" text-anchor="middle" font-size="7.6" fill="#fff" fill-opacity=".86">{s["year"]}</text>')
 o.append("</g>")
