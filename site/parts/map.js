@@ -43,13 +43,27 @@
     if (svg) svg.remove();
     svg = el("svg", { viewBox: "0 0 " + L.W + " " + L.H, role: "group", "aria-label": "Map of " + ST.length + " studies in " + L.tasks.length + " tasks. The Studies page lists them all." });
     box.insertBefore(svg, box.firstChild);
-    var gb = el("g", {}, svg), gh = el("g", {}, svg), gd = el("g", {}, svg), gn = el("g", {}, svg), gy = el("g", {}, svg), fs = shape === "tall" ? 12.5 : 15;
+    var gb = el("g", {}, svg), gh = el("g", {}, svg), gd = el("g", {}, svg), gn = el("g", {}, svg), gy = el("g", {}, svg), fs = shape === "tall" ? 12.5 : 17;
     top = el("g", { "class": "mt" }, svg);
     R = shape === "tall" ? 3.6 : 5.4;
+    /* the smallest bend with which a line does not run behind a circle it has nothing to do with */
+    function bend(T, a, c, x1, y1, x2, y2, u, v, g) {
+      var best = 0, low = Infinity, h = Math.min(26, g * .1);
+      [h, -h, g * .22, -g * .22, g * .4, -g * .4, g * .6, -g * .6].forEach(function (k, q) {
+        var mx = (x1 + x2) / 2 - v * k, my = (y1 + y2) / 2 + u * k, bad = q * .5;
+        for (var i = 1; i < 24; i++) {
+          var t = i / 24, x = (1 - t) * (1 - t) * x1 + 2 * t * (1 - t) * mx + t * t * x2, y = (1 - t) * (1 - t) * y1 + 2 * t * (1 - t) * my + t * t * y2;
+          if (x < 4 || y < 4 || x > L.W - 4 || y > L.H - 4) bad += 50;
+          T.forEach(function (o) { if (o !== a && o !== c && Math.hypot(x - o.x, y - o.y) < o.r + 5) bad += 5; });
+        }
+        if (bad < low) { low = bad; best = k; }
+      });
+      return best;
+    }
     M.bands.forEach(function (b) {  /* one band between two tasks with many linked studies, from rim to rim */
       var a = L.tasks[b[0]], c = L.tasks[b[1]], dx = c.x - a.x, dy = c.y - a.y, d = Math.sqrt(dx * dx + dy * dy), u = dx / d, v = dy / d, g = d - a.r - c.r;
       if (g < 6) return;
-      var x1 = a.x + u * a.r, y1 = a.y + v * a.r, x2 = c.x - u * c.r, y2 = c.y - v * c.r, k = Math.min(26, g * .1);
+      var x1 = a.x + u * a.r, y1 = a.y + v * a.r, x2 = c.x - u * c.r, y2 = c.y - v * c.r, k = bend(L.tasks, a, c, x1, y1, x2, y2, u, v, g);
       el("path", { "class": "mb", d: "M" + x1 + " " + y1 + "Q" + ((x1 + x2) / 2 - v * k) + " " + ((y1 + y2) / 2 + u * k) + " " + x2 + " " + y2, "stroke-width": Math.max(1.2, b[2] * (shape === "tall" ? .06 : .11)) }, gb);
     });
     L.tasks.forEach(function (t, k) {

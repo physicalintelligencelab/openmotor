@@ -411,7 +411,7 @@ if "map" in _order:
         _wide, _c = build_map.layout(payload["studies"], "wide")
         _tall, _c = build_map.layout(payload["studies"], "tall", _c)
         payload["map"] = {"wide": {q: _wide[q] for q in ("W", "H", "tasks", "xy")}, "tall": {q: _tall[q] for q in ("W", "H", "tasks", "xy")}, "task": _wide["task"],
-                          "links": _wide["links"], "bands": [b for b in _wide["bands"] if b[2] >= 20 and "other" not in (_wide["tasks"][b[0]]["v"], _wide["tasks"][b[1]]["v"])]}
+                          "links": _wide["links"], "bands": build_map.shown(_wide["tasks"], _wide["bands"])}
         print("map:", len(_wide["xy"]), "studies,", len(_wide["tasks"]), "tasks,", len(_wide["links"]), "links")
     except Exception as e:
         print("::warning::map of studies not built:", repr(e))

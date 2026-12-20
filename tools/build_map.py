@@ -215,6 +215,19 @@ def arrange(idx, P, S, pulls, rng, sweeps=25):
     return at
 
 
+def shown(tasks, bands, least=20):
+    """The lines between circles: every pair of tasks with at least `least` linked pairs of studies, and for a task without one,
+    the task it shares the most links with, so that no circle stands alone. Never to "other", which is not one task."""
+    ok = [b for b in bands if "other" not in (tasks[b[0]]["v"], tasks[b[1]]["v"])]
+    out = [b for b in ok if b[2] >= least]
+    for i in range(len(tasks)):
+        if not any(i in b[:2] for b in out):
+            q = max((b for b in ok if i in b[:2]), key=lambda b: b[2], default=None)
+            if q is not None:
+                out.append(q)
+    return out
+
+
 def layout(studies, shape="wide", cache=None, size=None):
     """Positions for one size of map. Returns {tasks: [...], xy: [[x, y]...], links: [[i, j]...], bands: [[a, b, n]...]}."""
     W, H, g, pad, fs = size or SIZES[shape]

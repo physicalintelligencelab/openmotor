@@ -77,7 +77,7 @@ code { font-family: var(--mono); font-size: 0.85em; background: var(--icon-bg); 
 .btn-primary { background: var(--accent); color: #ffffff; }
 .btn-primary:hover { background: var(--accent-dark); color: #ffffff; }
 
-/* ---------- home: headline beside the reaching hand, three numbers, topic chips ---------- */
+/* ---------- home: headline beside the reaching hand, three numbers, map of the studies ---------- */
 .home { padding-bottom: 64px; }
 .hero-band { background: linear-gradient(180deg, #ffffff 0%, #ffffff 72%, var(--page) 100%); }
 .hero2 { padding-block: 64px 0; text-align: center; }
@@ -96,12 +96,6 @@ code { font-family: var(--mono); font-size: 0.85em; background: var(--icon-bg); 
 .stat2 .icon { width: 40px; height: 40px; color: var(--accent); stroke-width: 1.6; }
 .stat2 b { display: block; font-size: 36px; line-height: 1.08; font-weight: 800; color: var(--ink); font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
 .stat2 span { display: block; font-size: 18px; color: var(--ink-2); }
-.chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 14px; margin: 38px 0 0; padding-bottom: 46px; }
-.chip { display: inline-block; padding: 10px 22px; border-radius: 999px; background: #f0f0f2; color: var(--ink); font-size: 16.5px; text-decoration: none; }
-.chip:hover { background: #e4e4e7; color: var(--ink); }
-.feed-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 20px; margin-top: 40px; padding-bottom: 10px; border-bottom: 1px solid var(--border-2); max-width: 980px; margin-left: auto; margin-right: auto; }
-.feed-head h2 { font-size: 25px; font-weight: 700; }
-.feed-more { display: flex; flex-wrap: wrap; gap: 10px; max-width: 980px; margin: 26px auto 0; }
 
 /* one study, as listed on the home page */
 .entry { max-width: 920px; padding: 22px 0 20px; border-bottom: 1px solid var(--border); }
@@ -432,7 +426,6 @@ button.ct-btn-primary { border: 0; cursor: pointer; }
   .stats2:has(.stat2:nth-child(5)) { grid-template-columns: repeat(6, minmax(0, 1fr)); }
   .stats2:has(.stat2:nth-child(5)) .stat2 { grid-column: span 2; }
   .stats2:has(.stat2:nth-child(5)) .stat2:nth-child(4) { grid-column: 2 / span 2; border-left: 0; }
-  .chip { padding: 8px 16px; font-size: 15px; }
   .page h1.sp-title { font-size: 30px; }
   .page h2.sp-sub { font-size: 19px; }
   .entry h3 { font-size: 19px; }
@@ -545,7 +538,6 @@ button.ct-btn-primary { border: 0; cursor: pointer; }
     </div>
     <div class="wrap">
       <div class="stats2" id="stats"></div>
-      <nav class="chips" id="chips" aria-label="Browse by topic"></nav>
     </div>
     <div class="wrap map-sec" id="map-sec" hidden>
       <div class="map-head">
@@ -557,13 +549,8 @@ button.ct-btn-primary { border: 0; cursor: pointer; }
       </div>
       <div class="map-box" id="map-box"></div>
       <p class="map-note" id="map-note" aria-live="polite"></p>
-      <p class="map-credit">Studies are linked by the words in their titles and abstracts. After <a href="https://github.com/xuyiqing/research-map" target="_blank" rel="noopener">research-map</a> by Yiqing Xu.</p>
+      <p class="map-credit">A line joins two tasks when many of their studies use similar words in the title and abstract; the thicker the line, the more studies. After <a href="https://github.com/xuyiqing/research-map" target="_blank" rel="noopener">research-map</a> by Yiqing Xu.</p>
     </div>
-  </div>
-  <div class="wrap">
-    <div class="feed-head"><h2>Recently published</h2><a href="#studies" id="feed-all"></a></div>
-    <div id="feed"></div>
-    <p class="feed-more"><a class="btn btn-outline" href="#studies" id="feed-more"></a></p>
   </div>
 </section>
 
@@ -946,24 +933,7 @@ button.ct-btn-primary { border: 0; cursor: pointer; }
     og.forEach(function (o, i) { links.push("<a href=\"" + esc(o[1]) + "\" target=\"_blank\" rel=\"noopener\"" + (o[2] ? " title=\"" + esc(o[2]) + "\"" : "") + ">[Data" + (og.length > 1 ? " " + (i + 1) : "") + "]</a>"); });
     return links.join("");
   }
-  function entryHtml(s) {
-    return "<article class=\"entry\"><h3><a href=\"" + studyLink(s) + "\">" + esc(s._name) + "</a></h3>" +
-      s.papers.map(function (p) { return "<p class=\"entry-sub\">" + esc(p.title) + "</p>"; }).join("") +
-      "<p class=\"entry-links\">" + linkList(s) + "<span class=\"entry-fmt\">Format: " + esc(formatText(s)) + "</span></p>" +
-      tagsHtml(s) + "</article>";
-  }
 
-  /* home: topic chips and the most recent studies */
-  /* the five methods used by the most studies, then everything else */
-  var CHIPS = Object.keys(TAGS).map(function (k) { return TAGS[k]; })
-    .filter(function (t) { return t.f === "manipulation" && t.v !== "no perturbation" && t.v !== "other mapping"; })
-    .sort(function (a, b) { return b.studies.length - a.studies.length || a.v.localeCompare(b.v); }).slice(0, 5)
-    .map(function (t) { return [t.v.charAt(0).toUpperCase() + t.v.slice(1), t.slug]; }).concat([["Others", ""]]);
-  $("#chips").innerHTML = CHIPS.filter(function (c) { return !c[1] || TAGS[c[1]]; }).map(function (c) { return "<a class=\"chip\" href=\"" + (c[1] ? "#tag/" + c[1] : "#studies") + "\">" + esc(c[0]) + "</a>"; }).join("");
-  var FEED_N = 5;
-  $("#feed").innerHTML = NEWEST.slice(0, FEED_N).map(entryHtml).join("");
-  $("#feed-all").textContent = "All " + STUDIES.length + " studies";
-  $("#feed-more").textContent = "See all " + STUDIES.length + " studies";
 
   /* the Studies table */
   $("#st-lead").innerHTML = "All " + STUDIES.length + " studies in OpenMotor, newest first. <b>Data</b> links to the files the authors shared, and <b>Format</b> says what kind of files they are.";
