@@ -1,7 +1,6 @@
 /* ---------- home: map of the studies (site/parts/map.js, tools/build_map.py) ---------- */
-.map-sec { padding-bottom: 44px; }
-.map-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 24px; margin-bottom: 8px; }
-.map-head h2 { font-size: 25px; font-weight: 700; }
+.map-sec { padding-top: 34px; padding-bottom: 44px; }
+.map-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 10px 24px; margin-bottom: 8px; }
 .map-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 22px; }
 .map-tools input { width: 250px; height: 40px; padding: 0 12px; border: 1px solid var(--border-2); border-radius: 6px; background: #fff; color: var(--ink); font: inherit; font-size: 16px; }
 .map-tools input:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
@@ -41,8 +40,10 @@
 .map-card .mc-near button { padding: 0; border: 0; background: none; color: var(--link); font: inherit; text-align: left; cursor: pointer; }
 .map-card .mc-near button:hover { text-decoration: underline; }
 .map-card .mc-x { position: absolute; top: 8px; right: 8px; width: 32px; height: 32px; border: 0; background: none; color: var(--muted); font-size: 22px; line-height: 1; cursor: pointer; }
-.map-note { margin: 12px 0 0; font-size: 15.5px; color: var(--ink-2); max-width: none; min-height: 1.5em; }
-.map-credit { margin: 2px 0 0; font-size: 14.5px; color: var(--muted); max-width: none; }
+.map-note { margin: 12px 0 0; font-size: 15.5px; color: var(--ink-2); max-width: none; }
+.map-note:empty { display: none; }
+.map-credit { margin: 8px 0 0; font-size: 11px; color: #a3a6ab; max-width: none; }
+.map-credit a { color: inherit; }
 @media (max-width: 760px) {
   .map-tools, .map-tools input { width: 100%; }
   .map-card { position: fixed; left: 12px; right: 12px; bottom: 12px; width: auto; z-index: 40; max-height: 60vh; overflow: auto; }
@@ -57,18 +58,17 @@
   .hero2 .lead { margin-top: 8px; max-width: none; font-size: 17.5px; }
   .hero2 .home-actions { margin-top: 16px; }
   .hero2 .btn-lg { padding: 9px 20px; font-size: 16px; }
-  .home .stats2 { margin-top: 16px; }
+  .home .stats2 { margin-top: 22px; }
   .home .stat2 { gap: 12px; padding-block: 0; }
   .home .stat2 .icon { width: 28px; height: 28px; }
   .home .stat2 b, .home .stat2 span { display: inline; }
   .home .stat2 b { font-size: 24px; margin-right: 7px; }
   .home .stat2 span { font-size: 16.5px; }
-  .map-sec { position: relative; padding-bottom: 14px; }
-  .map-head { position: absolute; z-index: 2; top: 6px; left: 0; right: 0; margin: 0; padding: inherit; padding-block: 0; pointer-events: none; align-items: flex-start; }
+  .map-sec { position: relative; padding-top: 0; padding-bottom: 14px; }
+  .map-head { position: absolute; z-index: 2; top: 30px; left: 0; right: 0; margin: 0; padding: inherit; padding-block: 0; pointer-events: none; align-items: flex-start; }
   .map-head > * { pointer-events: auto; }
-  .map-head h2 { font-size: 20px; }
   .map-tools { flex-direction: column; align-items: flex-end; gap: 4px; }
   .map-tools input { width: 210px; height: 36px; }
-  .map-box { width: clamp(700px, calc((100svh - 370px) * 1.7), 940px); margin: 10px auto 0; }
+  .map-box { width: clamp(700px, calc((100svh - 366px) * 1.7), 940px); margin: 34px auto 0; }
   .map-note, .map-credit { text-align: center; }
 }

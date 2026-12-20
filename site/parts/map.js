@@ -17,7 +17,6 @@
   var near = ST.map(function () { return []; });
   M.links.forEach(function (l) { near[l[0]].push(l[1]); near[l[1]].push(l[0]); });
   var words = ST.map(function (s) { return fold([s.label, s.lab].concat(s.papers.map(function (p) { return p.authors + " " + p.title; })).join(" ")); });
-  var INTRO = "Each dot is a study and each circle a task. " + (window.matchMedia && matchMedia("(hover: none)").matches ? "Tap a dot, or the name of a task." : "Point at a dot to see the studies closest to it, or click a dot or the name of a task.");
 
   var view = "map", shape = "", L, svg, dots = [], at = [], top, tip, card, focus = -1, pinned = -1, hits = null, raf = 0, R = 5;
 
@@ -113,7 +112,7 @@
     } else if (hits) {
       var n = hits.filter(Boolean).length;
       note.textContent = n ? count(n) + (n === 1 ? " matches" : " match") + " \"" + find.value.trim() + "\"." : "No study matches \"" + find.value.trim() + "\".";
-    } else note.textContent = INTRO;
+    } else note.textContent = "";
   }
   function setFocus(k) { if (k === focus) return; focus = k; close(); paint(); }
   var shown = -1;

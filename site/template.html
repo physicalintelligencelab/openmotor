@@ -539,9 +539,8 @@ button.ct-btn-primary { border: 0; cursor: pointer; }
     <div class="wrap">
       <div class="stats2" id="stats"></div>
     </div>
-    <div class="wrap map-sec" id="map-sec" hidden>
+    <div class="wrap map-sec" id="map-sec" role="region" aria-label="Map of the studies" hidden>
       <div class="map-head">
-        <h2>Map of the studies</h2>
         <div class="map-tools">
           <input id="map-q" type="search" placeholder="Find an author or a topic" aria-label="Find studies on the map" autocomplete="off">
           <div class="map-views" role="group" aria-label="View"><button type="button" data-v="map" aria-pressed="true">Map</button><span aria-hidden="true">|</span><button type="button" data-v="time" aria-pressed="false">Timeline</button></div>
@@ -549,7 +548,7 @@ button.ct-btn-primary { border: 0; cursor: pointer; }
       </div>
       <div class="map-box" id="map-box"></div>
       <p class="map-note" id="map-note" aria-live="polite"></p>
-      <p class="map-credit">A line joins two tasks when many of their studies use similar words in the title and abstract; the thicker the line, the more studies. After <a href="https://github.com/xuyiqing/research-map" target="_blank" rel="noopener">research-map</a> by Yiqing Xu.</p>
+      <p class="map-credit">Map after <a href="https://github.com/xuyiqing/research-map" target="_blank" rel="noopener">research-map</a> by Yiqing Xu.</p>
     </div>
   </div>
 </section>
