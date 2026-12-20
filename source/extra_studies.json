@@ -46423,5 +46423,366 @@
    "finder": "2026-12-06",
    "how": "a deposit is titled like the paper (Zenodo)"
   }
+ },
+ {
+  "id": "Lewartowski2026_PsyArXiv",
+  "label": "Lewartowski et al. 2026",
+  "year": 2026,
+  "lab": "Finc (Nicolaus Copernicus University)",
+  "papers": [
+   {
+    "authors": "Lewartowski A, Żelazna M, Łukasik A, Petiurenko A, Finc K",
+    "year": 2026,
+    "title": "How tempo and movement size enter path error: a short report on a preregistered bimanual polyrhythm study in virtual reality",
+    "venue": "",
+    "doi": "10.31234/wcfmf"
+   }
+  ],
+  "data_url": "https://zenodo.org/records/25022958",
+  "host": "Zenodo",
+  "formats": [
+   "CSV"
+  ],
+  "n_participants": 26,
+  "task": "tracking",
+  "methods": [
+   "virtual reality",
+   "bimanual coordination"
+  ],
+  "populations": [],
+  "license": "CC0",
+  "license_note": null,
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-12-20",
+   "how": "Zenodo dataset matching 'bimanual coordination'; DataCite dataset (Zenodo) matching 'bimanual coordination'"
+  }
+ },
+ {
+  "id": "Lewartowski2026_PsyArXivb",
+  "label": "Lewartowski et al. 2026",
+  "year": 2026,
+  "lab": "Finc (Nicolaus Copernicus University)",
+  "papers": [
+   {
+    "authors": "Lewartowski AB, Żelazna M, Petiurenko A, Łukasik A, Olczak N, Finc K",
+    "year": 2026,
+    "title": "A flat flow score hides diverging absorption and fluency: a preregistered study in virtual reality",
+    "venue": "",
+    "doi": "10.31234/tszx3"
+   }
+  ],
+  "data_url": "https://zenodo.org/records/25022960",
+  "host": "Zenodo",
+  "formats": [
+   "CSV"
+  ],
+  "n_participants": 36,
+  "task": "tracking",
+  "methods": [
+   "virtual reality",
+   "bimanual coordination"
+  ],
+  "populations": [],
+  "license": "CC0",
+  "license_note": null,
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-12-20",
+   "how": "Zenodo dataset matching 'bimanual coordination'; DataCite dataset (Zenodo) matching 'bimanual coordination'"
+  }
+ },
+ {
+  "id": "Goar2026_bioRxiv",
+  "label": "Goar & Barnett-Cowan 2026",
+  "year": 2026,
+  "lab": "Barnett-Cowan (University of Waterloo)",
+  "papers": [
+   {
+    "authors": "Goar MH, Barnett-Cowan M",
+    "year": 2026,
+    "title": "Visuomotor Coupling Is Associated with Cybersickness During Active and Passive Navigation in Virtual Reality",
+    "venue": "",
+    "doi": "10.64898/2026.12.11.773360"
+   }
+  ],
+  "data_url": "https://zenodo.org/records/24957853",
+  "host": "Zenodo",
+  "formats": [
+   "MATLAB",
+   "Excel"
+  ],
+  "n_participants": 22,
+  "task": "balance and posture",
+  "methods": [
+   "virtual reality"
+  ],
+  "populations": [],
+  "license": "CC BY 4.0",
+  "license_note": null,
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-12-20",
+   "how": "Zenodo dataset matching 'visuomotor'; DataCite dataset (Zenodo) matching 'visuomotor'"
+  }
+ },
+ {
+  "id": "Herzog2022_FrontHumNeurosci",
+  "label": "Herzog et al. 2022",
+  "year": 2022,
+  "lab": "Stein (Karlsruhe Institute of Technology)",
+  "papers": [
+   {
+    "authors": "Herzog M, Focke A, Maurus P, Thürer B, Stein T",
+    "year": 2022,
+    "title": "Random Practice Enhances Retention and Spatial Transfer in Force Field Adaptation",
+    "venue": "Front Hum Neurosci 16:816197",
+    "doi": "10.3389/fnhum.2022.816197"
+   }
+  ],
+  "data_url": "https://doi.org/10.35097/9c1nbhfnd7d4pcn4",
+  "host": "other",
+  "formats": [],
+  "n_participants": 32,
+  "task": "reaching",
+  "methods": [
+   "force field"
+  ],
+  "populations": [],
+  "license": "CC BY-SA 4.0",
+  "license_note": null,
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-12-20",
+   "how": "DataCite dataset (Karlsruhe Institute of Technology) matching 'motor adaptation'"
+  }
+ },
+ {
+  "id": "Rubin2026_SciData",
+  "label": "Rubin et al. 2026",
+  "year": 2026,
+  "lab": "Bulea (National Institutes of Health)",
+  "papers": [
+   {
+    "authors": "Rubin N, Stanley CJ, Lerner ZF, Chen J, Molazadeh V, Dembsky J, Alter KE, Damiano DL, Bulea TC",
+    "year": 2026,
+    "title": "Multi-session dataset of gait biomechanics and neuromuscular activity in children and adolescents with cerebral palsy",
+    "venue": "Sci Data",
+    "doi": "10.1038/s41597-026-09080-4"
+   }
+  ],
+  "data_url": "https://doi.org/10.7910/dvn/wlmcx5",
+  "host": "Harvard Dataverse",
+  "formats": [
+   "MATLAB",
+   "text",
+   "ZIP"
+  ],
+  "n_participants": 23,
+  "task": "walking",
+  "methods": [],
+  "populations": [
+   "cerebral palsy",
+   "children"
+  ],
+  "license": "CC BY 4.0",
+  "license_note": null,
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-12-20",
+   "how": "DataCite dataset (Harvard Dataverse) matching 'treadmill walking'"
+  }
+ },
+ {
+  "id": "Reichert2022_Sensors",
+  "label": "Reichert et al. 2022",
+  "year": 2022,
+  "lab": "Azanon (Center for Behavioral Brain Sciences)",
+  "papers": [
+   {
+    "authors": "Reichert C, Klemm L, Mushunuri RV, Kalyani A, Schreiber S, Kuehn E, Azañón E",
+    "year": 2022,
+    "title": "Discriminating Free Hand Movements Using Support Vector Machine and Recurrent Neural Network Algorithms",
+    "venue": "Sensors 22(16):6101",
+    "doi": "10.3390/s22166101"
+   }
+  ],
+  "data_url": "https://doi.org/10.83077/8vxe7gfffe34jm9w",
+  "host": "other",
+  "formats": [],
+  "n_participants": 34,
+  "task": "finger movements",
+  "methods": [],
+  "populations": [
+   "older adults"
+  ],
+  "license": "CC BY 4.0",
+  "license_note": null,
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-12-20",
+   "how": "DataCite dataset (Otto-von-Guericke-Universität Magdeburg) matching 'finger movements'"
+  }
+ },
+ {
+  "id": "Kuechler2026_ResearchSquare",
+  "label": "Kuechler et al. 2026",
+  "year": 2026,
+  "lab": "Lubetzky (New York University)",
+  "papers": [
+   {
+    "authors": "Kuechler J, Mehta N, Coker E, Moffat M, Lubetzky AV",
+    "year": 2026,
+    "title": "White Noise and Postural Control in Healthy Adults: Differential Effects in Virtual and Non- Virtual Environments",
+    "venue": "",
+    "doi": "10.21203/rs.3.rs-10512562/v1"
+   }
+  ],
+  "data_url": "https://doi.org/10.17632/zncgsj9yk3.2",
+  "host": "Mendeley Data",
+  "formats": [],
+  "n_participants": 25,
+  "task": "balance and posture",
+  "methods": [],
+  "populations": [],
+  "license": "CC BY 4.0",
+  "license_note": null,
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-12-20",
+   "how": "DataCite dataset (Mendeley Data) matching 'postural control'"
+  }
+ },
+ {
+  "id": "Manderson2026_PsyArXiv",
+  "label": "Manderson et al. 2026",
+  "year": 2026,
+  "lab": "Nicholls",
+  "papers": [
+   {
+    "authors": "Manderson L, Kuschmann A, Lowit A, Nicholls LAB",
+    "year": 2026,
+    "title": "Relationships amongst cognition, speech execution and social participation in typical aging",
+    "venue": "",
+    "doi": "10.31234/osf.io/pex93_v1"
+   }
+  ],
+  "data_url": "https://osf.io/ktxg4/",
+  "host": "OSF",
+  "formats": [
+   "Excel",
+   "text",
+   "SPSS"
+  ],
+  "n_participants": 87,
+  "task": "speech",
+  "methods": [],
+  "populations": [
+   "older adults"
+  ],
+  "license": null,
+  "license_note": "No license is stated on the OSF project.",
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-12-20",
+   "how": "OSF project matching 'speech production'"
+  }
+ },
+ {
+  "id": "Luciano2026_JRSocInterface",
+  "label": "Luciano et al. 2026",
+  "year": 2026,
+  "lab": "Minetti (University of Milan)",
+  "papers": [
+   {
+    "authors": "Luciano F, Natalucci V, Mesquita RM, Willems PA, Catavitello G, Gibertini G, Dewolf AH, Pavei G, Minetti AE",
+    "year": 2026,
+    "title": "How air drag, gravity and traction forces shape the metabolic cost of human locomotion",
+    "venue": "Journal of the Royal Society Interface 23(245):20260154",
+    "doi": "10.1098/rsif.2026.0154"
+   }
+  ],
+  "data_url": "https://figshare.com/articles/dataset/Dataset_for_How_air_drag_gravity_and_traction_forces_shape_the_metabolic_cost_of_human_locomotion_/30627491/2",
+  "host": "Figshare",
+  "formats": [
+   "Excel",
+   "R"
+  ],
+  "n_participants": 8,
+  "task": "walking",
+  "methods": [],
+  "populations": [],
+  "license": null,
+  "license_note": "No license is stated on the deposit.",
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-12-20",
+   "how": "OpenAlex: new work by Raphael M. Mesquita, last author of a listed study"
+  }
+ },
+ {
+  "id": "Fan2026_Bioengineering",
+  "label": "Fan et al. 2026",
+  "year": 2026,
+  "lab": "Zhao (Jilin Sport University)",
+  "papers": [
+   {
+    "authors": "Fan X, Lv W, Chen J, Chen W, Zhao S",
+    "year": 2026,
+    "title": "Testing the Pendulum Model of Golf Putting: A Stroke by Stroke Kinematic Chain Analysis Using Wearable Inertial Sensors and a Launch Monitor",
+    "venue": "Bioengineering 13(12):1566",
+    "doi": "10.3390/bioengineering13121566"
+   }
+  ],
+  "data_url": "https://zenodo.org/records/24341413",
+  "host": "Zenodo",
+  "formats": [
+   "ZIP"
+  ],
+  "n_participants": 20,
+  "task": "sports and games",
+  "methods": [],
+  "populations": [],
+  "license": "CC BY 4.0",
+  "license_note": null,
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-12-20",
+   "how": "held deposit from 2026-11-25; its paper has appeared"
+  }
+ },
+ {
+  "id": "Abekawa2027_iScience",
+  "label": "Abekawa & Gomi 2027",
+  "year": 2027,
+  "lab": "Gomi (Waseda University)",
+  "papers": [
+   {
+    "authors": "Abekawa N, Gomi H",
+    "year": 2027,
+    "title": "Preceding gaze history shapes reaching memories beyond visual guidance",
+    "venue": "iScience 30(1):118467",
+    "doi": "10.1016/j.isci.2026.118467"
+   }
+  ],
+  "data_url": "https://figshare.com/articles/dataset/Data_and_analysis_code_for_Preceding_gaze_history_shapes_reaching_memories_beyond_visual_guidance_/34969099",
+  "host": "Figshare",
+  "formats": [
+   "MATLAB",
+   "text"
+  ],
+  "n_participants": null,
+  "task": "reaching",
+  "methods": [
+   "visuomotor rotation"
+  ],
+  "populations": [],
+  "license": null,
+  "license_note": "No license is stated on the deposit.",
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-12-20",
+   "how": "held deposit from 2026-11-25; its paper has appeared"
+  }
  }
 ]
