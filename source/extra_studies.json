@@ -46784,5 +46784,525 @@
    "finder": "2026-12-20",
    "how": "held deposit from 2026-11-25; its paper has appeared"
   }
+ },
+ {
+  "id": "Toth-Faber2026_bioRxiv",
+  "label": "Toth-Faber et al. 2026",
+  "year": 2026,
+  "lab": "Beste (University Hospital Carl Gustav Carus)",
+  "papers": [
+   {
+    "authors": "Toth-Faber E, Kobor A, Takacs A, Schubert L, Ghorbani F, Nemeth D, Muenchau A, Beste C",
+    "year": 2026,
+    "title": "Probabilistic sequence learning is expressed differently across neurocognitive processing stages in adolescents and adults",
+    "venue": "",
+    "doi": "10.64898/2026.12.16.774564"
+   }
+  ],
+  "data_url": "https://zenodo.org/records/25281863",
+  "host": "Zenodo",
+  "formats": [
+   "CSV",
+   "text"
+  ],
+  "n_participants": 52,
+  "task": "sequence learning",
+  "methods": [
+   "sequence learning"
+  ],
+  "populations": [],
+  "license": "CC BY 4.0",
+  "license_note": null,
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-12-27",
+   "how": "Zenodo dataset matching 'sequence learning'; DataCite dataset (Zenodo) matching 'sequence learning'; a deposit is titled like the paper (Zenodo)"
+  }
+ },
+ {
+  "id": "Kristiansen2026_BMCBiol",
+  "label": "Kristiansen et al. 2026",
+  "year": 2026,
+  "lab": "Nardini (Durham University)",
+  "papers": [
+   {
+    "authors": "Kristiansen O, Scheller M, Nardini M",
+    "year": 2026,
+    "title": "Learning a novel visual cue to update internal predictions of object weight",
+    "venue": "BMC Biol 24(1):274",
+    "doi": "10.1186/s12915-026-02741-1"
+   }
+  ],
+  "data_url": "https://springernature.figshare.com/articles/dataset/Additional_file_1_of_Learning_a_novel_visual_cue_to_update_internal_predictions_of_object_weight/35460415",
+  "host": "Figshare",
+  "formats": [
+   "Excel"
+  ],
+  "n_participants": null,
+  "task": "grasping and lifting",
+  "methods": [],
+  "populations": [],
+  "license": "CC BY 4.0",
+  "license_note": null,
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-12-27",
+   "how": "DataCite dataset (figshare) matching 'grip force'; Europe PMC paper on reaching ('motor skill learning' in title/abstract); data found through DataCite"
+  }
+ },
+ {
+  "id": "Fuentes-Aguilar2024_DataBrief",
+  "label": "Fuentes-Aguilar et al. 2024",
+  "year": 2024,
+  "lab": "Morales-Vargas (Tecnologico de Monterrey)",
+  "papers": [
+   {
+    "authors": "Fuentes-Aguilar RQ, Llorente-Vidrio D, Campos-Macias L, Morales-Vargas E",
+    "year": 2024,
+    "title": "Surface electromyography dataset from different movements of the hand using a portable and a non-portable device",
+    "venue": "Data in Brief 57:111079",
+    "doi": "10.1016/j.dib.2024.111079"
+   }
+  ],
+  "data_url": "https://doi.org/10.82901/nemar.nm001747",
+  "host": "other",
+  "formats": [],
+  "n_participants": 49,
+  "task": "hand gestures and grasps",
+  "methods": [],
+  "populations": [],
+  "license": "CC0",
+  "license_note": null,
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-12-27",
+   "how": "DataCite dataset (NEMAR (Neuroelectromagnetic Data Archive and Tools Resource)) matching 'hand movements'"
+  }
+ },
+ {
+  "id": "Kim2026_PLoSCompBiol",
+  "label": "Kim et al. 2026",
+  "year": 2026,
+  "lab": "Fox (University of British Columbia)",
+  "papers": [
+   {
+    "authors": "Kim HE, Darley JO, Landy MS, Chua R, Fox DJ",
+    "year": 2026,
+    "title": "Distinct computations underlie movement error parsing during implicit motor adaptation and perturbation detection",
+    "venue": "PLoS Comput Biol 22(12):e1015013",
+    "doi": "10.1371/journal.pcbi.1015013"
+   }
+  ],
+  "data_url": "https://github.com/ccmlab-ubc/pertdetect-adapt",
+  "host": "GitHub",
+  "formats": [
+   "CSV",
+   "Python"
+  ],
+  "n_participants": null,
+  "task": "reaching",
+  "methods": [
+   "visuomotor rotation"
+  ],
+  "populations": [],
+  "license": null,
+  "license_note": "No license is stated on the deposit.",
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-12-27",
+   "how": "Europe PMC paper on reaching ('motor adaptation' in title/abstract)"
+  }
+ },
+ {
+  "id": "Longaretti2026_PsyArXiv",
+  "label": "Longaretti et al. 2026",
+  "year": 2026,
+  "lab": "Zarka (Universite libre de Bruxelles)",
+  "papers": [
+   {
+    "authors": "Longaretti Y, Rassat A, Alvarez AMC, Zarka D",
+    "year": 2026,
+    "title": "Sensorimotor Learning and Error Correction in a Double-Step Mirror-Reversal Reaching Task (FlowTask): Proof of Concept in Young and Older Adults",
+    "venue": "",
+    "doi": "10.31234/osf.io/ag2kx_v3"
+   }
+  ],
+  "data_url": "https://osf.io/azsm7/",
+  "host": "OSF",
+  "formats": [],
+  "n_participants": 58,
+  "task": "reaching",
+  "methods": [
+   "de novo learning",
+   "cursor or target jumps",
+   "mirror reversal"
+  ],
+  "populations": [
+   "older adults"
+  ],
+  "license": null,
+  "license_note": "No license is stated on the OSF project.",
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-12-27",
+   "how": "Europe PMC preprint on reaching ('reaching task' in title/abstract)"
+  }
+ },
+ {
+  "id": "ErazoHidalgo2026_CommunBiol",
+  "label": "Erazo Hidalgo et al. 2026",
+  "year": 2026,
+  "lab": "Herrojo Ruiz (Goldsmiths University of London)",
+  "papers": [
+   {
+    "authors": "Erazo Hidalgo A, Pearson L, Oku T, Kimoto Y, Furuya S, Herrojo Ruiz M",
+    "year": 2026,
+    "title": "Performance anxiety is associated with uncertainty-dependent reward and punishment learning biases in skilled performers",
+    "venue": "Commun Biol 9(1):1747",
+    "doi": "10.1038/s42003-026-10904-7"
+   }
+  ],
+  "data_url": "https://osf.io/w7y5k/",
+  "host": "OSF",
+  "formats": [
+   "CSV",
+   "R",
+   "ZIP"
+  ],
+  "n_participants": 95,
+  "task": "other",
+  "methods": [
+   "reward-based learning"
+  ],
+  "populations": [],
+  "license": null,
+  "license_note": "No license is stated on the OSF project.",
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-12-27",
+   "how": "Europe PMC paper on reaching ('motor skill learning' in title/abstract)"
+  }
+ },
+ {
+  "id": "Zivli2026_PsyArXiv",
+  "label": "Zivli & Wolfe 2026",
+  "year": 2026,
+  "lab": "Wolfe (University of Toronto)",
+  "papers": [
+   {
+    "authors": "Zivli I, Wolfe B",
+    "year": 2026,
+    "title": "Presaccadic Attention in Dynamic Scenes: Evidence from Hazard Localization in Road Videos",
+    "venue": "",
+    "doi": "10.31234/osf.io/ykr8n_v2"
+   }
+  ],
+  "data_url": "https://osf.io/8a6bk/",
+  "host": "OSF",
+  "formats": [
+   "MATLAB",
+   "EDF",
+   "CSV"
+  ],
+  "n_participants": null,
+  "task": "eye movements",
+  "methods": [],
+  "populations": [],
+  "license": "CC BY 4.0",
+  "license_note": null,
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-12-27",
+   "how": "Europe PMC preprint with a broad motor term in title/abstract"
+  }
+ },
+ {
+  "id": "Bara2026_PsychologyAestheticsCreativi",
+  "label": "Bara & Cross 2026",
+  "year": 2026,
+  "lab": "Cross (ETH Zurich)",
+  "papers": [
+   {
+    "authors": "Bara I, Cross ES",
+    "year": 2026,
+    "title": "When the gaze turns away: How body orientation impacts aesthetic judgments and gaze behavior.",
+    "venue": "Psychology of Aesthetics, Creativity, and the Arts",
+    "doi": "10.1037/aca0000912"
+   }
+  ],
+  "data_url": "https://osf.io/tbmyw/",
+  "host": "OSF",
+  "formats": [],
+  "n_participants": 53,
+  "task": "eye movements",
+  "methods": [],
+  "populations": [],
+  "license": null,
+  "license_note": "No license is stated on the OSF project.",
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-12-27",
+   "how": "Europe PMC preprint with a broad motor term in title/abstract"
+  }
+ },
+ {
+  "id": "He2026_Sensors",
+  "label": "He et al. 2026",
+  "year": 2026,
+  "lab": "Lin (National Taiwan University of Science and Technology)",
+  "papers": [
+   {
+    "authors": "He MY, Lee PH, Shiang TY, Lin YJ",
+    "year": 2026,
+    "title": "Agreement of 11-Sensor Plantar-Pressure Configurations with a Full Pedar-X Array for Estimating Center of Pressure and Pressure-Derived Vertical Force in Individuals with Flatfoot During Walking and Running",
+    "venue": "Sensors 26(22):7318",
+    "doi": "10.3390/s26227318"
+   }
+  ],
+  "data_url": "https://doi.org/10.5281/zenodo.23205453",
+  "host": "Zenodo",
+  "formats": [
+   "ZIP"
+  ],
+  "n_participants": 12,
+  "task": "walking",
+  "methods": [],
+  "populations": [],
+  "license": "CC BY 4.0",
+  "license_note": null,
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-12-27",
+   "how": "paper first seen 2026-11-29 without a data link; link found on a later run"
+  }
+ },
+ {
+  "id": "Zhang2026_BMCSportsSciMedRehabil",
+  "label": "Zhang et al. 2026",
+  "year": 2026,
+  "lab": "Yu (Mudanjiang Normal University)",
+  "papers": [
+   {
+    "authors": "Zhang Y, Chen T, Zhu Y, Yin Y, Chen S, Bi G, Yu J",
+    "year": 2026,
+    "title": "Identification and validation of an interpretable machine learning model for predicting peak ACL force during side-cutting maneuvers",
+    "venue": "BMC Sports Sci Med Rehabil 18(1):632",
+    "doi": "10.1186/s13102-026-02140-7"
+   }
+  ],
+  "data_url": "https://github.com/whageiwo/zhang-et-al-2025",
+  "host": "GitHub",
+  "formats": [
+   "CSV",
+   "Python"
+  ],
+  "n_participants": 204,
+  "task": "sports and games",
+  "methods": [],
+  "populations": [],
+  "license": null,
+  "license_note": "No license is stated on the deposit.",
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-12-27",
+   "how": "paper first seen 2026-12-06 without a data link; link found on a later run"
+  }
+ },
+ {
+  "id": "Jiao2026_iScience",
+  "label": "Jiao et al. 2026",
+  "year": 2026,
+  "lab": "Zhu (First Affiliated Hospital of Soochow University)",
+  "papers": [
+   {
+    "authors": "Jiao L, Zhou Q, Zhang J, Zeng M, Tao Y, Wu X, Shan C, Zhu H",
+    "year": 2026,
+    "title": "Synchronizing action observation with high-frequency rTMS enhances state-dependent motor cortical plasticity",
+    "venue": "iScience 29(12):118430",
+    "doi": "10.1016/j.isci.2026.118430"
+   }
+  ],
+  "data_url": "https://doi.org/10.17632/xzwjp3j7pb.1",
+  "host": "Mendeley Data",
+  "formats": [],
+  "n_participants": 24,
+  "task": "other",
+  "methods": [
+   "brain stimulation",
+   "sequence learning"
+  ],
+  "populations": [],
+  "license": null,
+  "license_note": "No license is stated on the deposit.",
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-12-27",
+   "how": "a deposit is titled like the paper (Mendeley Data)"
+  }
+ },
+ {
+  "id": "Wang2026_ResearchSquare",
+  "label": "Wang1 & Luo 2026",
+  "year": 2026,
+  "lab": "Luo (Capital Normal University)",
+  "papers": [
+   {
+    "authors": "Wang¹ Y, Luo J",
+    "year": 2026,
+    "title": "Targeted Memory Reactivation During a Nap Improves Response Speed in a Motor Sequence Task",
+    "venue": "",
+    "doi": "10.21203/rs.3.rs-12069492/v1"
+   }
+  ],
+  "data_url": "https://zenodo.org/records/24887363",
+  "host": "Zenodo",
+  "formats": [
+   "CSV",
+   "Excel"
+  ],
+  "n_participants": 34,
+  "task": "sequence learning",
+  "methods": [
+   "sequence learning"
+  ],
+  "populations": [],
+  "license": "CC BY 4.0",
+  "license_note": null,
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-12-27",
+   "how": "a deposit is titled like the paper (Zenodo)"
+  }
+ },
+ {
+  "id": "Loser2026_bioRxiv",
+  "label": "Loser et al. 2026",
+  "year": 2026,
+  "lab": "Engel (University Hospital Leipzig)",
+  "papers": [
+   {
+    "authors": "Löser AS, Zielke HE, Rahlf MJ, Dalla Bella S, Keller PE, Villringer A, Obrig H, Engel A",
+    "year": 2026,
+    "title": "Digital rhythm-based home intervention after acquired brain injury: A randomized controlled trial",
+    "venue": "",
+    "doi": "10.64898/2026.12.11.26370232"
+   }
+  ],
+  "data_url": "https://doi.org/10.17617/3.ossdmn",
+  "host": "other",
+  "formats": [],
+  "n_participants": 66,
+  "task": "finger tapping and timing",
+  "methods": [
+   "sensorimotor synchronization"
+  ],
+  "populations": [
+   "brain injury"
+  ],
+  "license": null,
+  "license_note": "No license is stated on the deposit.",
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-12-27",
+   "how": "a deposit is titled like the paper (other)"
+  }
+ },
+ {
+  "id": "dosSantosdeSouza2026_JournalBodyworkMovementThera",
+  "label": "dos Santos de Souza et al. 2026",
+  "year": 2026,
+  "lab": "Ferreira da Silveira (Universidade Federal de Santa Maria)",
+  "papers": [
+   {
+    "authors": "dos Santos de Souza G, Lanferdini FJ, Puntel FE, Rossato CE, Gidiel Machado L, Miotto Soldatelli I, Bolli Mota C, Ferreira da Silveira A",
+    "year": 2026,
+    "title": "Accuracy of a new instrument for measuring distances in assessment of the modified clinical star excursion balance test",
+    "venue": "Journal of Bodywork and Movement Therapies 48:2060-2068",
+    "doi": "10.1016/j.jbmt.2026.10.027"
+   }
+  ],
+  "data_url": "https://figshare.com/articles/dataset/All_data_set_of_manuscript_ACCURACY_OF_A_NEW_INSTRUMENT_FOR_MEASURING_DISTANCES_IN_ASSESSMENT_OF_THE_MODIFIED_CLINICAL_STAR_EXCURSION_BALANCE_TEST/28965713/1",
+  "host": "Figshare",
+  "formats": [
+   "Excel"
+  ],
+  "n_participants": 30,
+  "task": "balance and posture",
+  "methods": [],
+  "populations": [],
+  "license": null,
+  "license_note": "No license is stated on the deposit.",
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-12-27",
+   "how": "a deposit is titled like the paper (Figshare)"
+  }
+ },
+ {
+  "id": "Esselaar2027_ResDevDisabil",
+  "label": "Esselaar et al. 2027",
+  "year": 2027,
+  "lab": "Wood (Manchester Metropolitan University)",
+  "papers": [
+   {
+    "authors": "Esselaar M, Parr J, Hodson-Tole E, Payne S, Jarvis C, Wood G",
+    "year": 2027,
+    "title": "Motor deficits in developmental coordination disorder are characterised by a ‘dysconnection’ between the brain and skeletal muscles",
+    "venue": "Research in Developmental Disabilities 180:105451",
+    "doi": "10.1016/j.ridd.2026.105451"
+   }
+  ],
+  "data_url": "https://osf.io/euatf/",
+  "host": "OSF",
+  "formats": [
+   "MATLAB",
+   "EEGLAB",
+   "SPSS"
+  ],
+  "n_participants": 37,
+  "task": "hand gestures and grasps",
+  "methods": [],
+  "populations": [
+   "developmental coordination disorder",
+   "children"
+  ],
+  "license": null,
+  "license_note": "No license is stated on the OSF project.",
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-12-27",
+   "how": "a deposit is titled like the paper (OSF)"
+  }
+ },
+ {
+  "id": "Camponogara2026_JNeurophysiol",
+  "label": "Camponogara & Volcic 2026",
+  "year": 2026,
+  "lab": "Volcic (New York University Abu Dhabi)",
+  "papers": [
+   {
+    "authors": "Camponogara I, Volcic R",
+    "year": 2026,
+    "title": "Haptics affects grasping movements under explicit visuo-haptic cross-modal incongruence",
+    "venue": "J Neurophysiol",
+    "doi": "10.1152/jn.90170.2026"
+   }
+  ],
+  "data_url": "https://osf.io/vp2mc/",
+  "host": "OSF",
+  "formats": [
+   "CSV"
+  ],
+  "n_participants": null,
+  "task": "grasping and lifting",
+  "methods": [],
+  "populations": [],
+  "license": "CC BY 4.0",
+  "license_note": null,
+  "extra_tags": [],
+  "found_by": {
+   "finder": "2026-12-27",
+   "how": "a deposit is titled like the paper (OSF)"
+  }
  }
 ]
